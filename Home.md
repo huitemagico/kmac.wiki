@@ -9,8 +9,8 @@ KMAC  use knowed design pattern, for practicing this feature and for providing c
 ## About the architecture?
 KMAC providing extensible functions capabilities. 
 For more details please read the 
-[Architecture Document]  [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
-[echo2tutorial.pdf] (https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf) 
+[kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
+
 
 ##  Purpose of this WIKI: 
 The purpose is to maintain easily updatable documentation that explain features, challenges, and issues for each version of KMAC.
