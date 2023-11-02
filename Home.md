@@ -16,6 +16,12 @@ See the next image "KMAC architecture diagram"
 You can find further explanations in the following document:
 [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
 
+## For installing the environment "from Zero" 
+I have a document related to the 'father' project 'echo2'.
+Please refer to this document to find instructions on how to set up the environment for running KMAC.
+[echo2 tutorial Document](https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf)
+ 
+
 
 ##  Purpose of this WIKI: 
 The purpose is to maintain easily updatable documentation that explain features, challenges, and issues for each version of KMAC.
