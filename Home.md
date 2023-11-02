@@ -1,14 +1,17 @@
 # KMAC wiki
 This is a dynamic set of notes for the KMAC project.
-## What is?
+## What is KMAC?
 KMAC is the project for building a contract, with the SOROBAN-SDK tools.
 ## For what?
-KMAC makes an implementation of an Finite State Machine template, with the purpose of make easier new developments with this pattern.
+KMAC implements a Finite State Machine template with the purpose of simplifying new developments using this pattern.
 ## How do you build KMAC?
-KMAC  use knowed design pattern, for practicing this feature and for providing components easy to follow and replay.
+KMAC  use well-known design patterns to practice these features and provide with that, easily understandable and reusable components.
 ## About the architecture?
 KMAC providing extensible functions capabilities. 
-For more details please read the 
+See the next image
+[kmac Architecture Diagram] (https://github.com/huitemagico/kmac/blob/main/pictures/kmacarch023.png)
+
+You can find further explanations in the following document:
 [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
 
 
