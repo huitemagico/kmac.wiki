@@ -1,6 +1,6 @@
 # kmac wiki
 This is a dynamic set of notes for the KMAC project.
-
+![kmac address diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacaddress03a.png)
 # Purpose: 
 The purpose is to maintain easily updatable notes that explain features, challenges, and issues for each version of KMAC.
 
