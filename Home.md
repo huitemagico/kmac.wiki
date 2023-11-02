@@ -23,7 +23,7 @@ Please refer to this document to find instructions on how to set up the environm
  
 
 
-##  Purpose of this WIKI: 
+#  Purpose of this WIKI: 
 The purpose is to maintain easily updatable documentation that explain features, challenges, and issues for each version of KMAC.
 
 ##  Target Audience
@@ -32,8 +32,33 @@ b. Individuals interested in understanding the development process
 
 ## Content:
    List of KMAC versions with their respective characteristics
+   Deriverables documentation
    Index of images
    News log
+
+# Deliverables
+ This wiki provide details of how KMAC acomplish the requirement deliverables list.
+ Please see the requirement at the following link:
+[Deliverables](https://github.com/huitemagico/kmac/blob/main/README.md#deliverables)
+
+# Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
+
+Brief Description: Design, coding, and documentation of functional code components using soroban-sdk.
+This includes the following features:
+
+## Security
+###  'Allow List' Implementation
+###   Role-Based Access Control
+## Modularity 
+Implementation of an basic structure for internal and external functions 
+Incorporating parametric components with declarative functionality to enable the use of extensible functions with component reuse.
+
+## Testing of the KMAC version with above explained modules
+## How to measure completion of Deliverable 1:
+Code and tests available in https://github.com/huitemagico/kmac
+Announcement in Stellar Development Discord
+Documentation published in dev.to and on KMAC github repository
+Estimated date of completion: November 10 2023 (2 weeks from october 27, 2023)
 
 # KMAC version list
 ## kmac alfa 1.0 november 02, 2023.
