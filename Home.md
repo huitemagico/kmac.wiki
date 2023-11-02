@@ -1,14 +1,14 @@
 # kmac wiki
 This is a dynamic set of notes for the KMAC project.
 
-# Purpose: 
+##  Purpose: 
 The purpose is to maintain easily updatable notes that explain features, challenges, and issues for each version of KMAC.
 
-# Target Audience
+##  Target Audience
 a. The KMAC development team
 b. Individuals interested in understanding the development process
 
-# Content:
+## Content:
    List of KMAC versions with their respective characteristics
    Index of images
    News log
@@ -25,7 +25,7 @@ Fig. kmac address diagram
 # Index of images
 
 # News log
-## 10/01/2023 
+###  10/01/2023 
 important change in the structure : new folder contracts 
 New file contracts/READ.ME , only purpose of explain components.
 Not very defined goal.
