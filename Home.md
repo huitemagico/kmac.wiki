@@ -8,8 +8,8 @@ KMAC implements a Finite State Machine template with the purpose of simplifying 
 KMAC  use well-known design patterns to practice these features and provide with that, easily understandable and reusable components.
 ## About the architecture?
 KMAC providing extensible functions capabilities. 
-See the next image
-[kmac Architecture Diagram] (https://github.com/huitemagico/kmac/blob/main/pictures/kmacarch023.png)
+See the next image "KMAC architecture diagram"
+![kmac Architecture Diagram] (https://github.com/huitemagico/kmac/blob/main/pictures/kmacarch023.png)
 
 You can find further explanations in the following document:
 [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
