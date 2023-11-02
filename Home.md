@@ -11,9 +11,10 @@ KMAC providing extensible functions capabilities.
 -accept 2 first parameters auth style
 
 ![kmac address diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacaddress03a.png)
+
 See the next image "KMAC architecture diagram"
 
-![kmac Architecture Diagram] (https://github.com/huitemagico/kmac/blob/main/pictures/kmacarch023.png)
+![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacarch023.png)
 
 You can find further explanations in the following document:
 [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
