@@ -4,7 +4,7 @@ This is a dynamic set of notes for the KMAC project.
 KMAC is the project for building a contract, with the SOROBAN-SDK tools.
 ## For what?
 KMAC implements a Finite State Machine template with the purpose of simplifying new developments using this pattern.
-## How do you build KMAC?
+## How do we build KMAC?
 KMAC  use well-known design patterns to practice these features and provide with that, easily understandable and reusable components.
 ## About the architecture?
 KMAC providing extensible functions capabilities. 
@@ -27,8 +27,9 @@ Please refer to this document to find instructions on how to set up the environm
 The purpose is to maintain easily updatable documentation that explain features, challenges, and issues for each version of KMAC.
 
 ##  Target Audience
-a. The KMAC development team
-b. Individuals interested in understanding the development process
+ a. The KMAC development team
+ b. Individuals interested in knowing some technical aspect of the development process
+ c. Individuals interested in understanding the process of updating deliverables.
 
 ## Content:
    List of KMAC versions with their respective characteristics
