@@ -47,12 +47,33 @@ The purpose is to maintain easily updatable documentation that explain features,
 Brief Description: Design, coding, and documentation of functional code components using soroban-sdk.
 This includes the following features:
 
-## Security
+## Security Role-Based Access Control
 ###  'Allow List' Implementation
-###   Role-Based Access Control
+The kmac1 version implements basic role management as POC of Security and Allow list. 
+There are two types of users: (1) the 'kreator,' who is the contract administrator, and (2) the 'user,'
+ who sends FSM (Finite State Machine) flow transactions. 
+###kreator
+(a) Init the contract. Initially, the 'kreator' sends their own address to the contract using the 'storagekreatoraddress' administration transaction. 
+Subsequently, all calls made by the 'kreator' to the contract must use this address. 
+Please see details at "details of the script" and "diagram of the kreator and user actions".
+
+(b) The 'kreator' also sends the address of a common user for setting this address in the contract. 
+###user
+The user role send "common user" transactions, referred to as 'user FSM flow transactions'."
+
+### Design and coding
+The kmac1 version has a single entry point, and transactions are validated based on whether they are administrative transactions that must be sent by the 'kreator' or user transactions.
+More details at the script snippet.
+
+
 ## Modularity 
-Implementation of an basic structure for internal and external functions 
-Incorporating parametric components with declarative functionality to enable the use of extensible functions with component reuse.
+The kmac1 version has the "Implementation of an basic structure for internal and external functions".
+The "core" (in kmac1) has internal functions (for testing).
+The main external function is "coordinates", that implement the extensibilty feature. This way, the programmer who makes 
+the setting for an specific FSM (*) fill the matrix signaling with this where there is not a flow (picture).
+
+Deliverable requirement: "Incorporating parametric components with declarative functionality to enable the use of extensible functions with component reuse."
+The filling of the matrix is an instance of "declarative programming". This is because there is no "logic" coded. The logic is in the "core".
 
 ## Testing of the KMAC version with above explained modules
 ## How to measure completion of Deliverable 1:
