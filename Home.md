@@ -47,7 +47,7 @@ The purpose is to maintain easily updatable documentation that explain features,
 Brief Description: Design, coding, and documentation of functional code components using soroban-sdk.
 This includes the following features:
 
-## Security Role-Based Access Control
+## Deliverable 1:Security Role-Based Access Control
 ###  'Allow List' Implementation
 The kmac1 version implements basic role management as POC of Security and Allow list. 
 There are two types of users: (1) the 'kreator,' who is the contract administrator, and (2) the 'user,'
@@ -61,12 +61,12 @@ Please see details at "details of the script" and "diagram of the kreator and us
 ###user
 The user role send "common user" transactions, referred to as 'user FSM flow transactions'."
 
-### Design and coding
+## Deliverable 1:Design and coding
 The kmac1 version has a single entry point, and transactions are validated based on whether they are administrative transactions that must be sent by the 'kreator' or user transactions.
 More details at the script snippet.
 
 
-## Modularity 
+## Deliverable 1:Modularity 
 The kmac1 version has the "Implementation of an basic structure for internal and external functions".
 The "core" (in kmac1) has internal functions (for testing).
 The main external function is "coordinates", that implement the extensibilty feature. This way, the programmer who makes 
@@ -74,9 +74,17 @@ the setting for an specific FSM (*) fill the matrix signaling with this where th
 
 Deliverable requirement: "Incorporating parametric components with declarative functionality to enable the use of extensible functions with component reuse."
 The filling of the matrix is an instance of "declarative programming". This is because there is no "logic" coded. The logic is in the "core".
+## Deliverable 1: About the shells
+ The following shells are basic development and test utility shell scripts.
+ compi.sh for compiling
+ bld.sh   for build
+ identities.sh for set up the kreator identity to use for testing and get his public key.
+ runk1.sh for run the contract
+ (you must edit runk1.sh with the identity of kreator obtained by the identities.sh)
 
-## Testing of the KMAC version with above explained modules
-## How to measure completion of Deliverable 1:
+
+## Deliverable 1:Testing of the KMAC version with above explained modules
+## Deliverable 1:How to measure completion of Deliverable 1:
 Code and tests available in https://github.com/huitemagico/kmac
 Announcement in Stellar Development Discord
 Documentation published in dev.to and on KMAC github repository
