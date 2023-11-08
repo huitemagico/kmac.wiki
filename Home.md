@@ -54,7 +54,8 @@ This includes the following features:
 ###  'Allow List' Implementation
 The kmac1 version implements basic role management as POC of Security and Allow list. 
 There are two types of users: (1) the 'kreator,' who is the contract administrator, and (2) the 'user ("buyer"),'
- who sends FSM (Finite State Machine) flow transactions of the "buyer"(user) cathegory. 
+ who sends FSM (Finite State Machine) "buyer"(user) transactions. 
+
 ###kreator
 (a) Init the contract. Initially, the 'kreator' must "initialize the contract".
 This means sending "set kreator key" (and eventually "reset") transactions.
