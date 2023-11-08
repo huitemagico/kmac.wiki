@@ -137,4 +137,5 @@ Beginning with wiki :)
 
 ###  Nov/08/2023 
 kmac1a version
+https://github.com/huitemagico/kmac/wiki#deliverable-1-proof-of-concept-poc-for-design-pattern-implementation
 
