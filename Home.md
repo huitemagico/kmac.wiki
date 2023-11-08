@@ -68,6 +68,7 @@ Subsequently, all calls made by the 'kreator' to the contract must use this addr
 Please see details at the following chapters: "details of the kmac1* program" (pending) and "diagram of the kreator actions" (see below).
 (kmac1* are the version kmac1a, ...etc).
 
+#### The core init of the contract as FSM model
 Actually, we can model the design of the "contract initialization" stage as an FSM. 
 Please see the diagram "FSM init stage of the contract"
 [FSM init stage of the contract](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png)
