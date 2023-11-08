@@ -17,8 +17,9 @@ See the next image "KMAC architecture diagram"
 ![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)
 
 
-You can find further explanations in the following document:
+You can find the initial idea :-) and explanations in the following document:
 [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
+But the updated versions is in this wiki.
 
 ## For installing the environment "from Zero" 
 I have a document related to the 'father' project 'echo2'.
