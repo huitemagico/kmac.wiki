@@ -41,7 +41,7 @@ The purpose is to maintain easily updatable documentation that explain features,
    News log
 
 # Deliverables
- This wiki provide details of how KMAC acomplish the requirement deliverables list.
+ This chapter provide details of how the "project KMAC" acomplish the requirement deliverables list.
  Please see the requirement at the following link:
 [Deliverables](https://github.com/huitemagico/kmac/blob/main/README.md#deliverables)
 
@@ -53,16 +53,22 @@ This includes the following features:
 ## Deliverable 1:Security Role-Based Access Control
 ###  'Allow List' Implementation
 The kmac1 version implements basic role management as POC of Security and Allow list. 
-There are two types of users: (1) the 'kreator,' who is the contract administrator, and (2) the 'user,'
- who sends FSM (Finite State Machine) flow transactions. 
+There are two types of users: (1) the 'kreator,' who is the contract administrator, and (2) the 'user ("buyer"),'
+ who sends FSM (Finite State Machine) flow transactions of the "buyer"(user) cathegory. 
 ###kreator
-(a) Init the contract. Initially, the 'kreator' sends their own address to the contract using the 'storagekreatoraddress' administration transaction. 
+(a) Init the contract. Initially, the 'kreator' must "initialize the contract".
+This means sending "set kreator key" (and eventually "reset") transactions.
+These transactions are using the 'storagekreatoraddress' administration transaction. 
 Subsequently, all calls made by the 'kreator' to the contract must use this address. 
-Please see details at "details of the script" and "diagram of the kreator and user actions".
+Please see details at the following chapters: "details of the kmac1* program" and "diagram of the kreator and user actions".
+(kmac1* are the version kmac1a, ...etc)
 
 (b) The 'kreator' also sends the address of a common user for setting this address in the contract. 
 ###user
 The user role send "common user" transactions, referred to as 'user FSM flow transactions'."
+
+### Diagram of the kreator and user actions
+![kreator and user actions Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmkreatorsetkaddr01.vpd.png)
 
 ## Deliverable 1:Design and coding
 The kmac1 version has a single entry point, and transactions are validated based on whether they are administrative transactions that must be sent by the 'kreator' or user transactions.
