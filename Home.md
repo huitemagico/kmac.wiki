@@ -19,7 +19,7 @@ See the next image "KMAC architecture diagram"
 
 You can find the initial idea :-) and explanations in the following document:
 [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
-But the updated versions is in this wiki.
+But the updated versions are in this wiki.
 
 ## For installing the environment "from Zero" 
 I have a document related to the 'father' project 'echo2'.
@@ -70,6 +70,8 @@ Please see details at the following chapters: "details of the kmac1* program" (p
 
 Actually, we can model the design of the "contract initialization" stage as an FSM. 
 Please see the diagram "FSM init stage of the contract"
+[FSM init stage of the contract](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png)
+
 
 (b) The 'kreator' also sends the address of a common user for setting this address in the contract. 
 
