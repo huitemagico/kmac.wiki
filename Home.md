@@ -2,6 +2,7 @@
 This is a dynamic set of notes for the KMAC project.
 ## Hurry?
 For the reader in a hurry (or connoisseur), please go to the deliverables chapter.
+https://github.com/huitemagico/kmac/wiki#deliverables
 ## What is KMAC?
 KMAC is the project for building a contract, with the SOROBAN-SDK tools.
 ## For what?
