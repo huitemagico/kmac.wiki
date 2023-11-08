@@ -14,7 +14,6 @@ KMAC providing extensible functions capabilities.
 
 See the next image "KMAC architecture diagram"
 
-![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacarch023.png)
 ![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)
 
 
