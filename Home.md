@@ -56,7 +56,7 @@ The kmac1 version implements basic role management as POC of Security and Allow 
 There are two types of users: (1) the 'kreator,' who is the contract administrator, and (2) the 'user ("buyer"),'
  who sends FSM (Finite State Machine) "buyer"(user) transactions. 
 
-###kreator
+### kreator duties
 (a) Init the contract. Initially, the 'kreator' must "initialize the contract".
 This means sending "set kreator key" (and eventually "reset") transactions.
 These transactions are using the 'storagekreatoraddress' administration transaction. 
@@ -66,7 +66,7 @@ Please see details at the following chapters: "details of the kmac1* program" (p
 (kmac1* are the version kmac1a, ...etc).
 
 Actually, we can model the design of the "contract initialization" stage as an FSM. 
-Please see the diagram "FSM init of the contract"
+Please see the diagram "FSM init stage of the contract"
 
 (b) The 'kreator' also sends the address of a common user for setting this address in the contract. 
 
