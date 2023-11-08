@@ -46,6 +46,7 @@ The purpose is to maintain easily updatable documentation that explain features,
 [Deliverables](https://github.com/huitemagico/kmac/blob/main/README.md#deliverables)
 
 # Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
+https://github.com/huitemagico/kmac/tree/main/contracts/kmac1a
 
 Brief Description: Design, coding, and documentation of functional code components using soroban-sdk.
 This includes the following features:
@@ -119,15 +120,21 @@ Estimated date of completion: November 10 2023 (2 weeks from october 27, 2023)
 ![kmac address diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacaddress03a.png)
 Fig. kmac address diagram
 
+## kmac1a beta 1.1 November 08, 2023.
+Trx set and reset. Consolidation of the kreator duties.
+
+
 # Index of images
 
 # News log
-###  10/01/2023 
+###  Nov./01/2023 
 important change in the structure : new folder contracts 
 New file contracts/READ.ME , only purpose of explain components.
 Not very defined goal.
 
-###  11/02/2023 
+###  Nov/02/2023 
 Beginning with wiki :)
 
+###  Nov/08/2023 
+kmac1a version
 
