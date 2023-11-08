@@ -60,15 +60,21 @@ There are two types of users: (1) the 'kreator,' who is the contract administrat
 This means sending "set kreator key" (and eventually "reset") transactions.
 These transactions are using the 'storagekreatoraddress' administration transaction. 
 Subsequently, all calls made by the 'kreator' to the contract must use this address. 
-Please see details at the following chapters: "details of the kmac1* program" and "diagram of the kreator and user actions".
+Please see details at the following chapters: "details of the kmac1* program" and "diagram of the kreator actions".
 (kmac1* are the version kmac1a, ...etc)
 
 (b) The 'kreator' also sends the address of a common user for setting this address in the contract. 
-###user
-The user role send "common user" transactions, referred to as 'user FSM flow transactions'."
 
-### Diagram of the kreator and user actions
+###buyer (common user)
+The "buyer" role send "common user" transactions, referred to as 'buyer transactions'."
+(pending explanation)
+
+### Diagram of the kreator actions
 ![kreator and user actions Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmkreatorsetkaddr01.vpd.png)
+
+###Explanation of the "Diagram of the kreator actions"
+The kreator init the contract sending "set" kreator address. This must be "unique" at the life-cycle of the contract.
+In this (deliverable 1) version, there is messages at the vector answer (return) of the contract.
 
 ## Deliverable 1:Design and coding
 The kmac1 version has a single entry point, and transactions are validated based on whether they are administrative transactions that must be sent by the 'kreator' or user transactions.
