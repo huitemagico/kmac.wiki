@@ -53,7 +53,7 @@ https://github.com/huitemagico/kmac/tree/main/contracts/kmac1a
 
 Brief Description: Design, coding, and documentation of functional code components.
 
-This include the following features:
+This include the following features of the "Deliverable 1", numbering 1.1, 1.2... etc:
 
 ## 1.1 Deliverable part 1 :Security Role-Based Access Control
 ## kmac 1.1  'Allow List' Implementation
