@@ -55,14 +55,15 @@ Brief Description: Design, coding, and documentation of functional code componen
 
 This include the following features:
 
-## Deliverable 1:Security Role-Based Access Control
-### - 1 kmac 1.1  'Allow List' Implementation
-The kmac version for the stage "Deliverable 1", implements basic role management, an instance of Allow list. 
+## 1.1 Deliverable part 1 :Security Role-Based Access Control
+## kmac 1.1  'Allow List' Implementation
+The kmac version for the stage "Deliverable 1" (https://github.com/huitemagico/kmac/wiki#code-version-of-deliverable-1-stage), implements  an instance of Allow list, as a basic role management 
 There are two types of users: (1) the 'kreator,' who is the contract administrator, and (2) the 'user ("buyer"),'
  who sends FSM (Finite State Machine) "buyer"(user) transactions. 
 
-### kreator duties
-(a) Init the contract. Initially, the 'kreator' must "initialize the contract".
+### About the kreator
+#### kreator duties
+(a) kreator duty (1) : Init the contract. Initially, the 'kreator' must "initialize the contract".
 This means sending "set kreator key" (and eventually "reset") transactions.
 These transactions are using the 'storagekreatoraddress' administration transaction. 
 Subsequently, all calls made by the 'kreator' to the contract must use this address. 
@@ -71,16 +72,12 @@ Please see details at the following chapters: "details of the kmac1* program" (p
 (kmac1* are the version kmac1a, ...etc).
 
 #### The core init of the contract as FSM model
-Actually, we can model the design of the "contract initialization" stage as an FSM. 
+About the init: Actually, we can model the design of the "contract initialization" stage as an FSM. 
 Please see the diagram "FSM init stage of the contract"
 [FSM init stage of the contract](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png)
 
 
-(b) The 'kreator' also sends the address of a common user for setting this address in the contract. 
-
-### buyer (common user)
-The "buyer" role send "common user" transactions, referred to as 'buyer transactions'."
-(pending explanation)
+(b) kreator duty (2) : Set the buyer address. The 'kreator' also set the address of a common user for setting this address in the contract. 
 
 ### Diagram of the kreator actions
 ![kreator and user actions Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmkreatorsetkaddr01.vpd.png)
@@ -89,20 +86,31 @@ The "buyer" role send "common user" transactions, referred to as 'buyer transact
 The kreator init the contract sending "set" kreator address. This must be "unique" at the life-cycle of the contract.
 In this (deliverable 1) version, there is messages at the vector answer (return) of the contract.
 
-## Deliverable 1:Design and coding
-The kmac1 version has a single entry point, and transactions are validated based on whether they are administrative transactions that must be sent by the 'kreator' or user transactions.
+### About the buyer
+The "buyer" role send "common user" transactions, referred to as 'buyer transactions'."
+This transactions are living at the "normal state" of the contract. (see the diagram "FSM init stage of the contract"
+[FSM init stage of the contract](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png)
+
+
+## 1.2 Deliverable 1 part 2:Design and coding
+The kmac version for the stage "Deliverable 1" (https://github.com/huitemagico/kmac/wiki#code-version-of-deliverable-1-stage),
+has a single entry point, and the transactions are validated based on whether they are administrative (kreator) transactions (that must be sent by the 'kreator') or "buyer" (user) transactions.
 More details at the script snippet.
 
 
-## Deliverable 1:Modularity 
-The kmac1 version has the "Implementation of an basic structure for internal and external functions".
-The "core" (in kmac1) has internal functions (for testing).
-The main external function is "coordinates", that implement the extensibilty feature. This way, the programmer who makes 
-the setting for an specific FSM (*) fill the matrix signaling with this where there is not a flow (picture).
+## 1.3 Deliverable 1 part 3:Modularity 
+The kmac version for the stage "Deliverable 1" (https://github.com/huitemagico/kmac/wiki#code-version-of-deliverable-1-stage),
+has the "Implementation of an basic structure for internal and external functions".
+The "core" (in kmac) has internal functions (for testing).
+The main external function is "coordinates", that implement the extensibility feature. 
+This way, the programmer who makes the setting for an specific FSM (*) fill the matrix signaling with this where there is not a flow (pending picture).
 
-Deliverable requirement: "Incorporating parametric components with declarative functionality to enable the use of extensible functions with component reuse."
-The filling of the matrix is an instance of "declarative programming". This is because there is no "logic" coded. The logic is in the "core".
-## Deliverable 1: About the shells
+## 1.4 Deliverable 1 part 4: Extensible functions
+As says the requirement,(the program has to)  "Incorporating parametric components with declarative functionality to enable the use of extensible functions with component reuse."
+The filling of the matrix is an instance of "declarative programming". This is because there is no "logic" coded. 
+The logic is in the "core" of the program, and the code of the core, is not necesary to modify. (better NOT modify)
+
+## 1.5 Deliverable 1 part 5: About the shells
  The following shells are basic development and test utility shell scripts.
  compi.sh for compiling
  bld.sh   for build
@@ -111,14 +119,17 @@ The filling of the matrix is an instance of "declarative programming". This is b
  (you must edit runk1.sh with the identity of kreator obtained by the identities.sh)
 
 
-## Deliverable 1:Testing of the KMAC version with above explained modules
-## Deliverable 1:How to measure completion of Deliverable 1:
+## 1.6 Deliverable 1 part 6:Testing of the KMAC version with above explained modules
+
+## 1.7 Deliverable 1 part 7:How to measure completion of Deliverable 1:
+
 Code and tests available in https://github.com/huitemagico/kmac
-Announcement in Stellar Development Discord
-Documentation published in dev.to and on KMAC github repository
+Announcement in Stellar Development Discord (pending)
+Documentation published in dev.to (pending) and on KMAC github repository
 Estimated date of completion: November 10 2023 (2 weeks from october 27, 2023)
 
 # KMAC version list
+This wiki chapter gives an overview of the main features of each version.
 ## kmac alfa 1.0 november 02, 2023.
 
 -contains a first coding for auth function
@@ -132,12 +143,12 @@ Trx set and reset. Consolidation of the kreator duties.
 
 
 # Index of images
+(pending)
 
 # News log
 ###  Nov./01/2023 
 important change in the structure : new folder contracts 
 New file contracts/READ.ME , only purpose of explain components.
-Not very defined goal.
 
 ###  Nov/02/2023 
 Beginning with wiki :)
