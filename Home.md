@@ -50,12 +50,12 @@ The purpose is to maintain easily updatable documentation that explain features,
 # Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
 https://github.com/huitemagico/kmac/tree/main/contracts/kmac1a
 
-Brief Description: Design, coding, and documentation of functional code components using soroban-sdk.
+Brief Description: Design, coding, and documentation of functional code components.
 This includes the following features:
 
 ## Deliverable 1:Security Role-Based Access Control
-###  'Allow List' Implementation
-The kmac1 version implements basic role management as POC of Security and Allow list. 
+### -1 kmac 1.1  'Allow List' Implementation
+The kmac version for the stage "Deliverable 1", implements basic role management, an instance of Allow list. 
 There are two types of users: (1) the 'kreator,' who is the contract administrator, and (2) the 'user ("buyer"),'
  who sends FSM (Finite State Machine) "buyer"(user) transactions. 
 
