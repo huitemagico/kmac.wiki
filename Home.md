@@ -32,17 +32,16 @@ Please refer to this document to find instructions on how to set up the environm
 The purpose is to maintain easily updatable documentation that explain features, challenges, and issues for each version of KMAC.
 
 ##  Target Audience
- a. The KMAC development team
+ a. The SCF revision team.
+ b. The KMAC project development team
+ c. Individuals interested in knowing some technical aspect of the development process
 
- b. Individuals interested in knowing some technical aspect of the development process
-
- c. Individuals interested in understanding the process of updating deliverables.
 
 ## Content:
-   List of KMAC versions with their respective characteristics
+   List of KMAC deliverable versions,  with their respective characteristics
    Deriverables documentation
    Index of images
-   News log
+
 
 # Deliverables
  This chapter provide details of how the "project KMAC" acomplish the requirement deliverables list.
@@ -55,18 +54,19 @@ The purpose is to maintain easily updatable documentation that explain features,
 https://github.com/huitemagico/kmac/tree/main/contracts/kmac1
 
 # Achievements of this deliverable:
+
 ## Allow list: The program implement two roles, administrator (kreator) and normal user (buyer).
 
-## Design and coding: The deliverable 1 version has almost complete the design of the final product,
-mainly the expansible components, the parametric functionality, external and internal functions.
+## Design and coding:
+The deliverable 1 version has nearly completed the design of the final product, particularly the expandable components, parametric functionality, and both internal and external functions.
 
-## Modularity: there is a basic modularity of the main program. This is necesary to refine, mainly at the 
-main program, treating to minimize coding,and coding functions.
+## Modularity: 
+Basic modularity within the main program exists. Refinement is necessary, especially within the main program, to minimize redundant coding and function implementations.
 
-## Shell scripts for testing the contract: the concept is acomplished, and the purpose of the shells
-(in this version and future versions) are defined.
- 
-Please see the details of the achievements on the next paragraphs.
+## Shell scripts for testing the contract:
+The concept has been accomplished, and the roles of the shells (in this and future versions) have been defined. 
+
+**Please see the details of the achievements on the next paragraphs.**
 
 ## Naming and explanation of this documentation
 The main parts of the "Deliverable 1", are named 1.1, 1.2... etc:
@@ -88,12 +88,7 @@ Explanation: This system comprises two types of users:
     The 'kreator' must initiate the contract by sending "set kreator key" (and possibly "reset") transactions using the 'storagekreatoraddress' administration transaction.
     Subsequently, all contract calls made by the 'kreator' must use this address.
 
-## Documentation regarding Roles and Allow List Implementation
-
-    CLI commands are used to create the address associated with the user 'kreator' (refer to the snippet in the shell program runk1.sh), which returns the associated address.
-    The program kmac possesses a unique entry point; thus, all transactions, irrespective of their user (address) origin, pass through this main entry point.
-
-The correct order for the kreator's transactions is:
+## The correct order for the kreator's transactions is:
 
     Generate the kreator's address via CLI.
     Incorporate the kreator's address in the shell responsible for sending the 'setting of the kreator address' transaction.
@@ -125,13 +120,15 @@ These transactions exist in the "normal state" of the contract. (Refer to the di
 
 ## 1.2 Deliverable 1 Part 2: Design and Coding
 
-The kmac version for the "Deliverable 1" stage features a single entry point. This means that is necessary the validation of the transactions based on whether they are administrative (kreator) transactions, to be sent by the 'kreator,' or "buyer" (user) transactions. 
+The kmac version for the "Deliverable 1" stage features a single entry point. 
+This means that is necessary the validation of the transactions based on whether they are administrative (kreator) transactions, to be sent by the 'kreator,' or "buyer" (user) transactions. 
 At this version, the program doesnt use the require_auth instruction. 
 
 The security is based on (a) the order of the transactions (first are the kreator transactions for initialization of the contract) (b) For critical transactions (SET, RESET, etc) the program read the former address of the kreator from the storage. 
 Is necessary that the address of the current user (acting as kreator) and his stored address be equal. 
 
 ### Issues and challenges: 
+Program source: Needs cleaning and standard formatting.
 User Validation: In the upcoming project stage, I will conduct testing and consider implementing the 'require_auth' instruction.
 Coding: Enhance the output quality by providing more detailed information on the program's return values. Identify and clean up the variables in the output.
 Subprograms: Organize the core code by potentially integrating functions.
