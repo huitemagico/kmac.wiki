@@ -1,4 +1,7 @@
 # KMAC Deliverable 1
+This is the wiki page for KMAC deliverable 1.
+The main page of this wiki https://github.com/huitemagico/kmac/wiki
+
 # Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
 ## Date of delivery: November 11, 2023
 ## Code version of "Deliverable 1 stage":
