@@ -66,4 +66,3 @@ The purpose is to maintain easily updatable documentation that explain features,
 | Updated architecture document| [kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png) |
 | Deliverable 1 | [Page1](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1) |
 
-![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)
