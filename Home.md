@@ -65,4 +65,7 @@ The purpose is to maintain easily updatable documentation that explain features,
 | Initial architecture document| [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf) |
 | Updated architecture document| [kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png) |
 | Deliverable 1 | [Page1](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1) |
+| FSM init stage of the contract | [FSM init stage](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png) |
+
+
 
