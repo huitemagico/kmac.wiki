@@ -49,6 +49,8 @@ The purpose is to maintain easily updatable documentation that explain features,
 [Deliverables](https://github.com/huitemagico/kmac/blob/main/README.md#deliverables)
 
 # Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
+ Please see https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
+
 ## Date of delivery: November 11, 2023
 ## Code version of "Deliverable 1 stage":
 https://github.com/huitemagico/kmac/tree/main/contracts/kmac1
