@@ -35,8 +35,8 @@ The kmac version for the "Deliverable 1" stage implements basic role management 
 
 Explanation: This system comprises two types of users:
 
-    The 'kreator' – acting as the contract administrator.
-    The 'user' (referred to as "buyer"), responsible for sending "buyer" transactions.
+The 'kreator' – acting as the contract administrator.
+The 'user' (referred to as "buyer"), responsible for sending "buyer" transactions.
 
 ## About the Kreator and Kreator's Duties
 
