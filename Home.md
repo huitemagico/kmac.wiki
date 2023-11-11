@@ -2,7 +2,7 @@
 This is the main page of KMAC project wiki.
 ## Hurry?
 For the reader in a hurry (or connoisseur), use the followink links
-| deliverables chapter | Link |
+| Content| Link |
 | --- | --- |
 | Deliverables main chapter| [Deliverables main chapter ](https://github.com/huitemagico/kmac/wiki#deliverables) |
 | Deliverable 1 | [Page1](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1) |
