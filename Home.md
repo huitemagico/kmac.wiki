@@ -53,10 +53,18 @@ The purpose is to maintain easily updatable documentation that explain features,
 ## Date of delivery: November 10, 2023
 ## Code version of "Deliverable 1 stage":
 https://github.com/huitemagico/kmac/tree/main/contracts/kmac1a
-
 Brief Description: Design, coding, and documentation of functional code components.
+## Achievements of this deliverable:
+-Allow list: The program implement two roles, administrator (kreator) and normal user (buyer).
+-Design and coding: The deliverable 1 version has almost complete de design of the final product,
+mainly the expansible components, the parametric functionality, external and internal functions.
+-Modularity: there is a basic modularity of the main program. This is necesary to refine.
+-Shell scripts for testing the contract: the concept is acomplished, and the purpose of the shells
+(in this version and future versions) are defined.
+ Please see the details of the achievements on the next paragraphs.
 
-This include the following features of the "Deliverable 1", numbering 1.1, 1.2... etc:
+## Naming and explanation of this documentation
+The main parts of the "Deliverable 1", are named 1.1, 1.2... etc:
 
 ## 1.1 Deliverable part 1 :Security Role-Based Access Control
 ## kmac 1.1  'Allow List' Implementation
