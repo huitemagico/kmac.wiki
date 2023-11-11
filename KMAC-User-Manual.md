@@ -1,4 +1,5 @@
 # KMAC User Manual
+ Rewv 11-11-2023 Deliverable 1
 
 ## 1.8 Deliverable 1: Errors
 ### error: HostError: Error(Storage, MissingValue)
@@ -21,4 +22,3 @@ soroban contract invoke \
     --sender  "kreator"
 3. run runk1.sh again
 
-# KMAC deliverable 1 "user manual"
