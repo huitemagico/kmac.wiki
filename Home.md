@@ -71,7 +71,7 @@ Please see the details of the achievements on the next paragraphs.
 ## Naming and explanation of this documentation
 The main parts of the "Deliverable 1", are named 1.1, 1.2... etc:
 
-##1.1 Deliverable Part 1: Security Role-Based Access Control
+## 1.1 Deliverable Part 1: Security Role-Based Access Control
 ### 1.1 'Allow List' Implementation
 
 The kmac version for the "Deliverable 1" stage ([GitHub link here](https://github.com/huitemagico/kmac/wiki#code-version-of-deliverable-1-stage)) implements basic role management (with two roles and two users) as an instance of an Allow list.
