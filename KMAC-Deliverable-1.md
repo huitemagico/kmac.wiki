@@ -1,6 +1,9 @@
 # KMAC Deliverable 1
-This is the wiki page for KMAC deliverable 1.
-The main page of this wiki https://github.com/huitemagico/kmac/wiki
+This is the documentation for KMAC deliverable 1. 
+
+It contains a description of the functionality, design, how to use it, as well as the issues and challenges.
+
+The main page of kmac wiki is at https://github.com/huitemagico/kmac/wiki
 
 # Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
 ## Date of delivery: November 11, 2023
@@ -52,7 +55,8 @@ It's crucial that the kreator is the first to send this transaction. Otherwise, 
 
 Note about the design and modularity: Even the kreator's transactions, originally considered part of the core in a non-extensible manner, now follow the same design as the user transactions. This design allows for the extension of the sequence of transactions for contract initialization and administrative transactions when the contract is in a normal regimen, by simply updating the "external" module called "mimodulo."
 
-Please refer to the explanation of the "Diagram of Kreator Actions" (see below). (e.g., kmac1* versions: kmac1a, etc.)
+Please refer to the explanation of the "Diagram of Kreator Actions" (see below). 
+[here] (https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
 ## The Core Initialization of the Contract as an FSM Model
 
 Regarding the initialization: The design of the "contract initialization" stage can be modeled as an FSM. View the diagram "FSM init stage of the contract" [here](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png).
