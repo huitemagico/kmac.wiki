@@ -125,7 +125,9 @@ These transactions exist in the "normal state" of the contract. (Refer to the di
 
 ### 1.2 Deliverable 1 Part 2: Design and Coding
 
-The kmac version for the "Deliverable 1" stage ([GitHub link here](https://github.com/huitemagico/kmac/wiki#code-version-of-deliverable-1-stage)) features a single entry point, validating transactions based on whether they are administrative (kreator) transactions, to be sent by the 'kreator,' or "buyer" (user) transactions. 
+The kmac version for the "Deliverable 1" stage ([GitHub link here](https://github.com/huitemagico/kmac/wiki#code-version-of-deliverable-1-stage)) features a single entry point. This means that is necessary the validation of the transactions based on whether they are administrative (kreator) transactions, to be sent by the 'kreator,' or "buyer" (user) transactions. 
+At this version, the program doesnt use the require_auth instruction. The security is based on (a) the order of the transactions (first are the kreator transactions for initialization of the contract) (b) For critical transactions (SET, RESET, etc) the program read the former address of the kreator from the storage. Is necessary that the address of the current user (acting as kreator) and his stored address be equal. At the next stage of the project I will test and eventually add require_auth instruction.
+
 
 
 ### 1.3 Deliverable 1 Part 3: Modularity
@@ -152,6 +154,21 @@ The following shells are basic development and test utility shell scripts:
 
 
 ## 1.6 Deliverable 1 part 6:Testing of the KMAC version with above explained modules
+(1) reading the stored values:
+$ read* (see shell read*) 
+KSTADR,"""GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF"""   
+(shows the value of the kreator address. This means that the contract has already been initialized)
+COUNTER,506
+(shows a counting number, doesnt matter for this version)
+B1STAD,"""GA2YUQ7TWIAA6SBUP6TRN5NVQXCP2VMBJY3FYX4NSWS4PGTEBNOJNE5L"""
+(shows the value of buyer address)
+MCSTAT,"""A"""
+(shows the state of the contract. A is the very initial state. In this version I have no implemented more transactions...see
+paragraph "Transactions Implemented")
+
+(2) kreator send his own address
+Considering the state A (see above) of the contract, this trx must put the contract in the next state.
+
 
 ## 1.7 Deliverable 1 part 7:How to measure completion of Deliverable 1:
 
