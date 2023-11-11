@@ -1,7 +1,7 @@
 # KMAC wiki
 This is the main page of KMAC project wiki.
 ## Hurry?
-For the reader in a hurry (or connoisseur), please go to the deliverables chapter.
+For the reader in a hurry (or connoisseur), use the followink links
 | deliverables chapter | Link |
 | --- | --- |
 | Deliverables main chapter| [Deliverables main chapter ](https://github.com/huitemagico/kmac/wiki#deliverables) |
@@ -46,7 +46,7 @@ The purpose is to maintain easily updatable documentation that explain features,
 
 ## Content:
    List of KMAC deliverable versions,  with their respective characteristics
-   Deriverables documentation
+   Deliverables documentation
    Index of images
 
 
@@ -57,3 +57,13 @@ The purpose is to maintain easily updatable documentation that explain features,
 
 # Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
  Please see https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
+
+# Index of images and docs
+| deliverables chapter | Link |
+| --- | --- |
+| Environment setup| [echo2 tutorial Document](https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf) |
+| Initial architecture document| [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf) |
+| Updated architecture document| [kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png) |
+| Deliverable 1 | [Page1](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1) |
+
+![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)
