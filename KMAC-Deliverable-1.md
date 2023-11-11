@@ -138,6 +138,11 @@ Per the requirement, the program has to "Incorporate parametric components with 
 
 The filling of the matrix that represent the flow of the FSM, is an instance of "declarative programming" because there is no "logic" coded. The program's logic resides in the "core," and it's advisable not to modify this "core" code.
 Besides this, the external module can contain the "Functions Matrix", where the user AND the kreator defines their transactions.
+See the diagram "Matrix Definition of FSM flow" below.
+![Matrix Definition of FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmackflowdef.png)
+
+The matrix above illustrates how the builder (*) should fill in the matrix that defines the process flow. Additionally, the builder has to populate the 'matrix of functions' (not shown), where assignments and definitions of the functions executed with the transactions are made. This approach allows the builder to interact with the core main program without directly modifying it, resulting in a faster production of the final product.
+
 
 ### Issues and challenges: 
 Already mentioned, documentation and cleaning. 
