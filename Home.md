@@ -33,7 +33,9 @@ The purpose is to maintain easily updatable documentation that explain features,
 
 ##  Target Audience
  a. The SCF revision team.
+
  b. The KMAC project development team
+
  c. Individuals interested in knowing some technical aspect of the development process
 
 
