@@ -33,7 +33,9 @@ The purpose is to maintain easily updatable documentation that explain features,
 
 ##  Target Audience
  a. The KMAC development team
+
  b. Individuals interested in knowing some technical aspect of the development process
+
  c. Individuals interested in understanding the process of updating deliverables.
 
 ## Content:
@@ -48,6 +50,7 @@ The purpose is to maintain easily updatable documentation that explain features,
 [Deliverables](https://github.com/huitemagico/kmac/blob/main/README.md#deliverables)
 
 # Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
+## Date of delivery: November 10, 2023
 ## Code version of "Deliverable 1 stage":
 https://github.com/huitemagico/kmac/tree/main/contracts/kmac1a
 
@@ -67,6 +70,17 @@ There are two types of users: (1) the 'kreator,' who is the contract administrat
 This means sending "set kreator key" (and eventually "reset") transactions.
 These transactions are using the 'storagekreatoraddress' administration transaction. 
 Subsequently, all calls made by the 'kreator' to the contract must use this address. 
+#### Documentation about the roles and Allow list implementation.
+With CLI commands, the address associated with the user 'kreator' is created (see snippet of program in shell runk1.sh). 
+This shell returns the address associated with the user 'kreator'. 
+The program kmac has a unique entry point, meaning all transactions, regardless of the user (address) they come from, go through the main entry point. 
+
+The correct order of the kreator's transactions is: 
+(1) generate the kreator's address via CLI. 
+(2) incorporate the kreator's address in the shell that sends the 'setting of the kreator address' transaction. 
+(3) Send this transaction to the contract. 
+
+In this way, as mentioned, it is crucial that the kreator should be the first to send this transaction; otherwise, a user could submit the transaction and be recorded with their address as the 'kreator'.
 
 Please see details at the following chapters: "details of the kmac1* program" (pending) and "diagram of the kreator actions" (see below).
 (kmac1* are the version kmac1a, ...etc).
