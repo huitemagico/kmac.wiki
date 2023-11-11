@@ -42,14 +42,17 @@ The 'user' (referred to as "buyer"), responsible for sending "buyer" transaction
 
 ## (a) Kreator Duty (1): Initializing the Contract
 
-    The 'kreator' must initiate the contract by sending "set kreator key" (and possibly "reset") transactions using the 'storagekreatoraddress' administration transaction.
-    Subsequently, all contract calls made by the 'kreator' must use this address.
+The 'kreator' must initiate the contract by sending "set kreator key" (and possibly "reset") transactions using the 'storagekreatoraddress' administration transaction.
 
-## The correct order for the kreator's transactions is:
+Subsequently, all contract calls made by the 'kreator' must use this address.
 
-    Generate the kreator's address via CLI.
-    Incorporate the kreator's address in the shell responsible for sending the 'setting of the kreator address' transaction.
-    Submit this transaction to the contract.
+## The initialization of the contract must follow this:
+
+Generate the kreator's address via CLI.
+
+Incorporate the kreator's address in the shell responsible for sending the 'setting of the kreator address' transaction.
+
+Submit this transaction to the contract.
 
 It's crucial that the kreator is the first to send this transaction. Otherwise, a user could submit the transaction and be recorded with their address as the 'kreator.'
 
