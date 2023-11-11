@@ -231,6 +231,27 @@ Announcement in Stellar Development Discord (pending)
 Documentation published in dev.to (pending) and on KMAC github repository
 Estimated date of completion: November 10 2023 (2 weeks from october 27, 2023)
 
+## 1.8 Deliverable 1: Errors
+### error: HostError: Error(Storage, MissingValue)
+DebugInfo not available
+
+Running runk1.sh just after generate the wasm, can give this error.
+Solution: run identities.sh
+copy the first address to "user" field in runk1.sh
+soroban contract invoke \
+    --source kreator \
+    --wasm target/wasm32-unknown-unknown/release-with-logs/kmac1b.wasm \
+    --id 1 \
+    -- \
+    kmac\
+     --user GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF     \
+    --value 2 \
+    --message "savekad" \
+    --buyer "GBGC5LMJOTEYRHND7AY3GMDNTQPHJ22WMUMWKVBD7D746MLAN3OGVXRP" \
+    --sender  "kreator"
+
+
+
 # KMAC version list
 This wiki chapter gives an overview of the main features of each version.
 ## kmac alfa 1.0 november 02, 2023.
