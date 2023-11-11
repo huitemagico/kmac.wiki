@@ -54,16 +54,17 @@ The purpose is to maintain easily updatable documentation that explain features,
 ## Code version of "Deliverable 1 stage":
 https://github.com/huitemagico/kmac/tree/main/contracts/kmac1a
 Brief Description: Design, coding, and documentation of functional code components.
-## Achievements of this deliverable:
-### Allow list: The program implement two roles, administrator (kreator) and normal user (buyer).
 
-### Design and coding: The deliverable 1 version has almost complete the design of the final product,
+# Achievements of this deliverable:
+## Allow list: The program implement two roles, administrator (kreator) and normal user (buyer).
+
+## Design and coding: The deliverable 1 version has almost complete the design of the final product,
 mainly the expansible components, the parametric functionality, external and internal functions.
 
-### Modularity: there is a basic modularity of the main program. This is necesary to refine, mainly at the 
+## Modularity: there is a basic modularity of the main program. This is necesary to refine, mainly at the 
 main program, treating to minimize coding,and coding functions.
 
-### Shell scripts for testing the contract: the concept is acomplished, and the purpose of the shells
+## Shell scripts for testing the contract: the concept is acomplished, and the purpose of the shells
 (in this version and future versions) are defined.
  
 Please see the details of the achievements on the next paragraphs.
@@ -71,24 +72,24 @@ Please see the details of the achievements on the next paragraphs.
 ## Naming and explanation of this documentation
 The main parts of the "Deliverable 1", are named 1.1, 1.2... etc:
 
-## 1.1 Deliverable Part 1: Security Role-Based Access Control
-### 1.1 'Allow List' Implementation
+# 1.1 Deliverable Part 1: Security Role-Based Access Control
+## 1.1 'Allow List' Implementation
 
-The kmac version for the "Deliverable 1" stage ([GitHub link here](https://github.com/huitemagico/kmac/wiki#code-version-of-deliverable-1-stage)) implements basic role management (with two roles and two users) as an instance of an Allow list.
+The kmac version for the "Deliverable 1" stage implements basic role management (with two roles and two users) as an instance of an Allow list.
 
 Explanation: This system comprises two types of users:
 
     The 'kreator' – acting as the contract administrator.
     The 'user' (referred to as "buyer"), responsible for sending "buyer" transactions.
 
-### About the Kreator and Kreator's Duties
+## About the Kreator and Kreator's Duties
 
-#### (a) Kreator Duty (1): Initializing the Contract
+## (a) Kreator Duty (1): Initializing the Contract
 
     The 'kreator' must initiate the contract by sending "set kreator key" (and possibly "reset") transactions using the 'storagekreatoraddress' administration transaction.
     Subsequently, all contract calls made by the 'kreator' must use this address.
 
-#### Documentation regarding Roles and Allow List Implementation
+## Documentation regarding Roles and Allow List Implementation
 
     CLI commands are used to create the address associated with the user 'kreator' (refer to the snippet in the shell program runk1.sh), which returns the associated address.
     The program kmac possesses a unique entry point; thus, all transactions, irrespective of their user (address) origin, pass through this main entry point.
@@ -104,46 +105,60 @@ It's crucial that the kreator is the first to send this transaction. Otherwise, 
 Note about the design and modularity: Even the kreator's transactions, originally considered part of the core in a non-extensible manner, now follow the same design as the user transactions. This design allows for the extension of the sequence of transactions for contract initialization and administrative transactions when the contract is in a normal regimen, by simply updating the "external" module called "mimodulo."
 
 Please refer to the explanation of the "Diagram of Kreator Actions" (see below). (e.g., kmac1* versions: kmac1a, etc.)
-#### The Core Initialization of the Contract as an FSM Model
+## The Core Initialization of the Contract as an FSM Model
 
 Regarding the initialization: The design of the "contract initialization" stage can be modeled as an FSM. View the diagram "FSM init stage of the contract" [here](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png).
 
-#### (b) Kreator Duty (2): Setting the Buyer Address
+## (b) Kreator Duty (2): Setting the Buyer Address
 
     The 'kreator' also sets the address of a common user within the contract.
 
-#### Diagram of Kreator Actions
+## Diagram of Kreator Actions
 
 Explanation of the "Diagram of Kreator Actions"
 
 The kreator initiates the contract by sending the "set" kreator address, which must be "unique" during the contract's lifecycle. 
 
-#### About the Buyer
+## About the Buyer
 
 The "buyer" role sends "common user" transactions referred to as 'buyer transactions.' 
 These transactions exist in the "normal state" of the contract. (Refer to the diagram "FSM init stage of the contract" [here](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png)).
 
-### 1.2 Deliverable 1 Part 2: Design and Coding
+## 1.2 Deliverable 1 Part 2: Design and Coding
 
-The kmac version for the "Deliverable 1" stage ([GitHub link here](https://github.com/huitemagico/kmac/wiki#code-version-of-deliverable-1-stage)) features a single entry point. This means that is necessary the validation of the transactions based on whether they are administrative (kreator) transactions, to be sent by the 'kreator,' or "buyer" (user) transactions. 
-At this version, the program doesnt use the require_auth instruction. The security is based on (a) the order of the transactions (first are the kreator transactions for initialization of the contract) (b) For critical transactions (SET, RESET, etc) the program read the former address of the kreator from the storage. Is necessary that the address of the current user (acting as kreator) and his stored address be equal. At the next stage of the project I will test and eventually add require_auth instruction.
+The kmac version for the "Deliverable 1" stage features a single entry point. This means that is necessary the validation of the transactions based on whether they are administrative (kreator) transactions, to be sent by the 'kreator,' or "buyer" (user) transactions. 
+At this version, the program doesnt use the require_auth instruction. 
+
+The security is based on (a) the order of the transactions (first are the kreator transactions for initialization of the contract) (b) For critical transactions (SET, RESET, etc) the program read the former address of the kreator from the storage. 
+Is necessary that the address of the current user (acting as kreator) and his stored address be equal. 
+
+### Issues and challenges: 
+Validating the users: At the next stage of the project I will test and eventually add require_auth instruction.
+Coding: Make better output of the details of values that return the program. Identify the variables at the output, cleaning the output.
+Subprograms: arrange the core code eventually using functions.
 
 
 
-### 1.3 Deliverable 1 Part 3: Modularity
+## 1.3 Deliverable 1 Part 3: Modularity
 
-The kmac version for the "Deliverable 1" stage ([GitHub link here](https://github.com/huitemagico/kmac/wiki#code-version-of-deliverable-1-stage)) includes the "Implementation of a basic structure for internal and external functions." 
+The kmac version for the "Deliverable 1" stage includes the "Implementation of a basic structure for internal and external functions." 
 
 The "core" in kmac comprises internal functions for testing, while the primary external function, "coordinates," implements the extensibility feature. This allows the programmer, who sets up a specific FSM (*), to fill the matrix indicating flow (pending picture).
 
-#### 1.4 Deliverable 1 Part 4: Extensible Functions
+### Issues and challenges: 
+About the external functions, make an comprehensive documentation for use the parametric feature of the kmac, this is, the definition of the flow of the FSM with filling the matrix, and adding the functions (user and kreator) filling another matrix. This feature is running at deliverable 1 version, but is necessary cleaning and documentation.
+
+## 1.4 Deliverable 1 Part 4: Extensible Functions
 
 Per the requirement, the program has to "Incorporate parametric components with declarative functionality to enable the use of extensible functions with component reuse." 
 
 The filling of the matrix that represent the flow of the FSM, is an instance of "declarative programming" because there is no "logic" coded. The program's logic resides in the "core," and it's advisable not to modify this core code.
 Besides this, the external module can contain the "Functions Matrix", where the user AND the kreator defines their transactions.
 
-#### 1.5 Deliverable 1 Part 5: About the Shells
+### Issues and challenges: 
+Already mentioned, documentation and cleaning. Make better use of RUST specific instructions related to pack functions and objects.
+
+## 1.5 Deliverable 1 Part 5: About the Shells
 
 The following shells are basic development and test utility shell scripts:
 
@@ -151,7 +166,10 @@ The following shells are basic development and test utility shell scripts:
     bld.sh for building
     identities.sh for setting up the kreator identity for testing and retrieving their public key.
     runk1.sh for running the contract (edit runk1.sh with the kreator's identity obtained from identities.sh).
+    read* for see the values stored at the storage.
 
+### Issues and challenges: 
+The shells can show in detail the flow of the program, so I need to prepare a complete pack of shells for doing that.
 
 ## 1.6 Deliverable 1 part 6:Testing of the KMAC version with above explained modules
 (1) reading the stored values:
@@ -168,6 +186,42 @@ paragraph "Transactions Implemented")
 
 (2) kreator send his own address
 Considering the state A (see above) of the contract, this trx must put the contract in the next state.
+Run the runk1.sh gives the following:
+
+[7,512,0,2,["kmac1b=deliverable1='prod' 2.0 Nov102023-","savekad","savekad","KeyExists","bad trx!(err panic) KeyExists","trueley22","(savekadmessage)KSTADR existed!-panic?","trueley22","(savekad)stored==new (bad flow of init?)","trueley22","azulblu","savekad"],true,1,2,9999,6,7,8]
+
+The output explained:
+7,512,0,2 : doesnt matter at this version.
+
+kmac1b=deliverable1='prod' 2.0 Nov102023- : name of the version
+
+"savekad","savekad": former and current transaction.
+
+"KeyExists" : main condition detected by the program, in this case, means that the kreator already has a key at the storage
+
+"bad trx!(err panic) KeyExists","trueley22","(savekadmessage)KSTADR existed!-panic?","trueley22","(savekad)stored==new (bad flow of init?)","trueley22","azulblu","savekad"],true,1,2,9999,6,7,8 : bunch of several log messages and other conditions. 
+
+The takeaways of this transaction is that the kreator store (again) his address at the storage.
+
+ read* shell shows: 
+KSTADR,"""GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF"""
+COUNTER,512
+B1STAD,"""GA2YUQ7TWIAA6SBUP6TRN5NVQXCP2VMBJY3FYX4NSWS4PGTEBNOJNE5L"""
+MCSTAT,"""A"""
+
+
+runk31.sh gives the following:
+[6,515,0,2,["kmac1b=deliverable1='prod' 2.0 Nov102023-","savekad","cldrst","cldrst","A","trueley22","trueley22","trueley22","trueley22","cldrst","azulblu","cldrst"],true,1,2,9999,6,7,8]
+In this case the transaction was "cldrst" (cold reset) and the current state of the contract is "A".
+
+runb1.sh gives:
+
+[7,518,0,2,["kmac1b=deliverable1='prod' 2.0 Nov102023-","cldrst","svb1adr","trueley22","trueley22","trueley22","trueley22","trueley22","trueley22","trueley22","azulblu","svb1adr"],true,1,2,9999,6,7,8]
+
+In this case the trx was "svb1adr" means "set buyer address".
+
+
+
 
 
 ## 1.7 Deliverable 1 part 7:How to measure completion of Deliverable 1:
