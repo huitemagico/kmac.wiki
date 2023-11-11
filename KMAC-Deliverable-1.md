@@ -63,8 +63,9 @@ It's crucial that the kreator is the first to send this transaction. Otherwise, 
 
 Note about the design and modularity: Even the kreator's transactions, originally considered part of the core in a non-extensible manner, now follow the same design as the user transactions. This design allows for the extension of the sequence of transactions for contract initialization and administrative transactions when the contract is in a normal regimen, by simply updating the "external" module called "mimodulo."
 
-## Diagram of Kreator Actions
+## The Core Initialization of the Contract as an FSM Model
 ![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
+The design of the "contract initialization" stage can be modeled as an FSM.
 
 The diagram above shows an FSM flow depicting the actions using the 'kreator' to initialize the contract.
 
@@ -76,10 +77,12 @@ The 'set' transaction stores the kreator address in the storage, advancing the c
 Following this, there will be an 'activation' transaction (not included in deliverable 1 version) that transitions the contract to the 'normal state,' allowing the buyer to send transactions.
 
 
+## Diagram of Kreator Actions
+Regarding the initialization, here we can use the follwing "Diagram of Contract Life Cycle"
 
-## The Core Initialization of the Contract as an FSM Model
+![Diagram of Contract Life Cycle](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png)
 
-Regarding the initialization: The design of the "contract initialization" stage can be modeled as an FSM. View the diagram "FSM init stage of the contract" [here](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png).
+The diagram shows the steps form the cod reset of the contract (init stage) to the step at "normal state" (permanent regime)
 
 ## (b) Kreator Duty (2): Setting the Buyer Address
 
