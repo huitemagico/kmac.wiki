@@ -58,8 +58,19 @@ It's crucial that the kreator is the first to send this transaction. Otherwise, 
 
 Note about the design and modularity: Even the kreator's transactions, originally considered part of the core in a non-extensible manner, now follow the same design as the user transactions. This design allows for the extension of the sequence of transactions for contract initialization and administrative transactions when the contract is in a normal regimen, by simply updating the "external" module called "mimodulo."
 
-Please refer to the explanation of the "Diagram of Kreator Actions" (see below). 
+## Diagram of Kreator Actions
 ![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
+
+The diagram above shows an FSM flow depicting the actions using the 'kreator' to initialize the contract.
+
+The 'cold reset' transaction is mandatory, meaning the core logic (*) does not verify the current state to execute this transaction.
+As a result, the contract transitions to the initial stage 'A.'
+
+The 'set' transaction stores the kreator address in the storage, advancing the contract stage to 'B.'
+
+Following this, there will be an 'activation' transaction (not included in deliverable 1 version) that transitions the contract to the 'normal state,' allowing the buyer to send transactions.
+
+
 
 ## The Core Initialization of the Contract as an FSM Model
 
