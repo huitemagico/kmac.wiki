@@ -56,7 +56,8 @@ It's crucial that the kreator is the first to send this transaction. Otherwise, 
 Note about the design and modularity: Even the kreator's transactions, originally considered part of the core in a non-extensible manner, now follow the same design as the user transactions. This design allows for the extension of the sequence of transactions for contract initialization and administrative transactions when the contract is in a normal regimen, by simply updating the "external" module called "mimodulo."
 
 Please refer to the explanation of the "Diagram of Kreator Actions" (see below). 
-[here] (https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
+![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
+
 ## The Core Initialization of the Contract as an FSM Model
 
 Regarding the initialization: The design of the "contract initialization" stage can be modeled as an FSM. View the diagram "FSM init stage of the contract" [here](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png).
