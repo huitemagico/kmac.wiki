@@ -1,7 +1,9 @@
 # KMAC Deliverable 1
-This is the documentation for KMAC deliverable 1. 
+# About
+This is the documentation for the "Deliverable 1" of [KMAC project] (https://github.com/huitemagico/kmac). 
 
 It contains a description of the functionality, design, how to use it, as well as the issues and challenges.
+The "Deliverable 1" models and implement part of an "Vending Machine Example", mainly the administrator transactions that prepare the machine for receive user transactions. Are described several issues and chalenges on the coding and completeness.
 
 The main page of kmac wiki is at https://github.com/huitemagico/kmac/wiki
 
@@ -25,8 +27,8 @@ The concept has been accomplished, and the roles of the shells (in this and futu
 
 **Please see the details of the achievements on the next paragraphs.**
 
-## Naming and explanation of this documentation
-The main parts of the "Deliverable 1", are named 1.1, 1.2... etc:
+## Naming and explanation of the chapters of this documentation
+The main parts of the "Deliverable 1", are named 1.1, 1.2... etc.
 
 # 1.1 Deliverable Part 1: Security Role-Based Access Control
 ## 1.1 'Allow List' Implementation
@@ -38,7 +40,7 @@ Explanation: This system comprises two types of users:
 The 'kreator' – acting as the contract administrator.
 The 'user' (referred to as "buyer"), responsible for sending "buyer" transactions.
 
-## About the Kreator and Kreator's Duties
+## About the Kreator's Transactions
 
 ## (a) Kreator Duty (1): Initializing the Contract
 
