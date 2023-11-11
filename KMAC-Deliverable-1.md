@@ -2,22 +2,25 @@
 # About
 This is the documentation for the "Deliverable 1" of [KMAC project] (https://github.com/huitemagico/kmac). 
 
-It contains a description of the functionality, design, how to use it, as well as the issues and challenges.
-The "Deliverable 1" models and implement part of an "Vending Machine Example", mainly the administrator transactions that prepare the machine for receive user transactions. Are described several issues and chalenges on the coding and completeness.
+It contains a description of the functionality, design, usage instructions, as well as the issues and challenges. 'Deliverable 1' models and implements a part of a 'Vending Machine Example', specifically the administrator transactions that prepare the machine to receive user transactions. Various issues and challenges related to coding and completeness are outlined.
 
 The main page of kmac wiki is at https://github.com/huitemagico/kmac/wiki
 
-# Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
+# Deliverable 1: "Proof of Concept (POC) for Design Pattern Implementation"
 ## Date of delivery: November 11, 2023
 ## Code version of "Deliverable 1 stage":
 https://github.com/huitemagico/kmac/tree/main/contracts/kmac1
 
 # Achievements of this deliverable:
 
-## Allow list: The program implement two roles, administrator (kreator) and normal user (buyer).
+## Allow list: 
+The program implements two roles: administrator (kreator) and normal user (buyer).
+For the purpose and project scope, it is sufficient, but a desirable addition could be a Deny List.
+Error management: Not yet accomplished. The original idea was to have a section of code that traps several error conditions. Desirable but pending.
 
 ## Design and coding:
-The deliverable 1 version has nearly completed the design of the final product, particularly the expandable components, parametric functionality, and both internal and external functions.
+The deliverable 1 version has almost completed the design of the final product, particularly the expandable components, parametric functionality, and both internal and external functions.
+It needs the code to be cleaned.
 
 ## Modularity: 
 Basic modularity within the main program exists. Refinement is necessary, especially within the main program, to minimize redundant coding and function implementations.
