@@ -16,7 +16,7 @@ Last version of "Stage-1" (Deliverable-1") at https://github.com/huitemagico/kma
 Once the program is generated on the local disk, see the steps below:
 
 (1)
- ```
+ ```bash
 cargo test -- --nocapture
  ```
 (2) soroban contract build --profile release-with-logs
