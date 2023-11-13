@@ -17,6 +17,7 @@ Once the program is generated on the local disk, see the steps below:
 
 (1)
  ```
+bash
 cargo test -- --nocapture
  ```
 (2) soroban contract build --profile release-with-logs
