@@ -9,7 +9,7 @@ This page contains the steps for installing, run and test the program, correspon
 
  Also refer to official soroban setup instructions: https://soroban.stellar.org/docs/getting-started/setup
 
-## Download the code from github 
+## git clone from github 
 Last version of "Stage-1" (Deliverable-1") at https://github.com/huitemagico/kmac/tree/main/contracts/kmac1
 
 ## cargo, build and run.
