@@ -43,6 +43,7 @@ soroban config identity address buyer
  
 Now copy the kreator address in the following instruction at the "user" parameter below:
 
+```bash
 soroban contract invoke \
     --source kreator \
     --wasm target/wasm32-unknown-unknown/release-with-logs/kmac1b.wasm \
@@ -54,7 +55,7 @@ soroban contract invoke \
     --message "savekad" \
     --buyer "GBGC5LMJOTEYRHND7AY3GMDNTQPHJ22WMUMWKVBD7D746MLAN3OGVXRP" \
     --sender  "kreator"
-
+```
 (5) run the invoke instruction above
 
 (6) for see the values stored:
