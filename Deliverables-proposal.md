@@ -1,7 +1,14 @@
-##About
-This page content the proposal of deliverables done at submission.
-For see how these requirements has been acomplished please see the page 
-"Deliverables advance"
+## About
+This page content the **proposal of deliverables done at submission.**
+
+To see the "Deliverables development", i.e., understand how these deliverables have been transformed into requirements and how these requirements have been executed as functional products, please refer to the page corresponding to the respective stage in the following table.
+
+   | Stage | Page |
+| --- | --- |
+| Stage 1: | [Deliverable-1 Development](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1)|
+| Main page of kmac wiki | [main kmac wiki ](https://github.com/huitemagico/kmac/wiki)|
+
+
 
 # Deliverables
 Note about the deliverables: The following paragraphs (deliverable 1, deliverable 2, etc.) represent the 'deliverables' documented in the offer document. 
