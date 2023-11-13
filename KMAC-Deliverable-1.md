@@ -2,9 +2,19 @@
 # About
 This is the documentation for the "Deliverable 1" of [KMAC project] (https://github.com/huitemagico/kmac). 
 
-It contains a description of the functionality, design, usage instructions, as well as the issues and challenges. 'Deliverable 1' models and implements a part of a 'Vending Machine Example', specifically the administrator transactions that prepare the machine to receive user transactions. Various issues and challenges related to coding and completeness are outlined.
+'Deliverable 1' gives the Proof of Concept of the design. Models and implements a part of a 'Vending Machine Example', specifically the administrator transactions that prepare the machine to receive user transactions. 
 
-The main page of kmac wiki is at https://github.com/huitemagico/kmac/wiki
+Various issues and challenges related to coding and completeness are outlined.
+
+Please see the following table for easy browsing content refered on this page .
+
+   | Content | Description |
+| --- | --- |
+| main page of kmac wiki | [main kmac wiki ](https://github.com/huitemagico/kmac/wiki)|
+| setup|[setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
+| user manual | [user manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual)|
+
+
 
 # Deliverable 1: "Proof of Concept (POC) for Design Pattern Implementation"
 ## Date of delivery: November 11, 2023
