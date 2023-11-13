@@ -97,7 +97,7 @@ In this case the trx was "svb1adr" means "set buyer address".
 
 
 
-##  Errors
+#  Errors
 This chapter displays some errors that may eventually appear:
 
 ### error: HostError: Error(Storage, MissingValue)
