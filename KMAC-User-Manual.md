@@ -32,8 +32,7 @@ See the explanation at https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual
 ## Step 5: Init the buyer address
 run the runb1.sh 
 
-## Step 6: Understand the output
-### read the values stored at storage (see shell read*) 
+## read the values stored at storage : explanation
 
 KSTADR,"""GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF"""   
 (shows the value of the kreator address. This means that the contract has already been initialized)
