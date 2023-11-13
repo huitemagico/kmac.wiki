@@ -13,7 +13,8 @@ KMAC is the project for building a contract, with the SOROBAN-SDK tools.
 ## For what?
 KMAC implements a Finite State Machine template with the purpose of simplifying new developments using this pattern.
 ## How do we build KMAC?
-KMAC  use well-known design patterns to practice these features and provide with that, easily understandable and reusable components.
+The KMAC project intends to utilize well-known smart contract design patterns. The primary aim is to practice implementing these features. The intention is to provide easily understandable and reusable components through this approach.
+
 ## About the architecture?
 KMAC providing extensible functions capabilities. 
 
@@ -27,12 +28,8 @@ You can find the initial idea :-) and explanations in the following document:
 But the updated versions are in this wiki.
 
 ## For installing the environment "from Zero" 
-I have a document related to the 'father' project 'echo2'.
-Please refer to this document to find instructions on how to set up the environment for running KMAC.
-[echo2 tutorial Document](https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf)
+Please refer to [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)
  
-
-
 #  Purpose of this WIKI: 
 The purpose is to maintain easily updatable documentation that explain features, challenges, and issues for each version of KMAC.
 
