@@ -27,7 +27,7 @@ You can find the initial idea :-) and explanations in the following document:
 [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
 But the updated versions are in this wiki.
 
-## For installing the environment "from Zero" 
+## For installing the environment 
 Please refer to [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)
  
 #  Purpose of this WIKI: 
