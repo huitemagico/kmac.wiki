@@ -4,12 +4,12 @@ Rev. 11-11-2023
 This page contains the steps for installing, run and test the program, corresponding to the "Stage-1" ("Deliverable-1") version.
 
 
-## Environment setup 
- [Please see this Document](https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf)
+## (1) Environment setup 
 
- Also refer to official soroban setup instructions: https://soroban.stellar.org/docs/getting-started/setup
+ Please refer to official soroban setup instructions: https://soroban.stellar.org/docs/getting-started/setup
+ The RUSTC version should be rustc 1.72 or newer.
 
-## git clone from github 
+## (2) git clone from github 
 Last version of "Stage-1" (Deliverable-1") at https://github.com/huitemagico/kmac/tree/main/contracts/kmac1
 
 ## cargo, build and run.
