@@ -35,6 +35,8 @@ run the runk1.sh (obtained at setup stage)
 ## Step 5: Init the buyer address
 run the runb1.sh 
 
+# Explanations
+
 ## read the values stored at storage : explanation
 
 KSTADR,"""GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF"""   
