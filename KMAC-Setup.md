@@ -3,6 +3,15 @@ Rev. 11-11-2023
 ## About
 This page contains the steps for installing, run and test the program, corresponding to the "Stage-1" ("Deliverable-1") version.
 
+## IMPORTANT!!
+The setup use soroban version: 
+```bash
+$ soroban -V
+soroban 20.0.0-rc2 (1c49aed3badc374d46b340b5212a745703c524b2)
+```
+( I am working for pack the Deliverable-1 version in a DOCKER platform :-/ )
+
+
 
 ## (1) Environment setup 
 
@@ -13,10 +22,12 @@ This page contains the steps for installing, run and test the program, correspon
 Last version of "Stage-1" (Deliverable-1") at https://github.com/huitemagico/kmac/tree/main/contracts/kmac1
 
 ## cargo, build and run.
-Once the program is generated on the local disk, see the steps below:
+Once the program is downloaded on the local disk, see the steps below:
 
 (1)
  ```bash
+cd kmac1
+
 cargo test -- --nocapture
  ```
 Note: the --nocapture  explanation:
@@ -39,7 +50,7 @@ soroban config identity address kreator && \
 soroban config identity address buyer
 ```
 
-(4) The output of the precedente instruction, gives the 'kreator address'.
+(4) The output of the precedent instruction, gives the 'kreator address'.
  
 Now copy the kreator address in the following instruction at the "user" parameter below:
 
@@ -59,10 +70,13 @@ soroban contract invoke \
 (5) run the invoke instruction above
 
 (6) for see the values stored:
+```bash
 soroban contract read --id 1 --key KSTADR
 soroban contract read --id 1 --key COUNTER
 soroban contract read --id 1 --key B1STAD
 soroban contract read --id 1 --key MCSTAT
+
+```
 
 (7) Understanding the process
 At this step, the contract is prepared for receive the transactions included at the "Stage-1" (Deliverables-1).
