@@ -6,13 +6,21 @@
 ## Step 1: preparing the environment
 For this, please see https://github.com/huitemagico/kmac/wiki/KMAC-Setup
 
-## Step 2: see the initial values stores
+## Step 2: Cold reset the contract
+run runk31.sh
+
+## Step 3: see the initial values stores
 readcont.sh
 
-## Step 3: Init the contract, send savekadd transaction
+## Step 4: Init the contract, send savekadd transaction
 run the runk1.sh (obtained at setup stage)
+See the explanation at https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#kreator-send-his-own-address-explained
 
-## Step 4: Understand the output
+
+## Step 5: Init the buyer address
+run the runb11.sh 
+
+## Step 6: Understand the output
 ### read the values stored at storage (see shell read*) 
 
 KSTADR,"""GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF"""   
@@ -24,11 +32,6 @@ B1STAD,"""GA2YUQ7TWIAA6SBUP6TRN5NVQXCP2VMBJY3FYX4NSWS4PGTEBNOJNE5L"""
 MCSTAT,"""A"""
 (shows the state of the contract. A is the very initial state. In this version I have no implemented more transactions...see
 paragraph "Transactions Implemented")
-
-
-
-## Step 5: Init the buyer address
-run the runb11.sh 
 
 
 ### kreator send his own address: explained
