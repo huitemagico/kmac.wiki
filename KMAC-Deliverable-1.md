@@ -1,15 +1,18 @@
 # KMAC Deliverable 1
 # About
-This is the documentation for the "Deliverable 1" of [KMAC project] (https://github.com/huitemagico/kmac). 
+This is the documentation for the development of "Deliverable 1" of [KMAC project] (https://github.com/huitemagico/kmac). 
 
-'Deliverable 1' gives the Proof of Concept of the design. Models and implements a part of a 'Vending Machine Example', specifically the administrator transactions that prepare the machine to receive user transactions. 
+'Deliverable 1' gives the Proof of Concept of the design. 
+
+Models and implements a part of a 'Vending Machine Example', specifically the administrator transactions that prepare the machine to receive user transactions. 
 
 Various issues and challenges related to coding and completeness are outlined.
 
 Please see the following table for easy browsing content refered on this page .
 
-   | Content | Description |
+   | Description |Page  |
 | --- | --- |
+| Deliverables-proposal | [Deliverables-proposal](https://github.com/huitemagico/kmac/wiki/Deliverables-proposal)|
 | KMAC main page | [KMAC main page](https://github.com/huitemagico/kmac)|
 | main page of kmac wiki | [main kmac wiki ](https://github.com/huitemagico/kmac/wiki)|
 | setup|[setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
