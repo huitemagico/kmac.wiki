@@ -19,10 +19,12 @@ For this, please see https://github.com/huitemagico/kmac/wiki/KMAC-Setup
 ### Step 2: Cold reset the contract
 run runk31.sh
 
-See https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#runk31sh-output-explained
+[See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#runk31sh-output-explained)
 
 ### Step 3: see the initial values stores
 readcont.sh
+
+[See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#read-the-values-stored-at-storage--explanation)
 
 ### Step 4: Init the contract, send savekadd transaction
 run the runk1.sh (obtained at setup stage)
@@ -47,6 +49,8 @@ paragraph "Transactions Implemented")
 
 
 ### kreator send his own address: explained
+
+**The creator has stored their address (for the first or subsequent times) in the storage.**
 ![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
 "Diagram of the Finite State Machine of KMAC"
 
@@ -56,17 +60,14 @@ Run the runk1.sh gives the following:
 [7,512,0,2,["kmac1b=deliverable1='prod' 2.0 Nov102023-","savekad","savekad","KeyExists","bad trx!(err panic) KeyExists","trueley22","(savekadmessage)KSTADR existed!-panic?","trueley22","(savekad)stored==new (bad flow of init?)","trueley22","azulblu","savekad"],true,1,2,9999,6,7,8]
 
 The output explained:
-7,512,0,2 : doesnt matter at this version.
+   | Output message |Description  |
+| --- | --- |
+| 7,512,0,2  | doesnt matter at this version.|
+| "savekad","savekad" |former and current transaction|
+| "KeyExists" | main condition detected by the program, in this case, means that the kreator already has a key at the storage.|
+| "bad trx!(err panic) KeyExists","trueley22","(savekadmessage)KSTADR existed!-panic?","trueley22","(savekad)stored==new (bad flow of init?)","trueley22","azulblu","savekad"],true,1,2,9999,6,7,8 | bunch of log messages and other conditions, useful for Developer |
 
-kmac1b=deliverable1='prod' 2.0 Nov102023- : name of the version
 
-"savekad","savekad": former and current transaction.
-
-"KeyExists" : main condition detected by the program, in this case, means that the kreator already has a key at the storage
-
-"bad trx!(err panic) KeyExists","trueley22","(savekadmessage)KSTADR existed!-panic?","trueley22","(savekad)stored==new (bad flow of init?)","trueley22","azulblu","savekad"],true,1,2,9999,6,7,8 : bunch of several log messages and other conditions. 
-
-**The takeaways of this transaction is that the kreator store (again) his address at the storage.**
 
 ## readcont shell shows: explained
 KSTADR,"""GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF"""
