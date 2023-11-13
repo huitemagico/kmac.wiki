@@ -1,48 +1,49 @@
 # KMAC Setup
 Rev. 11-11-2023
 ## Environment setup 
-  If you want to access a comprehensive documentation for installing all the necessary tools to run the program, 
-  please refer to the KMAC wiki, chapter "For installing the environment from Zero",  <br />
-  at the following link: <br />
-  [KMAC wiki] (https://github.com/huitemagico/kmac/wiki)
+ Please refer to this document to find instructions on how to set up the environment for running KMAC.
+[echo2 tutorial Document](https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf)
 
- ## Fast setup  
-   The basic steps for setup and run kmac are the following: <br />
+## Download the code from github 
+Last version is https://github.com/huitemagico/kmac/tree/main/contracts/kmac1
 
- 1) cargo test <br />
- 2) soroban contract build<br /> 
- 3) identities setup:<br />
+## cargo, build and run.
+
+(1) cargo test -- --nocapture
+
+(2) soroban contract build --profile release-with-logs
+
+(3) identities setup:
+
 We need to set up some identities to use for testing and get their public keys: <br />
+soroban config identity generate kreator && \
+soroban config identity generate buyer && \
+soroban config identity address kreator && \
+soroban config identity address buyer
 
-soroban config identity generate acc1 && \ <br />
-soroban config identity generate acc2 && \ <br />
-soroban config identity address acc1 && \ <br />
-soroban config identity address acc2 <br />
+(4) copy the kreator address in the following instruction at the "user":
 
- 4) You must copy the string obtained and then insert in the runk1.sh script <br />
+soroban contract invoke \
+    --source kreator \
+    --wasm target/wasm32-unknown-unknown/release-with-logs/kmac1b.wasm \
+    --id 1 \
+    -- \
+    kmac\
+     --user GBSWHN23BZS5PGFMTYOZJ5QE77X7E7B4OMENPXKFD3BY6CUOTAW5BMA3     \
+    --value 2 \
+    --message "savekad" \
+    --buyer "GBGC5LMJOTEYRHND7AY3GMDNTQPHJ22WMUMWKVBD7D746MLAN3OGVXRP" \
+    --sender  "kreator"
 
- Note about the shells: each kmac version (kmac1, kmac2, etc) could have updated shells for the respective kmac version.
- These are explained at the corresponding chapter at the
- KMAC wiki. Please refer to chapter title "Shells", at the kmac version.
- For example, for the kmac1 version (first deliverable)please see the chapter https://github.com/huitemagico/kmac/wiki#deliverable-1-about-the-shells<br />
+(5) run the invoke instruction above
 
-soroban contract invoke \ <br />
-    --source acc1 \ <br />
-    --wasm target/wasm32-unknown-unknown/release-with-logs/echo2.wasm \ <br />
-    --id 1 \ <br />
-    -- \ <br />
-    echo2\ <br />
-     --user GCK3W6M5Z3W3JIHJ7M4MTKG4TH2TRMZRBFFKN3TTF6VFTFQYAN5RXPIM     \ <br />
-    --value 2 \ <br />
-    --message "reset" \ <br />
-    --trx "ab" <br />
+Note: see the paragraph  "About the utility shells provided".
 
- 5) run the run0.sh (or the runk1.sh etc. see the explanation above)
-
-## About the shells
+## "About the utility shells provided":
  The following shells are basic development and test utility shell scripts.<br />
- compi.sh for compiling<br />
+ compi.sh for compiling and test<br />
  bld.sh   for build<br />
- run0.sh  for run<br />
- (you must edit run0.sh with the identities obtained in the precedent paragraph)
- (see the above paragraph "Note about the shells")
+ identities.sh 
+ runk1.sh  for run<br />
+ (you must edit runk1.sh with the identity of kreator obtained with identities.sh
+
