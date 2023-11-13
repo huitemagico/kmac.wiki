@@ -3,26 +3,17 @@
 ## About
  This page contains the documentation for run and test the program.
 
-## Main chapter of the utilities shell
-### shell readcont 
-Contains the following instructions:
-soroban contract read --id 1 --key KSTADR
-soroban contract read --id 1 --key COUNTER
-soroban contract read --id 1 --key B1STAD
-soroban contract read --id 1 --key MCSTAT
-
 ## Step 1: preparing the environment
-For this, please see the chapter "setup the environment"
+For this, please see https://github.com/huitemagico/kmac/wiki/KMAC-Setup
 
-## Step 2: cargo, build the contract
-https://github.com/huitemagico/kmac/wiki/KMAC-Setup#cargo-build-and-run
+## Step 2: see the initial values stores
+readcont.sh
 
-## Step 3: Run the identities shell
-## Step 4: editing the runk1 shell
-5 . runk1 for store the kreator address
-6. Understand the output
+## Step 3: Init the contract, send savekadd transaction
+run the runk1.sh (obtained at setup stage)
 
-$ read the values stored at storage (see shell read*) 
+## Step 4: Understand the output
+### read the values stored at storage (see shell read*) 
 
 KSTADR,"""GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF"""   
 (shows the value of the kreator address. This means that the contract has already been initialized)
@@ -34,7 +25,13 @@ MCSTAT,"""A"""
 (shows the state of the contract. A is the very initial state. In this version I have no implemented more transactions...see
 paragraph "Transactions Implemented")
 
-(2) kreator send his own address
+
+
+## Step 5: Init the buyer address
+run the runb11.sh 
+
+
+### kreator send his own address
 Considering the state A (see above) of the contract, this trx must put the contract in the next state.
 Run the runk1.sh gives the following:
 
