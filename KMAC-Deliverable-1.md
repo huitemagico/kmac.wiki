@@ -167,12 +167,12 @@ Make better use of RUST specific instructions related to pack functions and obje
 The following shells are basic development and test utility shell scripts:
     | Shell | Description |
 | --- | --- |
-| compi.sh| Compiles the code. |
-| bld.sh |Builds the project.|
-| identities.sh | Sets up the kreator identity for testing and retrieves their public key.|
-| runk1.sh | Sends "savekad" (saves the kreator address, equivalent to "set").  |
+| [compi.sh](https://github.com/huitemagico/kmac/blob/main/contracts/kmac1/compi.sh)| Compiles the code. |
+| [bld.sh](https://github.com/huitemagico/kmac/blob/main/contracts/kmac1/bld.sh)|Builds the project.|
+| [identities.sh](https://github.com/huitemagico/kmac/blob/main/contracts/kmac1/identities.sh) | Sets up the kreator identity for testing and retrieves their public key.|
+| [runk1.sh](https://github.com/huitemagico/kmac/blob/main/contracts/kmac1/runk1.sh) | Sends "savekad" (saves the kreator address, equivalent to "set").  |
 | ... |Note: Modify runk1.sh with the kreator's identity obtained from identities.sh.|
-| read* | Displays the values stored in the storage. |
+| [readcont.sh](https://github.com/huitemagico/kmac/blob/main/contracts/kmac1/readcont.sh) | Displays the values stored in the storage. |
 
      
 
@@ -180,7 +180,7 @@ The following shells are basic development and test utility shell scripts:
 
 ### About the shells: Issues and challenges: 
 The next version will provide clearer descriptions for each shell script's functionality.
-The shell scripts can demonstrate the program's flow in detail. Therefore, I need to assemble a comprehensive set of shell scripts to accomplish this."
+The shell scripts can demonstrate the program's flow in detail. Therefore, I need to assemble a comprehensive set of shell scripts to accomplish this.
 
 
 ## 1.6 Deliverable 1 part 6: Testing the KMAC version with the modules explained above.
