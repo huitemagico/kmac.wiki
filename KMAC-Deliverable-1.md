@@ -10,7 +10,7 @@ Please see the following table for easy browsing content refered on this page .
 
    | Content | Description |
 | --- | --- |
-| KMAC main page | [KMAC main page] (https://github.com/huitemagico/kmac)|
+| KMAC main page | [KMAC main page](https://github.com/huitemagico/kmac)|
 | main page of kmac wiki | [main kmac wiki ](https://github.com/huitemagico/kmac/wiki)|
 | setup|[setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
 | user manual | [user manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual)|
