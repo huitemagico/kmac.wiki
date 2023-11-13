@@ -1,16 +1,19 @@
 # KMAC Setup
 Rev. 11-11-2023
 ## About
-This page contains the steps for installing, run and test the program.
-The shell scripts should be updated to the current version.
+This page contains the steps for installing, run and test the program, corresponding to the "Stage-1" ("Deliverable-1") version.
+
 
 ## Environment setup 
  [echo2 tutorial Document](https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf)
 
+ Also refer to official soroban setup instructions: https://soroban.stellar.org/docs/getting-started/setup
+
 ## Download the code from github 
-Last version is https://github.com/huitemagico/kmac/tree/main/contracts/kmac1
+Last version of "Stage-1" (Deliverable-1") at https://github.com/huitemagico/kmac/tree/main/contracts/kmac1
 
 ## cargo, build and run.
+Once the program is generated on the local disk, see the steps below:
 
 (1) cargo test -- --nocapture
 
@@ -19,6 +22,8 @@ Last version is https://github.com/huitemagico/kmac/tree/main/contracts/kmac1
 (3) identities setup:
 
 We need to set up some identities to use for testing and get their public keys: <br />
+For this, run the following shell commands:
+
 soroban config identity generate kreator && \
 
 soroban config identity generate buyer && \
@@ -27,7 +32,9 @@ soroban config identity address kreator && \
 
 soroban config identity address buyer
 
-(4) copy the kreator address in the following instruction at the "user":
+(4) The output of the precedente instruction, gives the 'kreator address'.
+ 
+Now copy the kreator address in the following instruction at the "user":
 
 soroban contract invoke \
     --source kreator \
@@ -50,6 +57,8 @@ soroban contract read --id 1 --key B1STAD
 soroban contract read --id 1 --key MCSTAT
 
 (7) Understanding the process
+At this step, the contract is prepared for receive the transactions included at the "Stage-1" (Deliverables-1).
+
 Please see the chapter https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
 
 (8) More on playing with the program
