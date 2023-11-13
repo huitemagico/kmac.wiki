@@ -26,6 +26,7 @@ readcont.sh
 
 ### Step 4: Init the contract, send savekadd transaction
 run the runk1.sh (obtained at setup stage)
+
 [See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#kreator-send-his-own-address-explained)
 
 
