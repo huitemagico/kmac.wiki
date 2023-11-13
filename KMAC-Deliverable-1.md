@@ -196,5 +196,5 @@ Documentation published in dev.to (pending) and on KMAC github repository
 Estimated date of completion: November 10 2023 (2 weeks from october 27, 2023)
 
 # Index of images
-![kmac address diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacaddress03a.png)
-Fig. kmac address diagram
+[kmac address auth idea](https://github.com/huitemagico/kmac/blob/main/pictures/kmacaddress03a.png)
+Fig. "kmac address auth idea". Idea of how I can understand :-) [auth](https://docs.rs/soroban-sdk/20.0.0-rc2/soroban_sdk/struct.Address.html#method.require_auth)
