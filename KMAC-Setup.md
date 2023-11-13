@@ -9,7 +9,7 @@ The setup use soroban version:
 $ soroban -V
 soroban 20.0.0-rc2 (1c49aed3badc374d46b340b5212a745703c524b2)
 ```
-( **I am working for pack the Deliverable-1 version in a DOCKER platform :-/ **)
+ **(I am working for pack the Deliverable-1 version in a DOCKER platform :-/ )**
 
 
 
