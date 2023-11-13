@@ -12,21 +12,21 @@
 | runb1.sh| Set the buyer address. Equivalent to "activation" the machine. Not state change in this version.|
 | readcont.sh | See the values stored|
 
-
-## Step 1: preparing the environment
+# Details of transactions 
+### Step 1: preparing the environment
 For this, please see https://github.com/huitemagico/kmac/wiki/KMAC-Setup
 
-## Step 2: Cold reset the contract
+### Step 2: Cold reset the contract
 run runk31.sh
 
 See https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#runk31sh-output-explained
 
-## Step 3: see the initial values stores
+### Step 3: see the initial values stores
 readcont.sh
 
-## Step 4: Init the contract, send savekadd transaction
+### Step 4: Init the contract, send savekadd transaction
 run the runk1.sh (obtained at setup stage)
-See the explanation at https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#kreator-send-his-own-address-explained
+[See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#kreator-send-his-own-address-explained)
 
 
 ## Step 5: Init the buyer address
