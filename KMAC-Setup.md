@@ -19,6 +19,10 @@ Once the program is generated on the local disk, see the steps below:
  ```bash
 cargo test -- --nocapture
  ```
+Note: the --nocapture  explanation:
+ [Display Options](https://doc.rust-lang.org/cargo/commands/cargo-test.html#display-options)
+ By default the Rust test harness hides output from test execution to keep results readable. Test output can be recovered (e.g., for debugging) by passing --nocapture to the test binaries:
+
 (2) soroban contract build --profile release-with-logs
 
 (3) identities setup:
