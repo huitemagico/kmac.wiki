@@ -5,7 +5,7 @@ This page contains the steps for installing, run and test the program, correspon
 
 
 ## Environment setup 
- [echo2 tutorial Document](https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf)
+ [Please see this Document](https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf)
 
  Also refer to official soroban setup instructions: https://soroban.stellar.org/docs/getting-started/setup
 
