@@ -29,7 +29,7 @@ Note: the --nocapture  explanation:
 
 We need to set up some identities to use for testing and get their public keys: <br />
 For this, run the following shell commands:
-
+```bash
 soroban config identity generate kreator && \
 
 soroban config identity generate buyer && \
@@ -37,6 +37,7 @@ soroban config identity generate buyer && \
 soroban config identity address kreator && \
 
 soroban config identity address buyer
+```
 
 (4) The output of the precedente instruction, gives the 'kreator address'.
  
