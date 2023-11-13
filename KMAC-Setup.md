@@ -1,5 +1,9 @@
 # KMAC Setup
 Rev. 11-11-2023
+## About
+This page contains the steps for installing, run and test the program.
+The shell scripts should be updated to the current version.
+
 ## Environment setup 
  Please refer to this document to find instructions on how to set up the environment for running KMAC.
 [echo2 tutorial Document](https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf)
@@ -46,4 +50,12 @@ Note: see the paragraph  "About the utility shells provided".
  identities.sh 
  runk1.sh  for run<br />
  (you must edit runk1.sh with the identity of kreator obtained with identities.sh
+
+### shell readcont 
+Contains the following instructions:
+soroban contract read --id 1 --key KSTADR
+soroban contract read --id 1 --key COUNTER
+soroban contract read --id 1 --key B1STAD
+soroban contract read --id 1 --key MCSTAT
+
 
