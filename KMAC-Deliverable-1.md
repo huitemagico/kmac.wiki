@@ -12,11 +12,11 @@ Please see the following table for easy browsing content refered on this page .
 
    | Description |Page  |
 | --- | --- |
-| Deliverables-proposal | [Deliverables-proposal](https://github.com/huitemagico/kmac/wiki/Deliverables-proposal)|
-| KMAC main page | [KMAC main page](https://github.com/huitemagico/kmac)|
-| main page of kmac wiki | [main kmac wiki ](https://github.com/huitemagico/kmac/wiki)|
-| setup|[setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
-| user manual | [user manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual)|
+| Deliverables proposal | [Deliverables-proposal](https://github.com/huitemagico/kmac/wiki/Deliverables-proposal)|
+| KMAC project README main page | [KMAC main page](https://github.com/huitemagico/kmac)|
+| Main page of kmac wiki documentation | [main kmac wiki ](https://github.com/huitemagico/kmac/wiki)|
+| How setup the stage-1 KMAC contract|[setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
+| User manual: How play the running program | [user manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual)|
 
 
 
