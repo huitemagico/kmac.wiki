@@ -18,12 +18,11 @@ Note : The following paragraphs (deliverable 1, deliverable 2, etc.) represent t
 
 These are the 'conditions of satisfaction' for the customer, in this case, the SCF team.
 
-To view the updated documentation that explains 'how' each deliverable meets the 'conditions of satisfaction' (as well as any issues, problems, pending tasks, or new features) for each KMAC version (KMAC1, KMAC2, etc.), please refer to the corresponding chapter in the KMAC wiki
-For instance, for "Deliverable 1" please see the chapter at link: https://github.com/huitemagico/kmac/wiki#deliverable-1-proof-of-concept-poc-for-design-pattern-implementation
+To review the updated documentation detailing 'how' each deliverable meets the 'conditions of satisfaction', including any issues, problems, pending tasks, or new features, for each KMAC version (KMAC1, KMAC2, etc.), please refer to the respective chapter in the KMAC wiki. The URL pages are described as the "Note of the current state of development" in the following paragraphs.
 
 
 ## Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
-**Note: see the current state of development at** [Deliverables-1 ](https://github.com/huitemagico/kmac/wiki#deliverable-1-proof-of-concept-poc-for-design-pattern-implementation)
+**Note of the current state of development: see the current state of development at** [Deliverables-1 ](https://github.com/huitemagico/kmac/wiki#deliverable-1-proof-of-concept-poc-for-design-pattern-implementation)
 
 Brief Description: Design, coding, and documentation of functional code components using soroban-sdk.   <br />
 This includes the following features:<br />
