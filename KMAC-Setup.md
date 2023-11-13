@@ -40,7 +40,7 @@ soroban config identity address buyer
 
 (4) The output of the precedente instruction, gives the 'kreator address'.
  
-Now copy the kreator address in the following instruction at the "user":
+Now copy the kreator address in the following instruction at the "user" parameter below:
 
 soroban contract invoke \
     --source kreator \
