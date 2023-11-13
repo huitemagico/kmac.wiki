@@ -8,7 +8,7 @@ Models and implements a part of a 'Vending Machine Example', specifically the ad
 
 Various issues and challenges related to coding and completeness are outlined.
 
-Please see the following table for easy browsing content refered on this page .
+Please refer to the following table for convenient access to the content mentioned on this page.
 
    | Description |Page  |
 | --- | --- |
