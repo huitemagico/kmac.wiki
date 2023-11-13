@@ -2,12 +2,24 @@
  Rev 11-12-2023 Deliverable 1
 ## About
  This page contains the documentation for run and test the program.
+## The sequence of transactions takeaways:
+
+   | Command |Description  |
+| --- | --- |
+| kmac setup | [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
+| runk31.sh | Cold reset the machine|
+| runk1.sh | Set the kreator address. Equivalent to "set" the machine. Not state change in this version.|
+| runb1.sh| Set the buyer address. Equivalent to "activation" the machine. Not state change in this version.|
+| readcont.sh | See the values stored|
+
 
 ## Step 1: preparing the environment
 For this, please see https://github.com/huitemagico/kmac/wiki/KMAC-Setup
 
 ## Step 2: Cold reset the contract
 run runk31.sh
+
+See https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#runk31sh-output-explained
 
 ## Step 3: see the initial values stores
 readcont.sh
@@ -18,7 +30,7 @@ See the explanation at https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual
 
 
 ## Step 5: Init the buyer address
-run the runb11.sh 
+run the runb1.sh 
 
 ## Step 6: Understand the output
 ### read the values stored at storage (see shell read*) 
@@ -36,6 +48,7 @@ paragraph "Transactions Implemented")
 
 ### kreator send his own address: explained
 ![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
+"Diagram of the Finite State Machine of KMAC"
 
 Considering the state A (see above) of the contract, this trx must put the contract in the next state.
 Run the runk1.sh gives the following:
@@ -69,6 +82,8 @@ MCSTAT,"""A"""
 [6,515,0,2,["kmac1b=deliverable1='prod' 2.0 Nov102023-","savekad","cldrst","cldrst","A","trueley22","trueley22","trueley22","trueley22","cldrst","azulblu","cldrst"],true,1,2,9999,6,7,8]
 
 In this case the transaction was "cldrst" (cold reset) and the current state of the contract is "A".
+
+At the picture above "Diagram of the Finite State Machine of KMAC",  the state "A" is the "formal" initial state of the machine.
 
 ##runb1.sh output explained:
 
