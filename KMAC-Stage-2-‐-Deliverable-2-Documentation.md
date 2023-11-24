@@ -8,21 +8,30 @@ The Stage 2 build encompasses the entire process of one example of Finite State 
 For an explanation of the FSM model, please refer to Wikipedia. 
 https://en.wikipedia.org/wiki/Finite-state_machine
 
+https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
+
 For the KMAC model, consult the 'Vending Machine Model' documentation. Refer to the accompanying picture.
-## The Buyer process as an FSM Model
-![kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)
 
-Fig.1 This diagram shows the "buyer process". For understand the previous stage "kreator stage" see the figure below.
 
-## The Core Initialization of the Contract as an FSM Model
+## The complete Vending machine process
+### Stage (I) The Core Initialization of the Contract
 ![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
 
+Fig.1 This diagram above shows the "kreator process".
+ See the explanation at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
 
+### Stage (II)  The Buyer process 
+![kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)
+
+Fig.2 This diagram shows the "buyer process". 
 
 ## Step Init:
-The creator initializes the contract. This action sets the contract state to 'C,' the 'Normal buyer state.'
+This is the Stage (I) The Core Initialization of the Contract
+The creator initializes the contract. This action sets the machine state to 'C,' the 'Normal buyer state.'
 
 ## Step Normal Buyer:
+This is the Stage (II)
+
 The buyer sends the 'Blend selection,' instructing the machine to transition to state 'E,' 'Waiting Payment.' 
 
 From the 'Waiting Payment' state, the machine can transition to two main states. 
@@ -33,5 +42,5 @@ The transaction for this involves a 'Supervisor Operation,' a transaction sent b
 
 Error conditions sent by sensors can transfer the machine to 'G,' an error state, from which it can go to 'C' or another exception state.
 
-Note: The kmac implements the transitions indicated in the diagram with a blue color. Refer to the figure.
+** Note: The kmac implements the transitions indicated in the diagram with a blue color. Refer to the figure.**
 
