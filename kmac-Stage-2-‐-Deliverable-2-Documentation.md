@@ -6,6 +6,7 @@ The Stage 2 build encompasses the entire process of one example of Finite State 
 
 Overview:
 For an explanation of the FSM model, please refer to Wikipedia. 
+https://en.wikipedia.org/wiki/Finite-state_machine
 
 For the KMAC model, consult the 'Vending Machine Model' documentation. Refer to the accompanying picture.
 
