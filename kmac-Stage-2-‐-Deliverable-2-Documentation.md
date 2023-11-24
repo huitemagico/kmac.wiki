@@ -1,21 +1,22 @@
-About this page
+## About this page
 
 This is the documentation page for 'kmac Stage 2 - Deliverable 2 Documentation.'
 
 The Stage 2 build encompasses the entire process of one example of Finite State Machine (FSM), specifically a model for a 'Vending Coffee Machine.'
 
-Overview:
+## Overview:
 For an explanation of the FSM model, please refer to Wikipedia. 
 https://en.wikipedia.org/wiki/Finite-state_machine
 
 For the KMAC model, consult the 'Vending Machine Model' documentation. Refer to the accompanying picture.
 
-https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png
+![kmac2 deliverable2 FSM] (https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)
 
-Step Init:
+
+## Step Init:
 The creator initializes the contract. This action sets the contract state to 'C,' the 'Normal buyer state.'
 
-Step Normal Buyer:
+## Step Normal Buyer:
 The buyer sends the 'Blend selection,' instructing the machine to transition to state 'E,' 'Waiting Payment.' 
 
 From the 'Waiting Payment' state, the machine can transition to two main states. 
