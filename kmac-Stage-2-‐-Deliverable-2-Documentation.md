@@ -9,6 +9,8 @@ For an explanation of the FSM model, please refer to Wikipedia.
 
 For the KMAC model, consult the 'Vending Machine Model' documentation. Refer to the accompanying picture.
 
+https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png
+
 Step Init:
 The creator initializes the contract. This action sets the contract state to 'C,' the 'Normal buyer state.'
 
