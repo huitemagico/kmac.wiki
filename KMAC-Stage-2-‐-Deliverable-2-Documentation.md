@@ -15,6 +15,8 @@ For the KMAC model, consult the 'Vending Machine Model' documentation. Refer to 
 Fig.1 This diagram shows the "buyer process". For understand the previous stage "kreator stage" see the figure below.
 
 ## The Core Initialization of the Contract as an FSM Model
+![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
+
 
 
 ## Step Init:
