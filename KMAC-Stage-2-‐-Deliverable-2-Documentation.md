@@ -12,6 +12,10 @@ For the KMAC model, consult the 'Vending Machine Model' documentation. Refer to 
 ## The Buyer process as an FSM Model
 ![kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)
 
+Fig.1 This diagram shows the "buyer process". For understand the previous stage "kreator stage" see the figure below.
+
+## The Core Initialization of the Contract as an FSM Model
+
 
 ## Step Init:
 The creator initializes the contract. This action sets the contract state to 'C,' the 'Normal buyer state.'
