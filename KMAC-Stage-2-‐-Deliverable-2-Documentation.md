@@ -23,7 +23,7 @@ Fig.1 This diagram above shows the "kreator process".
 ### Stage (II)  The Buyer process 
 ![kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)
 
-Fig.2 This diagram shows the "buyer process". 
+Fig.2 This diagram shows the "buyer process". The "Kreator flow" indicates the Stage I.
 
 ## Step Init:
 This is the Stage (I) The Core Initialization of the Contract
