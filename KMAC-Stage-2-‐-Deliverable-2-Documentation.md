@@ -9,8 +9,8 @@ For an explanation of the FSM model, please refer to Wikipedia.
 https://en.wikipedia.org/wiki/Finite-state_machine
 
 For the KMAC model, consult the 'Vending Machine Model' documentation. Refer to the accompanying picture.
-
-![kmac2 deliverable2 FSM] (https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)
+## The Buyer process as an FSM Model
+![kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)
 
 
 ## Step Init:
