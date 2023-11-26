@@ -9,7 +9,9 @@ The setup use soroban version:
  The RUSTC version should be rustc 1.72 or newer.
 
 ## (2) git clone from github 
-Last version of "Stage-2" (in process) at https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation
+Last version of program at
+https://github.com/huitemagico/kmac
+See the doc at https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation
 
 ```
 Th following steps have been tested in a Mac OS Monterey 12.5.1, and Ubuntu 22.4
