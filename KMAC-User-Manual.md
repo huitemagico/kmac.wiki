@@ -1,5 +1,5 @@
 # KMAC User Manual
- Rev 11-12-2023 Deliverable 1
+ Rev December 03, 2023 Deliverable 2
 ## About
  This page contains the documentation for run and test the program.
 ## The sequence of transactions takeaways:
@@ -7,9 +7,12 @@
    | Command |Description  |
 | --- | --- |
 | kmac setup | [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
-| runk31.sh | Cold reset the machine|
-| runk1.sh | Set the kreator address. Equivalent to "set" the machine. Not state change in this version.|
-| runb1.sh| Set the buyer address. Equivalent to "activation" the machine. Not state change in this version.|
+| cldrst.sh | Cold reset the machine|
+| rstkadm.sh | Set the kreator address. Equivalent to "set" the machine. Not state change in this version.|
+| svb1adr.sh| Set the buyer address. Equivalent to "activation" the machine. Not state change in this version.|
+| selcofb.sh| Select coffee blend.|
+| buypay.sh| Buyer payment.|
+| retact.sh| Return to activation state. The vending machine is prepared for another buyer.|
 | readcont.sh | See the values stored|
 
 # Details of transactions 
@@ -17,7 +20,7 @@
 For this, please see https://github.com/huitemagico/kmac/wiki/KMAC-Setup
 
 ### Step 2: Cold reset the contract
-run runk31.sh
+run cldrst.sh
 
 [See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#runk31sh-output-explained)
 
@@ -26,18 +29,43 @@ readcont.sh
 
 [See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#read-the-values-stored-at-storage--explanation)
 
-### Step 4: Init the contract, send savekadd transaction
-run the runk1.sh (obtained at setup stage)
+### Step 4: Init the contract, send rstkadm.sh transaction
+run the rstkadm.sh 
 
 [See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#kreator-send-his-own-address-explained)
 
 
 ## Step 5: Init the buyer address
-run the runb1.sh 
+run the svb1adr.sh
 
 # Explanations
 
-## read the values stored at storage : explanation
+## read the values stored at storage readcont.sh: explanation
+aiglesiasvera@tortola:~/aivwork/kmac/contracts/kmac2$ readcon*
+Read key COUNTER network AIVNET
+Id en .soroban=
+CAB2IUGYA6H2WQAIRKQH3AL6WCIMWTYEMK3GFFCWJUON2Z5BQW3RNUA5
+-rw-rw-r-- 1 aiglesiasvera aiglesiasvera   57 dic  2 14:24 .soroban/kmac2-id
+
+.soroban/network:
+total 12
+drwxrwxr-x 2 aiglesiasvera aiglesiasvera 4096 dic  2 14:19 .
+drwxrwxr-x 3 aiglesiasvera aiglesiasvera 4096 dic  2 14:19 ..
+-rw-rw-r-- 1 aiglesiasvera aiglesiasvera  109 dic  2 14:19 AIVNET.toml
+COUNTER,7,2937313
+REad key B1STAD 
+B1STAD,"""GBGC5LMJOTEYRHND7AY3GMDNTQPHJ22WMUMWKVBD7D746MLAN3OGVXRP""",2938146
+Read key MCSTAT
+MCSTAT,"""C""",2937313
+Read key KSTADR
+KSTADR,"""GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF""",2938144
+The sequence is:
+cldrst.sh --> cold reset, state ----->A
+rstkadm.sh ---> reset adm key, state ---->B
+svb1adr.sh ---> save buyer address, state ---->C
+selcofb.sh ---> select coffee blend, state -->E
+buypay.sh ---> buyer paymente, state ---> F
+retact.sh ---> return to active, state ---->C
 
 KSTADR,"""GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF"""   
 (shows the value of the kreator address. This means that the contract has already been initialized)
@@ -80,43 +108,22 @@ MCSTAT,"""A"""
 **KSTADR shows the value of kreator address**
 **MCSTAT shows the value of the current state of the contract**
 
-## runk31.sh output explained:
+## cld*.sh output explained:
 
-[6,515,0,2,["kmac1b=deliverable1='prod' 2.0 Nov102023-","savekad","cldrst","cldrst","A","trueley22","trueley22","trueley22","trueley22","cldrst","azulblu","cldrst"],true,1,2,9999,6,7,8]
+$ cld*
+[6,12,9999,9999,["MATRIXNUM INIT end.","COREFUNCMAT end.","GET FN NUM END","Fn 1","???","???","???","kmac2=deliverable2='beta' 2.0 December 02-2023-1155","retactiv","cldrst","sbool1","trueley22","trueley22","trueley22","trueley22","trueley22","trueley22","green","cldrst"],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 
 In this case the transaction was "cldrst" (cold reset) and the current state of the contract is "A".
 
 At the picture above "Diagram of the Finite State Machine of KMAC",  the state "A" is the "formal" initial state of the machine.
 
-##runb1.sh output explained:
+##rstkadm.sh output explained:
 
-[7,518,0,2,["kmac1b=deliverable1='prod' 2.0 Nov102023-","cldrst","svb1adr","trueley22","trueley22","trueley22","trueley22","trueley22","trueley22","trueley22","azulblu","svb1adr"],true,1,2,9999,6,7,8]
+$ rstk*
+[7,13,9999,9999,["MATRIXNUM INIT end.","COREFUNCMAT end.","GET FN NUM END","Fn 2","Trx rstkadm ok","???","???","kmac2=deliverable2='beta' 2.0 December 02-2023-1155","cldrst","rstkadm","(srstkadm)KSTADR existed!-panic?","B","trueley22","trueley22","trueley22","trueley22","trueley22","green","rstkadm"],[2,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 
-In this case the trx was "svb1adr" means "set buyer address".
+In this case the trx was "rstkadm" means "reset administrator key".
 
 
 
-
-#  Errors
-This chapter displays some errors that may eventually appear:
-
-### error: HostError: Error(Storage, MissingValue)
-DebugInfo not available
-
-Running runk1.sh immediately after generating the wasm may result in this error showed above.
-Solution: 
-1. run identities.sh
-2. copy the first address to "user" field in runk1.sh (see code example below)
-soroban contract invoke \
-    --source kreator \
-    --wasm target/wasm32-unknown-unknown/release-with-logs/kmac1b.wasm \
-    --id 1 \
-    -- \
-    kmac\
-     --user GB4QRIXKO4K3QTQFPMFLJ7MSIDIWCBOYSK6C7Q43KJZZ7BX5IB4H74LF     \
-    --value 2 \
-    --message "savekad" \
-    --buyer "GBGC5LMJOTEYRHND7AY3GMDNTQPHJ22WMUMWKVBD7D746MLAN3OGVXRP" \
-    --sender  "kreator"
-3. run runk1.sh again
 
