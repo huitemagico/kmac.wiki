@@ -5,15 +5,18 @@ This is the documentation page for 'kmac Stage 2 - Deliverable 2 Documentation.'
 The Stage 2 build encompasses the entire process of one example of Finite State Machine (FSM), specifically a model for a 'Vending Coffee Machine.'
 
 ## Overview:
-For an explanation of the FSM model, please refer to Wikipedia. 
-https://en.wikipedia.org/wiki/Finite-state_machine
+ For an explanation of the FSM model, please refer to Wikipedia: [Finite-state machine](https://en.wikipedia.org/wiki/Finite-state_machine).
 
-https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
+You can also review the details of the first deliverable on the [KMAC Deliverable 1 page](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1).
+## What is the Proof of Concept (POC) of the KMAC?
 
-For the KMAC model, consult the 'Vending Machine Model' documentation. Refer to the accompanying picture.
+As KMAC serves as a model and template for building examples of systems that can be constructed with a 'Finite State Machine' model, it is useful to present KMAC within a system.
+
+This system is the 'Vending Machine Model,' which is explained in the following paragraphs.
 
 
-## The complete Vending machine process
+
+## The complete Vending machine process as POC of the KMAC
 ### Stage (I) The Core Initialization of the Contract
 ![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
 
