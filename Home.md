@@ -6,6 +6,8 @@ For the reader in a hurry (or connoisseur), use the followink links
 | --- | --- |
 | Deliverables main chapter| [Deliverables main chapter ](https://github.com/huitemagico/kmac/wiki#deliverables) |
 | Deliverable 1 | [Page1](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1) |
+| Deliverable 2 | [kmac2](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation) |
+
 
 
 ## What is KMAC?
