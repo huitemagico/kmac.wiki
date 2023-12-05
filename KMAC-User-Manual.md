@@ -10,6 +10,7 @@
 The three views of KMAC are: The KMAC template, the KMAC Vending Machine model application example, and the extensions.
 
 For a correct understanding of **'how to use'** KMAC, it is necessary to highlight that there are three views or contexts of the KMAC program.
+
 ### (a) The KMAC template. 
 The context is the contract built with the SOROBAN library, and the intention to approach this context is a technical motivation. 
 The programming of KMAC aims to be programming with design patterns, in such a way as to learn these design patterns with the SOROBAN Rust SDK library. 
@@ -24,8 +25,10 @@ To understand the 'sequence' of the Vending Machine system, one must first visua
 The extensions, or how to leverage the template by 'extending' its functionality. 
 This is the main objective of KMAC. In this view, it is necessary to understand **how to create 'user functions'** in such a way that the 'core' of KMAC remains untouched. This way, we are leveraging the already tested code of the core, focusing on the 'business itself' of a new system. To achieve this, KMAC provides functions (from 7 to 15) that can be filled by the user constructor to build a new system. This is how the example of the Vending Machine has been constructed. From an architectural point of view, there are issues to address, such as defining the context passed to each function. This context includes the current state, the proposed state, and the user working on that transaction.
 
+With this in consideration, the rest of the page talks about "The vending machine example".
 
-## The sequence of transactions takeaways:
+# The vending machine example
+## The vending machine example: The sequence of transactions takeaways:
 
    | Command |Description  |
 | --- | --- |
@@ -38,7 +41,7 @@ This is the main objective of KMAC. In this view, it is necessary to understand 
 | retact.sh| Return to activation state. The vending machine is prepared for another buyer.|
 | readcont.sh | See the values stored|
 
-# Details of transactions 
+## The vending machine example: Details of transactions 
 ### Step 1: preparing the environment
 For this, please see https://github.com/huitemagico/kmac/wiki/KMAC-Setup
 
@@ -61,9 +64,9 @@ run the rstkadm.sh
 ## Step 5: Init the buyer address
 run the svb1adr.sh
 
-# Explanations
+## The vending machine example: Some Explanations
 
-## read the values stored at storage readcont.sh: explanation
+### read the values stored at storage readcont.sh: explanation
 aiglesiasvera@tortola:~/aivwork/kmac/contracts/kmac2$ readcon*
 Read key COUNTER network AIVNET
 Id en .soroban=
