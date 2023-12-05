@@ -17,8 +17,9 @@ KMAC implements a Finite State Machine template with the purpose of simplifying 
 ## How do we build KMAC?
 The KMAC project intends to utilize well-known smart contract design patterns. The primary aim is to practice implementing these features. The intention is to provide easily understandable and reusable components through this approach.
 
-## About the architecture?
-KMAC providing extensible functions capabilities. 
+## About the architecture of KMAC-
+### Extensible
+KMAC providing **extensible functions capabilities. **
 
 See the next image "KMAC architecture diagram"
 
@@ -28,6 +29,11 @@ See the next image "KMAC architecture diagram"
 You can find the initial idea :-) and explanations in the following document:
 [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
 But the updated versions are in this wiki.
+More about the design and how the extensibility feature is designed and coded, please see the 
+[User manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual), specifically the paragraph "The three views".
+
+Also please refer to chapter [Design Patterns](https://github.com/huitemagico/kmac/wiki/Design-Patterns)
+
 
 ## For installing the environment 
 Please refer to [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)
