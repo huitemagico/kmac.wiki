@@ -1,0 +1,17 @@
+# Design Patterns
+## What are design patterns and what is the approach to them from the KMAC program?
+This was an ambitious proposal! I will try to explain the objectives, whether these objectives were achieved, and what problems were encountered.
+
+I must make it clear that these notes are just comments, although based on common practices and my own experience. In no way am I suggesting that 'this is how things should be done.' This observation is especially true from my perspective as a novice in both the Rust language, the SOROBAN library, and the smart contracts business. That being said, I believe that the patterns outlined below are useful and often necessary for the development, production deployment, and successful utilization (or sale) of a system.
+
+### Design: The finite state machine model.
+The entire KMAC program is based on that.
+This model is specially useful for smart contracts.
+The way KMAC has been conceived, and one of the objectives outlined in the proposal, is to work intensively with this model to generate smart contracts. I won't elaborate further on this design pattern, as the entire system serves as a Proof of Concept (POC) of its usage.
+Please see the architectural design chapter on the "extension functions", and the "matrix of transactions" to see how the KMAC has been built and how implement one FSM.
+
+### Design: the old Data Flow Diagram.
+The main program (core) of KMAC is divided into several steps or stages. In a future revision, these steps may be structured into various functions. Nonetheless, a graphical way to design and document is through a flowchart. An interesting history of this tool can be found at https://en.wikipedia.org/wiki/Flowchart, and it's also worth checking https://www.lucidchart.com/pages/data-flow-diagram. 
+Regarding the drawing tool, there are several options; I use Visual Paradigm. 
+See the following diagram.
+
