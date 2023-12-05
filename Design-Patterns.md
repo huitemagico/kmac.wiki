@@ -15,4 +15,5 @@ The advantages of FSM are: (a) a clear and precise graphical way to design and b
 The main program (core) of KMAC is divided into several steps or stages. In a future revision, these steps may be structured into various functions. Nonetheless, a graphical way to design and document is through a flowchart. An interesting history of this tool can be found at https://en.wikipedia.org/wiki/Flowchart, and it's also worth checking https://www.lucidchart.com/pages/data-flow-diagram. 
 Regarding the drawing tool, there are several options; I use Visual Paradigm. 
 See the following diagram.
+ ![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)
 
