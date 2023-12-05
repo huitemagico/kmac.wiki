@@ -5,7 +5,7 @@
  This page contains the documentation for run and test the program.
  Additionally, it contains instructions on how to extend the KMAC template to add other functionalities.
 
-## The three views of KMAC. The KMAC template, the KMAC Vending Machine model application example, and the extensions
+## The three views of KMAC. The KMAC template, the KMAC Vending Machine model application example, and the extensions-
 
 For a correct understanding of **'how to use'** KMAC, it is necessary to highlight that there are three views or contexts of the KMAC program.
 ### (a) The KMAC template. 
