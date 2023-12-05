@@ -3,6 +3,24 @@
  Note: the former version you could see at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1-%22User-manual%22
 ## About
  This page contains the documentation for run and test the program.
+ Additionally, it contains instructions on how to extend the KMAC template to add other functionalities.
+
+## The three views of KMAC. The KMAC template, the KMAC Vending Machine model application example, and the extensions
+
+For a correct understanding of **'how to use'** KMAC, it is necessary to highlight that there are three views or contexts of the KMAC program.
+### (a) The KMAC template. 
+The context is the contract built with the SOROBAN library, and the intention to approach this context is a technical motivation. 
+The programming of KMAC aims to be programming with design patterns, in such a way as to learn these design patterns with the SOROBAN Rust SDK library. 
+ 
+See more about this in the chapter 'Design Patterns Used in KMAC.' 
+### (b) The example of the Vending Machine. 
+This is the Proof of Concept (POC) of the KMAC template's feature, to be able to build a  system with the model of a Finite State Machine. 
+In this view, the interest lies in **how the Vending Machine works** through the commands given to the contract and how the contract responds to these commands. 
+To understand the 'sequence' of the Vending Machine system, one must first visualize the model with the diagram, (see diagram) and then input the commands and obtain the expected response.
+
+### The extensions
+
+
 ## The sequence of transactions takeaways:
 
    | Command |Description  |
