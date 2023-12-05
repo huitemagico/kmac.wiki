@@ -29,6 +29,8 @@ See the next image "KMAC architecture diagram"
 You can find the initial idea :-) and explanations in the following document:
 [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
 But the updated versions are in this wiki.
+
+### Extensibility how to
 More about the design and how the extensibility feature is designed and coded, please see the 
 [User manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual), specifically the paragraph "The three views".
 
