@@ -18,7 +18,9 @@ This is the Proof of Concept (POC) of the KMAC template's feature, to be able to
 In this view, the interest lies in **how the Vending Machine works** through the commands given to the contract and how the contract responds to these commands. 
 To understand the 'sequence' of the Vending Machine system, one must first visualize the model with the diagram, (see diagram) and then input the commands and obtain the expected response.
 
-### The extensions
+### (c) The extensions
+The extensions, or how to leverage the template by 'extending' its functionality. 
+This is the main objective of KMAC. In this view, it is necessary to understand **how to create 'user functions'** in such a way that the 'core' of KMAC remains untouched. This way, we are leveraging the already tested code of the core, focusing on the 'business itself' of a new system. To achieve this, KMAC provides functions (from 7 to 15) that can be filled by the user constructor to build a new system. This is how the example of the Vending Machine has been constructed. From an architectural point of view, there are issues to address, such as defining the context passed to each function. This context includes the current state, the proposed state, and the user working on that transaction.
 
 
 ## The sequence of transactions takeaways:
