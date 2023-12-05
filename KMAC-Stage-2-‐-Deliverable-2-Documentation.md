@@ -8,6 +8,8 @@ The Stage 2 build encompasses the entire process of one example of Finite State 
  For an explanation of the FSM model, please refer to Wikipedia: [Finite-state machine](https://en.wikipedia.org/wiki/Finite-state_machine).
 
 You can also review the details of the first deliverable on the [KMAC Deliverable 1 page](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1).
+
+### Important note:
  For explanation about the "Three views of KMAC" that chapter at [KMAC User Manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual).
 With this in consideration, the rest of this page explain  the "example of the Vending Machine".
  
