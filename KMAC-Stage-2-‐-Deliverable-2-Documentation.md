@@ -8,6 +8,9 @@ The Stage 2 build encompasses the entire process of one example of Finite State 
  For an explanation of the FSM model, please refer to Wikipedia: [Finite-state machine](https://en.wikipedia.org/wiki/Finite-state_machine).
 
 You can also review the details of the first deliverable on the [KMAC Deliverable 1 page](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1).
+ For explanation about the "Three views of KMAC" that chapter at [KMAC User Manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual).
+With this in consideration, the rest of this page explain  the "example of the Vending Machine".
+ 
 ## What is the Proof of Concept (POC) of the KMAC?
 
 As KMAC serves as a model and template for building examples of systems that can be constructed with a 'Finite State Machine' model, it is useful to present KMAC within a system.
