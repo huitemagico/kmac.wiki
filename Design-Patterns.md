@@ -16,9 +16,16 @@ Software templates often include common functionalities, design patterns, and co
 ### Design: The finite state machine model.
 The entire KMAC program is based on that.
 This model is specially useful for smart contracts.
+
 The way KMAC has been conceived, and one of the objectives outlined in the proposal, is to work intensively with this model to generate smart contracts. I won't elaborate further on this design pattern, as the entire system serves as a Proof of Concept (POC) of its usage.
 Please see the architectural design chapter on the "extension functions", and the "matrix of transactions" to see how the KMAC has been built and how implement one FSM.
-The advantages of FSM are: (a) a clear and precise graphical way to design and build systems with multiple inputs and processes. (b) an effective way to facilitate program testing and quality control. When the 'machine' is in a certain state, the valid alternatives of allowed transactions are clear. (c) An easy progression of program development and testing. As you advance in the states of the model, you add the code that handles it. In this regard, the good news of using the KMAC template would be the ability to focus on specific 'business functions' without worrying about the implementation of the FSM, as the KMAC core takes care of that.
+Furthermore, please see the ["Three views of KMAC"](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-three-views-of-kmac-)
+
+#### The advantages of FSM 
+ (a) a clear and precise graphical way to design and build systems with multiple inputs and processes. 
+ (b) an effective way to facilitate program testing and quality control: When the 'machine' is in a certain state, the valid alternatives of allowed transactions are clear. 
+ (c) An easy progression of program development and testing. As you advance in the states of the model, you add the code that handles it. 
+ In this regard, the good news of using the KMAC template would be the ability to focus on specific 'business functions' without worrying about the implementation of the FSM, as the KMAC core takes care of that.
 
 ### Design: the old Data Flow Diagram.
 The main program (core) of KMAC is divided into several steps or stages. In a future revision, these steps may be structured into various functions. Nonetheless, a graphical way to design and document is through a flowchart. An interesting history of this tool can be found at https://en.wikipedia.org/wiki/Flowchart, and it's also worth checking https://www.lucidchart.com/pages/data-flow-diagram. 
