@@ -29,6 +29,74 @@ However, events can be directed to a debug analysis file.
 
 In the KMAC program, "event publishing" is used when the program is set in open trace mode.
 
-####
+####Example events publishing
+
+cldrst.sh   2>> debuganalys.txt 1>> debuganalys.txt
+cat debug*
+2023-12-07T17:21:04.996765Z  INFO soroban_cli::log::diagnostic_event: 0: DiagnosticEvent {
+    in_successful_contract_call: true,
+    event: ContractEvent {
+        ext: V0,
+        contract_id: Some(
+            Hash(478ae81be0db93364cf911087990e3eb8be3889f229e70a2e261bd38e3cd4afb),
+        ),
+        type_: Contract,
+        body: V0(
+            ContractEventV0 {
+                topics: VecM(
+                    [
+                        Symbol(
+                            ScSymbol(
+                                StringM(COUNTER),
+                            ),
+                        ),
+                        Symbol(
+                            ScSymbol(
+                                StringM(increment),
+                            ),
+                        ),
+                    ],
+                ),
+                data: U32(
+                    5,
+                ),
+            },
+        ),
+    },
+}
+[["A","Fn 1","A","???","???","???","???","kmac v2.0 =stage 2-deliverable2='trial run' December 04-2023-2106","cldrst","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+2023-12-07T17:21:35.382994Z  INFO soroban_cli::log::diagnostic_event: 0: DiagnosticEvent {
+    in_successful_contract_call: true,
+    event: ContractEvent {
+        ext: V0,
+        contract_id: Some(
+            Hash(478ae81be0db93364cf911087990e3eb8be3889f229e70a2e261bd38e3cd4afb),
+        ),
+        type_: Contract,
+        body: V0(
+            ContractEventV0 {
+                topics: VecM(
+                    [
+                        Symbol(
+                            ScSymbol(
+                                StringM(COUNTER),
+                            ),
+                        ),
+                        Symbol(
+                            ScSymbol(
+                                StringM(increment),
+                            ),
+                        ),
+                    ],
+                ),
+                data: U32(
+                    6,
+                ),
+            },
+        ),
+    },
+}
+[["A","Fn 1","A","???","???","???","???","kmac v2.0 =stage 2-deliverable2='trial run' December 04-2023-2106","cldrst","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+aiglesiasvera@tortola:~/aivwork/kmacdesa/contracts/kmac2$ 
 
 
