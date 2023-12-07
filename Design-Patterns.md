@@ -97,6 +97,6 @@ cat debug*
     },
 }
 [["A","Fn 1","A","???","???","???","???","kmac v2.0 =stage 2-deliverable2='trial run' December 04-2023-2106","cldrst","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
-aiglesiasvera@tortola:~/aivwork/kmacdesa/contracts/kmac2$ 
+
 
 
