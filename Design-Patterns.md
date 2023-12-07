@@ -4,6 +4,15 @@ This was an ambitious proposal! I will try to explain the objectives, whether th
 
 I must make it clear that these notes are just comments, although based on common practices and my own experience. In no way am I suggesting that 'this is how things should be done.' This observation is especially true from my perspective as a novice in both the Rust language, the SOROBAN library, and the smart contracts business. That being said, I believe that the patterns outlined below are useful and often necessary for the development, production deployment, and successful utilization (or sale) of a system.
 
+### Design: The "template" approach
+I would like to emphasize that the KMAC project is a 'State Machine Template.' 
+Now, what does the term 'template' mean?
+
+A software template in programming refers to a pre-designed structure or framework that serves as a starting point for creating software applications. It provides a blueprint or skeleton that developers can use to build upon and customize according to their specific requirements. 
+Software templates often include common functionalities, design patterns, and code snippets that can be reused across multiple projects, saving time and effort. They help streamline the development process by providing a standardized structure and reducing the need to write repetitive code from scratch.
+
+
+
 ### Design: The finite state machine model.
 The entire KMAC program is based on that.
 This model is specially useful for smart contracts.
