@@ -18,4 +18,17 @@ See the following diagram.
 
  ![kmac Data Flow Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacflowdiagram01.png)
 
+### Coding: logging
+I think that logs or traces are always useful. The official Rust logging component cannot be used (https://docs.rs/log/latest/log/). 
+
+The Soroban SDK provides a [logging system](https://soroban.stellar.org/docs/basic-tutorials/logging), which can be used in test mode. 
+
+Additionally, we can use the [event publication](https://soroban.stellar.org/docs/basic-tutorials/events) component for testing and debugging purposes. 
+Event reading is a topic that is not worked on in KMAC.
+However, events can be directed to a debug analysis file. 
+
+In the KMAC program, "event publishing" is used when the program is set in open trace mode.
+
+####
+
 
