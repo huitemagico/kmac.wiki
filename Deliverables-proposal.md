@@ -8,6 +8,7 @@ These requirements, in turn, have been designed, coded, and developed into funct
    | Stage | Page |
 | --- | --- |
 | Submission Stage| [KMAC proposal idea](https://dashboard.communityfund.stellar.org/scfawards/scf-20/panelreview/suggestion/103)|
+| Submission Stage| [KMAC original architecture idea](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf|
 | Development Stage 1=Deliverables-1: | [Deliverable-1 Development](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1)|
 | Main page of kmac wiki | [main kmac wiki ](https://github.com/huitemagico/kmac/wiki)|
 
