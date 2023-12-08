@@ -12,7 +12,9 @@ A software template in programming refers to a pre-designed structure or framewo
 Software templates often include common functionalities, design patterns, and code snippets that can be reused across multiple projects, saving time and effort. They help streamline the development process by providing a standardized structure and reducing the need to write repetitive code from scratch.
 
  **How has the design varied throughout the stages of development?** The design has not changed in its fundamental aspect, which is to provide the community with an educational discussion element and to leverage reusable elements. 
+
  The ultimate goal is to have a tool that allows for faster program generation and facilitates the process of development, implementation, testing, and user review in a 'spiral of successive refinements.' 
+
  Please refer to the document 'Original Architecture,' specifically the diagram 'Development in Iterative and Successive Refinements.[KMAC original architecture idea](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)|
 
 
