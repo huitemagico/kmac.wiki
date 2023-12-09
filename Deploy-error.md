@@ -35,10 +35,11 @@ soroban contract deploy   --wasm target/wasm32-unknown-unknown/release-with-logs
 If the deploy is ok, then you follow the steps indicated at wiki page above for storing the address.
 
 Run the contract:
-soroban contract invoke \
+
+ soroban contract invoke \
   --id $(cat .soroban/holita-id) \
   --source alice \
-  --network HUITENET \
+  --network testnet \
   -- \
   hello \
   --to RPC \
@@ -49,5 +50,5 @@ soroban contract invoke \
   lib.rs and test.rs
   
 
-THIS IS A TEST. UNDER YOUR OWN RESPONSIBILITY. BEFORE USING THIS YOU HAVE BACK UP YOUR FILES
+THIS IS A TEST. USE IT UNDER YOUR OWN RESPONSIBILITY. BEFORE USING THIS YOU HAVE BACK UP YOUR FILES.
 THE OFFICIAL SOROBAN PAGE IS AT https://soroban.stellar.org/docs/
