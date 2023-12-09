@@ -14,6 +14,8 @@ For the reader in a hurry (or connoisseur), use the followink links
 KMAC is the project for building a contract, with the SOROBAN-SDK tools.
 ## For what?
 KMAC implements a Finite State Machine template with the purpose of simplifying new developments using this pattern.
+Please refer to [User Manual of KMAC](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual), that gives a complete explanation of the "The three views of KMAC"
+
 ## How do we build KMAC?
 The KMAC project intends to utilize well-known smart contract design patterns. The primary aim is to practice implementing these features. The intention is to provide easily understandable and reusable components through this approach.
 
