@@ -55,19 +55,19 @@ How to configure network and identity.
 
 
   NOTE: this gives the message:
-  error: Account not found  (address)
+  error: Account not found  <address>
 
-  Might need to fund account like:
+ Might need to fund account like:
   soroban config identity fund <address> --network <name>
   soroban config identity fund <address> --helper-url <url>
 
   NOTE: <address> is an address giving by the deploy for instance GAM65B72NBKUEOTQ7P7IFRXUCKLATBIMQG6T3OIO3T7JYCP523SPMQPO
 
- (XII) fund account 
+### (XII) fund account 
  soroban config identity fund <address> --network HUITENET
 
- (XIII) Run deploy again
+### (XIII) Run deploy again
  soroban contract deploy   --wasm target/wasm32-unknown-unknown/release-with-logs/marimari.wasm    --source bob   --network testnet
  If this command gives an ADDRESS we are OK!! :-D
 
- (XIV) run the program
+### (XIV) run the program
