@@ -20,7 +20,8 @@ you could try the following:
 ##Steps:
 0. you have to configure identity and network (better is use "global" option).
  For this please see https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity
- Now download the zip and generate an running test program:
+
+ **Now download the zip and generate an running test program:**
 
 1. download gzip
 2. move zipped to an test folder, for instance $HOME/hola
