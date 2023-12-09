@@ -35,7 +35,7 @@ If you have encountered the error described in the Discord conversation while at
 soroban contract deploy   --wasm target/wasm32-unknown-unknown/release-with-logs/holita.wasm    --source alice   --network testnet
 
 
-If the deploy is ok, then you follow the steps indicated at wiki page above for storing the address.
+If the deploy is ok, then you can follow the steps indicated at [wiki page](https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity) for storing the address.
 
 Run the contract:
 
@@ -48,7 +48,7 @@ Run the contract:
   --to RPC \
 
 
-  If running is ok, the you have an development environment.
+  If running is ok, then you have an development environment.
   For that you could  cp -r to another folder and replace it for your
   lib.rs and test.rs
   
