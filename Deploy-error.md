@@ -3,7 +3,7 @@ Rev December 09, 2023 17:14
 https://github.com/huitemagico/kmac/tree/main/contracts/holita4
 
 ## This folder contains an zip file of a working "hello world" contract.
-Note: the following instructions are also at wiki
+
 
 ## What is inside the folder:
 This is a test trying to turn around a problem that I have for deploy 
