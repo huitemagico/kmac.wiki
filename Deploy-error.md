@@ -10,6 +10,8 @@ This is a test trying to turn around a problem that I have for deploy
 an contract.
 See https://discord.com/channels/897514728459468821/1182199504024375296
 
+![deploy error december 03. 2023](https://github.com/huitemagico/kmac/blob/main/pictures/deployerror.png)
+
 ## What means that problem.
 I dont know which is the origin of the problem. See the discord above.
 
