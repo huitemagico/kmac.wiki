@@ -1,6 +1,8 @@
 README.md of holita*
 Rev December 09, 2023 17:14
-https://github.com/huitemagico/kmac/tree/main/contracts/holita4
+NOTE: This is an error that occurs to me and another member of the Soroban community, as of December 09, 2023. It's possible that by future dates, this may have been resolved, either because I discover 'my' error or because the problem indeed existed and was resolved by Soroban engineers. I must make it clear that it could be an error on my part.
+
+ https://github.com/huitemagico/kmac/tree/main/contracts/holita4
 
 ## This folder contains an zip file of a working "hello world" contract.
 
