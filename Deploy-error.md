@@ -1,18 +1,20 @@
 README.md of holita*
 Rev December 09, 2023 17:14
-##This folder contains an zip file of a working "hello world" contract.
+https://github.com/huitemagico/kmac/tree/main/contracts/holita4
+
+## This folder contains an zip file of a working "hello world" contract.
 Note: the following instructions are also at wiki
 
-##What is inside the folder:
+## What is inside the folder:
 This is a test trying to turn around a problem that I have for deploy 
 an contract.
 See https://discord.com/channels/897514728459468821/1182199504024375296
 
-##What means that problem.
-I dont know which is the origin of the problem. See the discord above and the wiki page.
+## What means that problem.
+I dont know which is the origin of the problem. See the discord above.
 
 
-If you have experienced the error explained above,  when you have tried to deploy an contract, 
+If you have experienced the error explained at the discord above,  when you have tried to deploy an contract, 
 you could try the following:
 
 ##Steps:
