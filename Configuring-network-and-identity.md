@@ -56,10 +56,11 @@ How to configure network and identity.
 
   NOTE: this gives the message:
   error: Account not found: <address>
-Might need to fund account like:
-soroban config identity fund <address> --network <name>
-soroban config identity fund <address> --helper-url <url>
-NOTE: <address> is an address giving by the deploy for instance GAM65B72NBKUEOTQ7P7IFRXUCKLATBIMQG6T3OIO3T7JYCP523SPMQPO
+  Might need to fund account like:
+  soroban config identity fund <address> --network <name>
+  soroban config identity fund <address> --helper-url <url>
+
+  NOTE: <address> is an address giving by the deploy for instance GAM65B72NBKUEOTQ7P7IFRXUCKLATBIMQG6T3OIO3T7JYCP523SPMQPO
 
  (XII) fund account 
  soroban config identity fund <address> --network HUITENET
