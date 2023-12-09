@@ -1,7 +1,7 @@
 # KMAC Setup
 Rev. Dec 09-2023
 ## About
-This page contains the steps for installing, run and test the program, corresponding to the "Stage-1" ("Deliverable-1") version.
+This page contains the steps for installing, run and test the program.
 
 ## IMPORTANT!!
 The setup use soroban version: 
