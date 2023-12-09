@@ -68,7 +68,7 @@ The purpose is to maintain easily updatable documentation that explain features,
 # Index of images and docs
 | deliverables chapter | Link |
 | --- | --- |
-| Environment setup| [echo2 tutorial Document](https://github.com/huitemagico/echo2/blob/rama1/echo2tutorial.pdf) |
+| Environment setup| [KMAC-Setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup) |
 | Initial architecture document| [kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf) |
 | Updated architecture document| [kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png) |
 | Deliverable 1 | [Page1](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1) |
