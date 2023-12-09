@@ -10,22 +10,17 @@ Rev December 09, 2023 17:14
 
 
 ## What is inside the folder:
-This is a test trying to turn around a problem that I have for deploy 
-an contract.
+This is a test attempting to work around a problem I am facing in deploying a contract.
+
 See https://discord.com/channels/897514728459468821/1182199504024375296
 
 ![deploy error december 03. 2023](https://github.com/huitemagico/kmac/blob/main/pictures/deployerror.png)
 
 ## What means that problem.
-I dont know which is the origin of the problem. See the discord above.
+I don't know what the origin of the problem is. Refer to the Discord conversation above.
 
-
-If you have experienced the error explained at the discord above,  when you have tried to deploy an contract, 
-you could try the following:
-
-##Steps:
-0. you have to configure identity and network (better is use "global" option).
- For this please see https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity
+If you have encountered the error described in the Discord conversation while attempting to deploy a contract, you can try the following steps:
+0. Configure your identity and network (it is better to use the 'global' option). For instructions, please visit https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity."
 
  **Now download the zip and generate an running test program:**
 
@@ -58,5 +53,5 @@ Run the contract:
   lib.rs and test.rs
   
 
-THIS IS A TEST. USE IT UNDER YOUR OWN RESPONSIBILITY. BEFORE USING THIS YOU HAVE BACK UP YOUR FILES.
-THE OFFICIAL SOROBAN PAGE IS AT https://soroban.stellar.org/docs/
+This is a test. Use it at your own risk. Before using this, make sure to back up your files.
+The official Soroban page is: https://soroban.stellar.org/docs/
