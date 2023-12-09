@@ -1,6 +1,7 @@
-How to configure network and identity.
+# How to configure network and identity.
+
 ###  (I) Configuring the CLI for Testnet
- please refer to 
+ please refer to official page at
  https://soroban.stellar.org/docs/getting-started/setup
 
  (II) mkdir .soroban folder where will be stored project-specific data
