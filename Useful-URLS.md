@@ -11,7 +11,6 @@ This page contains links to very useful doc and KMAC pages.
 |Soroban Doc| SCF-20| [SCF-20](https://dashboard.communityfund.stellar.org/scfawards/scf-20/overview)|
 |KMAC| KMAC Release Announcements KMAC at discord channel| [KMAC announcements](https://discord.com/channels/897514728459468821/1173721606728724581)|
 |KMAC| KMAC Setup issue workaround| [KMAC deploy issue work around](https://github.com/huitemagico/kmac/wiki/Deploy-error)|
-|KMAC| KMAC Setup issue workaround| [KMAC deploy issue work around](https://github.com/huitemagico/kmac/wiki/Deploy-error)|
 |KMAC| KMAC Setup issue at discord| [KMAC Setup issue at discord](https://discord.com/channels/897514728459468821/1182199504024375296)|
 |Soroban Doc| Soroban require_auth doc| [Soroban require_auth](https://docs.rs/soroban-sdk/20.0.0-rc2/soroban_sdk/struct.Address.html#method.require_auth_for_args)|
 |Soroban Doc| Developers help discord page| [Developers help discord page](https://discord.com/channels/897514728459468821/1037066367326752818)|
