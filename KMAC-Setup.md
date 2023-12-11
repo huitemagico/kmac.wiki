@@ -1,12 +1,12 @@
 # KMAC Setup
-Rev. Dec 09-2023
+Rev. Dec 11-2023
 ## About
 This page contains the steps for installing, run and test the program.
+At December 11, this page is in "updating process".
 
-## IMPORTANT!!
-The setup use soroban version: 
+## IMPORTANT
  Please refer to official soroban setup instructions: https://soroban.stellar.org/docs/getting-started/setup
- The RUSTC version should be rustc 1.72 or newer.
+ If you experience and frustrating issue in the step of "DEPLOYMENT", you can see  [this workaround](https://github.com/huitemagico/kmac/wiki/Deploy-error)
 
 ## git clone from github 
 Last version of program at
@@ -20,7 +20,7 @@ The following steps have been tested in a Mac OS Monterey 12.5.1, and Ubuntu 22.
 ## Step 1.
  Please follow the instructions [for configure network and identity](https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity)
 ## Step 2.
-12. configure the identities of the KMAC2 contract:
+2.1. configure the identities of the KMAC2 contract:
 For this, run the following shell commands:
 ```bash
 soroban config identity generate kreator && \
@@ -31,7 +31,7 @@ soroban config identity address kreator && \
 
 soroban config identity address buyer
 ``
-13. cold reset
+2.2. send cold reset message
 soroban contract invoke   --id $(cat .soroban/kmac2-id) \
       	--source  alice   \
 	--network AIVNET  \
@@ -43,7 +43,7 @@ soroban contract invoke   --id $(cat .soroban/kmac2-id) \
        	--buyer "GBPNR4J7F2SFCPKQANTTSYJOT43ZVHI6DSHVKHZFEOUJXVIDWUMHWZUE" \
        	--sender  "kreator"
 
-14. reset kreator adm
+2.3. send reset kreator adm
 
 soroban contract invoke   --id $(cat .soroban/kmac2-id) \
       	--source  alice   \
@@ -55,7 +55,7 @@ soroban contract invoke   --id $(cat .soroban/kmac2-id) \
        	--buyer "GBPNR4J7F2SFCPKQANTTSYJOT43ZVHI6DSHVKHZFEOUJXVIDWUMHWZUE"    \
        	--sender  "kreator"
 
-15. set buyer address
+2.4. set buyer address
 soroban contract invoke   --id $(cat .soroban/kmac2-id) \
       	--source  alice   \
 	--network AIVNET  \
