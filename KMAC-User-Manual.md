@@ -1,6 +1,7 @@
 # KMAC User Manual
  Rev December 03, 2023 Deliverable 2
- Note: the former version you could see at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1-%22User-manual%22
+
+  Note: the former version you could see at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1-%22User-manual%22  is deprecated.
 ## About
  This page contains the documentation for run and test the program.
  Additionally, it contains instructions on how to extend the KMAC template to add other functionalities.
