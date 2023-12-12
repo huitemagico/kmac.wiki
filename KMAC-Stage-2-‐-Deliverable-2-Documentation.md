@@ -62,12 +62,13 @@ Understanding the administrator transactions, refer to the diagram above.
  Buyer send buypay trx.
  Admin send retactiv, set the "E state".
 
-![VMP admin transactions]https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png
+![VMP admin transactions]https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram09.png
 
-Fig.1 This diagram above shows the "kreator process".
+Fig.1 This diagram above shows the "process".
  See the explanation at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
 
 ### Stage (II)  The Buyer process 
+See 
 ![kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)
 
 Fig.2 This diagram shows the "buyer process". The "Kreator flow" indicates the Stage I.
@@ -90,4 +91,12 @@ The transaction for this involves a 'Supervisor Operation,' a transaction sent b
 Error conditions sent by sensors can transfer the machine to 'G,' an error state, from which it can go to 'C' or another exception state.
 
 ** Note: The kmac implements the transitions indicated in the diagram with a blue color. Refer to the figure.**
+## Table of diagrams
+I have draw several diagrams through de development process.
+
+| Theme  | Url| 
+| --- | --- |
+
+| View of the buyer process| [kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)|
+| Deliverable 1 |[kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1)|
 
