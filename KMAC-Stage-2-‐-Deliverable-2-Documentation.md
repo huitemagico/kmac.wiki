@@ -20,9 +20,6 @@ This system is the **'Vending Machine Model,'** which is explained in the follow
 
 ### The table of transactions and states
 
-| Theme  | Url| 
-| --- | --- |
-| View of the buyer process| [kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)|
 
 | Actor|stage| Transaction Name |Action|Initial State| Final State|
 | --- | --- |--- |--- |--- |--- |
