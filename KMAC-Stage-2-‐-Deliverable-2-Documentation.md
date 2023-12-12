@@ -3,9 +3,9 @@ Rev. December 12, 2023
 This is the documentation page for 'kmac Stage 2 - Deliverable 2 Documentation.'
 
 The Stage 2 build encompasses the entire process of one example of Finite State Machine (FSM), specifically a model for a 'Vending Coffee Machine.'
+ The KMAC project has "Three views" (three aproachs). The KMAC Vending Machine model application example, the KMAC template,and the extensions.
+ (For explanation about the "Three views of KMAC" see that chapter at [KMAC User Manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual).
 
-### Important note:
- For explanation about the "Three views of KMAC" that chapter at [KMAC User Manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual).
 With this in consideration, the rest of this page explain  the "example of the Vending Machine".
  
 ## The "example of the Vending Machine" as the Proof of Concept (POC) of the KMAC
@@ -15,11 +15,8 @@ So, it is useful to present KMAC with a system.
 
 This system is the **'Vending Machine Model,'** which is explained in the following paragraphs.
 
-
-
 ## The complete Vending Machine Process (VMP) as POC of the KMAC
-### Actors and transactions
- The actors of the Vending Machine Process are:  (a) The administrator (b) the buyer.
+
 
 ### The table of transactions and states
 
@@ -39,8 +36,10 @@ This system is the **'Vending Machine Model,'** which is explained in the follow
 | Buyer|normal cycle |buypay |Buyer pays  |E|F|
 
 ### The 'Business' View
+#### Actors and transactions
+ The actors of the Vending Machine Process are:  (a) The administrator (b) the buyer.
 
-(1) The administrator (sometimes referred to as Kreator in KMAC) is responsible for setting up the machine. 
+ The administrator (sometimes referred to as Kreator in KMAC) is responsible for setting up the machine. 
  The administrator can send his "own" transactions: (see table above).
 
 #### Setup
@@ -59,12 +58,7 @@ The "normal" next state (in an complete real model, this must be set by an inter
 ### The admin transactions and the FSM Diagram
 ![VMP transactions](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram09.png)
 
-
-
-
-
-
-Understanding the transactions, refer to the diagram above.
+To understand the transactions, refer to the diagram above.
  "no state" : the contract has been built and deployed recently.
  Administrator send cldrst trx.
  "A state": accepts cldrst again or rstkadm trx.
@@ -78,12 +72,8 @@ The normal transition from state 'F' is to return to state 'C.'
 The transaction for this involves a 'Supervisor Operation,' a transaction sent by the Creator (or Admin Supervisor) after the machine's sensor signals that the coffee has been served. 
  Admin send retactiv, set the "E state".
 
+Error conditions sent by sensors can transfer the machine to 'G,' (not shown at the picture) an error state, from which it can go to 'C' or another exception state.
 
-
-
-Error conditions sent by sensors can transfer the machine to 'G,' an error state, from which it can go to 'C' or another exception state.
-
-** Note: The kmac implements the transitions indicated in the diagram with a blue color. Refer to the figure.**
 ## Table of diagrams
 I have draw several diagrams through de development process.
 
