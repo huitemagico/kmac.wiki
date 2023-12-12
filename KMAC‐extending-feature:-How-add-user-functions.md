@@ -5,26 +5,29 @@ Note: There are TWO matrices: matrixnum (trx) and corefunc (functions)
 
 ## M A T R I X N U M
 ### The matrixnum defined at lib.rs
-The matrixnum are defined and initialized in the main program, block 
-rust
+The matrixnum are defined and initialized in the main program, block
+ 
 MATRIXNUM (step1) fill matrix with consecutive numbers
 
-The user MUST NOT edit the main program lib.rs.
+Note: The user MUST NOT edit the main program lib.rs.
 
-### The matrixnum set by the user function
-rust
-matrixnum (step 2) put 99999 WHERE NO EXISTS trx BEGIN
-After the step above (set_matrix_num), the main program call the ext fn"put_coordinates".
-This function init coordinates corresponding cell (i,j)  where NO exists transaction 
-The convention is that the value  9999 in cell (i:0...,j:0..) means that the trx (i,j) does not exist.
+### The matrixnum setting by the user function put_coordinates
+This function is called from the main program at block
+"matrixnum (step 2) put 99999 WHERE NO EXISTS trx BEGIN"
 
-
-How it works: In main module,the  transactions *are understood* as follows, by means of matrixnum:
+### How it works: 
+In main module,the  transactions *are understood* as follows, by means of matrixnum:
 Note: The setting of the matrixnum is done at the kmacusermod user module, function  put_coordinates
 rust
 pub fn put_coordinates() -> [(usize, usize); 36] 
 
+After the step above (step1), where the main made the init of matrixnum with consecutive numbers, the main program call the external user function "put_coordinates". <br>
+This function init (the "coordinates") corresponding cell (i,j)  *where NO exists transaction* <br>
+The convention is that the value  9999 in cell (i:0...,j:0..) means that the trx (i,j) does not exist.
+
 ### How to code the put_coordinates
+    For adding new function you first must draw the diagram of the FSM model, this is the easiest way!.
+    Next you "code" the transactions in the matrix (in paper).
     If there is a transaction between (i and j), then the order (consecutive ordering beginning at (0,0)=1, (0,1)=2 and so on ) of the cell is placed in mat(i, j).
     If 9999 is placed (blank in the matrix in the following figure) => it means that there is NO transaction.
     If the cell (i, j) has a <number value>, that means it is "transaction <number value>."
