@@ -51,7 +51,9 @@ This system is the **'Vending Machine Model,'** which is explained in the follow
 The "normal" next state (in an complete real model, this must be set by an internal actor. This feature is not implemented in KMAC) is to "return to the active state." To accomplish this, the external user (who is sending the transactions) must initiate the "return to active" transaction (using the command retact.sh), causing the machine to transition to state "C."
 
 ### The admin transactions and the FSM Diagram
-![VMP transactions]https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram09.png
+[VMP transactions]https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram09.png
+
+
 
 
 Understanding the administrator transactions, refer to the diagram above.
@@ -90,23 +92,9 @@ I have draw several diagrams through de development process.
 | --- | --- |
 
 | View of the buyer process| [kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)|
-| Deliverable 1 |[kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1)|
-
-
-You can also review the details of the first deliverable on the [KMAC Deliverable 1 page](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1).
-
-
-![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
-### Stage (II)  The Buyer process 
-See 
-![kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)
-### Stage (II)  The Buyer process 
-See 
-![kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)
-
-Fig.2 This diagram shows the "buyer process". The "Kreator flow" indicates the Stage I.
+| Deliverable 1 page |[kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1)|
+| Deliverable 1 |[kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)|
+| Deliverable 2 |[kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)|
 
 
 
-Fig.1 This diagram above shows the "process".
- See the explanation at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
