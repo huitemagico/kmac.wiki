@@ -1,5 +1,5 @@
 ## About this page
-
+Rev. December 12, 2023
 This is the documentation page for 'kmac Stage 2 - Deliverable 2 Documentation.'
 
 The Stage 2 build encompasses the entire process of one example of Finite State Machine (FSM), specifically a model for a 'Vending Coffee Machine.'
@@ -15,16 +15,17 @@ With this in consideration, the rest of this page explain  the "example of the V
  
 ## What is the Proof of Concept (POC) of the KMAC?
 
-As KMAC serves as a model and template for building examples of systems that can be constructed with a 'Finite State Machine' model, it is useful to present KMAC within a system.
+As KMAC serves as a **model and template for building examples** of systems that can be constructed with a 'Finite State Machine' model, it is useful to present KMAC within a system.
 
-This system is the 'Vending Machine Model,' which is explained in the following paragraphs.
+This system is the **'Vending Machine Model,'** which is explained in the following paragraphs.
 
 
 
 ## The complete Vending machine process as POC of the KMAC
 ### The 'Business' View
 
-There is an administrator (referred to as Kreator in KMAC) responsible for setting up the machine. This involves storing their own address and the address of the buyer. When the administrator sets the buyer's address (using the transaction to set the buyer address, executed with the command svb1adr.sh), the machine becomes ready to accept user input, and its state transitions to "State C" (active machine, ready). The buyer can then input the "select coffee blend," transitioning the machine to state E, "waiting for payment." Subsequently, when the buyer initiates the "buyer payment" transaction (using the command buypay.sh), the machine moves to state "F" (delivering the coffee).
+(1) There is an administrator (referred to as Kreator in KMAC) responsible for setting up the machine. 
+ This involves storing their own address and the address of the buyer. When the administrator sets the buyer's address (using the transaction to set the buyer address, executed with the command svb1adr.sh), the machine becomes ready to accept user input, and its state transitions to "State C" (active machine, ready). The buyer can then input the "select coffee blend," transitioning the machine to state E, "waiting for payment." Subsequently, when the buyer initiates the "buyer payment" transaction (using the command buypay.sh), the machine moves to state "F" (delivering the coffee).
 
 The "normal" next state (in an complete real model, this must be set by an internal actor. This feature is not implemented in KMAC) is to "return to the active state." To accomplish this, the external user (who is sending the transactions) must initiate the "return to active" transaction (using the command retact.sh), causing the machine to transition to state "C."
 
