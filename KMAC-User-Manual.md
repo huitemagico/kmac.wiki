@@ -1,5 +1,5 @@
 # KMAC User Manual
- Rev December 12, 2023 Deliverable 2
+ Rev December 12, 2023 Deliverable 2&3
 
   Note: the former version you could see at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1-%22User-manual%22  is deprecated.
 ## About
