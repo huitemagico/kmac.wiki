@@ -50,8 +50,19 @@ This system is the **'Vending Machine Model,'** which is explained in the follow
 
 The "normal" next state (in an complete real model, this must be set by an internal actor. This feature is not implemented in KMAC) is to "return to the active state." To accomplish this, the external user (who is sending the transactions) must initiate the "return to active" transaction (using the command retact.sh), causing the machine to transition to state "C."
 
-### Stage (I) The Core Initialization of the Contract
+### Stage (I) The Core Initialization of the Contract: The admin transactions
 ![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
+Understanding the administrator transactions, refer to the diagram above.
+ "no state" : the contract has been built and deployed recently.
+ Administrator send cldrst trx.
+ "A state": accepts cldrst again or rstkadm trx.
+ rstkadm trx set the "B state".
+ Admin send svb1ad trx, set the "C state".
+ Buyer send selcofb trx.
+ Buyer send buypay trx.
+ Admin send retactiv, set the "E state".
+
+![VMP admin transactions]https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram01.png
 
 Fig.1 This diagram above shows the "kreator process".
  See the explanation at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
@@ -62,8 +73,8 @@ Fig.1 This diagram above shows the "kreator process".
 Fig.2 This diagram shows the "buyer process". The "Kreator flow" indicates the Stage I.
 
 ## Step Init:
-This is the Stage (I) The Core Initialization of the Contract
-The creator initializes the contract. This action sets the machine state to 'C,' the 'Normal buyer state.'
+This is the Stage (I) The Core Initialization of the Contract: The admin transactions
+The administrator ("kreator") initializes the contract. This action sets the machine state to 'C,' the 'Normal buyer state.'
 
 ## Step Normal Buyer:
 This is the Stage (II)
