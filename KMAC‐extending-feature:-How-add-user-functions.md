@@ -4,8 +4,27 @@ Transaction & Function Matrix" (matrixnum + corefunc)
 Note: There are TWO matrices: matrixnum (trx) and corefunc (functions)
 
 ## M A T R I X N U M
-How it works: In matrixnum, transactions are written as follows:
+###The matrixnum defined at lib.rs
+The matrixnum are defined and initialized in the main program, block 
+rust
+MATRIXNUM (step1) fill matrix with consecutive numbers
 
+The user MUST NOT edit the main program lib.rs.
+
+###The matrixnum set by the user function
+rust
+matrixnum (step 2) put 99999 WHERE NO EXISTS trx BEGIN
+After the step above (set_matrix_num), the main program call the ext fn"put_coordinates".
+This function init coordinates corresponding cell (i,j)  where NO exists transaction 
+The convention is that the value  9999 in cell (i:0...,j:0..) means that the trx (i,j) does not exist.
+
+
+How it works: In matrixnum, transactions are written as follows:
+Note: this is done at the kmacusermod user module, function  put_coordinates
+rust
+pub fn put_coordinates() -> [(usize, usize); 36] 
+
+### How to code the put_coordinates
     If there is a transaction between (i and j), then the order (consecutive ordering beginning at (0,0)=1, (0,1)=2 and so on ) of the cell is placed in mat(i, j).
     If 9999 is placed (blank in the matrix in the following figure) => it means that there is NO transaction.
     If the cell (i, j) has a <number value>, that means it is "transaction <number value>."
@@ -40,6 +59,9 @@ How it works: In matrixnum, transactions are written as follows:
 
     1. Find the trx in the matrix. Suppose the trx goes from E to F. 
  This way, the number of the cell is 30. (From F to C the number is 33) (From F to D the number is 34)
+
+### Conversion from transaction "name" to transaction "number"
+Note: the main (core) program (lib.rs) needs "transaction number"
 
     2. You have to edit the function msj_t_num_usr (message to number, user) function msj_t_num_usr. <br>
  Edit this function to add a new user transaction.<br>
