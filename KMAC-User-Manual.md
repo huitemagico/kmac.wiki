@@ -1,10 +1,10 @@
 # KMAC User Manual
- Rev December 03, 2023 Deliverable 2
+ Rev December 12, 2023 Deliverable 2
 
   Note: the former version you could see at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1-%22User-manual%22  is deprecated.
 ## About
- This page contains the documentation for run and test the program.
- Additionally, it contains instructions on how to extend the KMAC template to add other functionalities.
+ This page contains the documentation for run and test the program "vending machine example".
+
 
 ## The three views of KMAC.- 
 
@@ -14,18 +14,19 @@ For a correct understanding of **'how to use'** KMAC, it is necessary to highlig
 
 ### (a) The KMAC template. 
 The context is the contract built with the SOROBAN library, and the intention to approach this context is a technical motivation. 
-The programming of KMAC aims to be programming with design patterns, in such a way as to learn these design patterns with the SOROBAN Rust SDK library.
- 
- See more about this in the chapter [Design Patterns Used in KMAC](https://github.com/huitemagico/kmac/wiki/Design-Patterns)
+The programming of KMAC aims to be programming with design patterns, in such a way as to learn these design patterns with the SOROBAN Rust SDK library. Please see the chapter 'Design Patterns Used in KMAC.' 
+For the overview of KMAC program, please see the chapter KMAC-technical description.
 
 ### (b) The example of the Vending Machine. 
 This is the Proof of Concept (POC) of the KMAC template's feature, to be able to build a  system with the model of a Finite State Machine. 
 In this view, the interest lies in **how the Vending Machine works** through the commands given to the contract and how the contract responds to these commands. 
-To understand the 'sequence' of the Vending Machine system, one must first visualize the model with the diagram, and then input the commands and obtain the expected response. See the details at [proof of concept](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation#the-example-of-the-vending-machine-as-the-proof-of-concept-poc-of-the-kmac)
+To understand the 'sequence' of the Vending Machine system, one must first visualize the model with the diagram, (see diagram) and then input the commands and obtain the expected response.
 
-### (c) The extensions
+### (c) How to extend the template.
 The extensions, or how to leverage the template by 'extending' its functionality. 
-This is the main objective of KMAC. In this view, it is necessary to understand **how to create 'user functions'** in such a way that the 'core' of KMAC remains untouched. This way, we are leveraging the already tested code of the core, focusing on the 'business itself' of a new system. To achieve this, KMAC provides functions (from 7 to 15) that can be filled by the user constructor to build a new system. This is how the example of the Vending Machine has been constructed. From an architectural point of view, there are issues to address, such as defining the context passed to each function. This context includes the current state, the proposed state, and the user working on that transaction.
+This is the main objective of KMAC. In this view, it is necessary to understand **how to create 'new user functions'** in such a way that the 'core' of KMAC remains untouched. This way, we are leveraging the already tested code of the core, focusing on the 'business itself' of a new system. 
+ Please see the details at chapter KMAC-extending user functions.
+To achieve this, KMAC provides functions (from 7 to 15) that can be filled by the user constructor to build a new system. This is how the example of the Vending Machine has been constructed. From an architectural point of view, there are issues to address, such as defining the context passed to each function. This context includes the current state, the proposed state, and the user working on that transaction.
 
 With this in consideration, the rest of the page talks about "The vending machine example".
 
