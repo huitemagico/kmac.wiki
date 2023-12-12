@@ -22,11 +22,16 @@ This system is the **'Vending Machine Model,'** which is explained in the follow
  The actors of the Vending Machine Process are:  (a) The administrator (b) the buyer.
 
 ### The table of transactions and states
-| Actor| Transaction Name |Action|Initial State| Final State
-| --- | --- |--- |--- |--- |--- |--- |
-| Admin|setup |cldrst | "Cold reset". Set the machine at A state|doesnt matter| A 
+
+| Theme  | Url| 
+| --- | --- |
+| View of the buyer process| [kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)|
+
+| Actor|stage| Transaction Name |Action|Initial State| Final State|
+| --- | --- |--- |--- |--- |--- |
+| Admin|setup |cldrst | "Cold reset". Set the machine at A state|doesnt matter| A |
 | Admin|setup |rstkadm | "Set key of admin" Set the admin address into the storage. Set the machine a "B" state|A|B|
-| Admin|setup| svb1adr | "Set the buyer address" into the storage. Set the "C" state| When the admin sets the buyer's address the machine becomes ready to accept user input|B|C|
+| Admin|setup| svb1adr | "Set the buyer address" into the storage. Set the "C" state|B|C|
 | Admin|int| retact | "Return to activ", Set C state again, after coffee delivery (internal trx*)|F|C|
 | Admin|int| maint | "Maintenance" Set the machine at D state |F|D|
 | Admin|int| outofs | "Out of service". Set the machine at A state |doesnt matter|A|
