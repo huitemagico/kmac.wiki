@@ -14,13 +14,14 @@ For a correct understanding of **'how to use'** KMAC, it is necessary to highlig
 
 ### (a) The KMAC template. 
 The context is the contract built with the SOROBAN library, and the intention to approach this context is a technical motivation. 
-The programming of KMAC aims to be programming with design patterns, in such a way as to learn these design patterns with the SOROBAN Rust SDK library. 
+The programming of KMAC aims to be programming with design patterns, in such a way as to learn these design patterns with the SOROBAN Rust SDK library.
  
-See more about this in the chapter 'Design Patterns Used in KMAC.' 
+ See more about this in the chapter [Design Patterns Used in KMAC](https://github.com/huitemagico/kmac/wiki/Design-Patterns)
+
 ### (b) The example of the Vending Machine. 
 This is the Proof of Concept (POC) of the KMAC template's feature, to be able to build a  system with the model of a Finite State Machine. 
 In this view, the interest lies in **how the Vending Machine works** through the commands given to the contract and how the contract responds to these commands. 
-To understand the 'sequence' of the Vending Machine system, one must first visualize the model with the diagram, (see diagram) and then input the commands and obtain the expected response.
+To understand the 'sequence' of the Vending Machine system, one must first visualize the model with the diagram, and then input the commands and obtain the expected response. See the details at [proof of concept](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation#the-example-of-the-vending-machine-as-the-proof-of-concept-poc-of-the-kmac)
 
 ### (c) The extensions
 The extensions, or how to leverage the template by 'extending' its functionality. 
