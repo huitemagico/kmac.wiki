@@ -72,7 +72,7 @@ The transaction for this involves a 'Supervisor Operation,' a transaction sent b
 Error conditions sent by sensors can transfer the machine to 'G,' (not shown at the picture) an error state, from which it can go to 'C' or another exception state.
 
 ## Table of diagrams
-I have draw several diagrams through de development process.
+I have drawn several diagrams throughout the development process. The table below could serve as an index for related themes and diagrams.
 
 | Theme  | Url| 
 | --- | --- |
