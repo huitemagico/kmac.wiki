@@ -4,14 +4,14 @@ Transaction & Function Matrix" (matrixnum + corefunc)
 Note: There are TWO matrices: matrixnum (trx) and corefunc (functions)
 
 ## M A T R I X N U M
-###The matrixnum defined at lib.rs
+### The matrixnum defined at lib.rs
 The matrixnum are defined and initialized in the main program, block 
 rust
 MATRIXNUM (step1) fill matrix with consecutive numbers
 
 The user MUST NOT edit the main program lib.rs.
 
-###The matrixnum set by the user function
+### The matrixnum set by the user function
 rust
 matrixnum (step 2) put 99999 WHERE NO EXISTS trx BEGIN
 After the step above (set_matrix_num), the main program call the ext fn"put_coordinates".
@@ -19,8 +19,8 @@ This function init coordinates corresponding cell (i,j)  where NO exists transac
 The convention is that the value  9999 in cell (i:0...,j:0..) means that the trx (i,j) does not exist.
 
 
-How it works: In matrixnum, transactions are written as follows:
-Note: this is done at the kmacusermod user module, function  put_coordinates
+How it works: In main module,the  transactions *are understood* as follows, by means of matrixnum:
+Note: The setting of the matrixnum is done at the kmacusermod user module, function  put_coordinates
 rust
 pub fn put_coordinates() -> [(usize, usize); 36] 
 
