@@ -23,20 +23,21 @@ This system is the **'Vending Machine Model,'** which is explained in the follow
 
 ### The table of transactions and states
 | Actor| Transaction Name |Action|Initial State| Final State
-| --- | --- |--- |--- |--- |
-| Administrator of the VMP| cldrst | "Cold reset". Set the machine at A state|doesnt matter| A 
-| Administrator of the VMP| rstkadm | "Set key of admin" Set the admin address into the storage. Set the machine a "B" state|A|B|
-| Administrator of the VMP| svb1adr | "Set the buyer address" into the storage. Set the machine a "C" state|B|C|
-| Administrator of the VMP| retact | "Return to activ", Set C state again, after coffee delivery (internal trx*)|F|C|
-| Administrator of the VMP| maint | "Maintenance" Set the machine at D state |F|D|
-| Administrator of the VMP| outofs | "Out of service". Set the machine at A state |doesnt matter|A|
-| Buyer |selcofb |Select coffee blend |C|E|
-| Buyer |buypay |Buyer pays  |E|F|
+| --- | --- |--- |--- |--- |--- |--- |
+| Admin|setup |cldrst | "Cold reset". Set the machine at A state|doesnt matter| A 
+| Admin|setup |rstkadm | "Set key of admin" Set the admin address into the storage. Set the machine a "B" state|A|B|
+| Admin|setup| svb1adr | "Set the buyer address" into the storage. Set the "C" state| When the admin sets the buyer's address the machine becomes ready to accept user input|B|C|
+| Admin|int| retact | "Return to activ", Set C state again, after coffee delivery (internal trx*)|F|C|
+| Admin|int| maint | "Maintenance" Set the machine at D state |F|D|
+| Admin|int| outofs | "Out of service". Set the machine at A state |doesnt matter|A|
+| Buyer|normal cycle |selcofb |Select coffee blend |C|E|
+| Buyer|normal cycle |buypay |Buyer pays  |E|F|
 
 ### The 'Business' View
 
 (1) The administrator (sometimes referred to as Kreator in KMAC) is responsible for setting up the machine. 
  The administrator can send his "own" transactions: (see table above).
+
 #### Setup
  The setup of the Machine involves: 
  (a) complete cold reset the machine (coldreset)
@@ -58,31 +59,22 @@ The "normal" next state (in an complete real model, this must be set by an inter
 
 
 
-Understanding the administrator transactions, refer to the diagram above.
+Understanding the transactions, refer to the diagram above.
  "no state" : the contract has been built and deployed recently.
  Administrator send cldrst trx.
  "A state": accepts cldrst again or rstkadm trx.
  rstkadm trx set the "B state".
  Admin send svb1ad trx, set the "C state".
- Buyer send selcofb trx.
+ Buyer send selcofb trx. (The buyer sends the 'Blend selection,' instructing the machine to transition to state 'E,' 'Waiting Payment.' )
+From the 'Waiting Payment' state, the machine can transition to two main states. 
  Buyer send buypay trx.
+ If the buyer pays, the machine moves to state 'F,' 'giving the coffee.' 
+The normal transition from state 'F' is to return to state 'C.' 
+The transaction for this involves a 'Supervisor Operation,' a transaction sent by the Creator (or Admin Supervisor) after the machine's sensor signals that the coffee has been served. 
  Admin send retactiv, set the "E state".
 
 
-## Step Init:
-This is the Stage (I) The Core Initialization of the Contract: The admin transactions
-The administrator ("kreator") initializes the contract. This action sets the machine state to 'C,' the 'Normal buyer state.'
 
-## Step Normal Buyer:
-This is the Stage (II)
-
-The buyer sends the 'Blend selection,' instructing the machine to transition to state 'E,' 'Waiting Payment.' 
-
-From the 'Waiting Payment' state, the machine can transition to two main states. 
-
-If the buyer pays, the machine moves to state 'F,' 'giving the coffee.' 
-The normal transition from state 'F' is to return to state 'C.' 
-The transaction for this involves a 'Supervisor Operation,' a transaction sent by the Creator (or Admin Supervisor) after the machine's sensor signals that the coffee has been served. 
 
 Error conditions sent by sensors can transfer the machine to 'G,' an error state, from which it can go to 'C' or another exception state.
 
