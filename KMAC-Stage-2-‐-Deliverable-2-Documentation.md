@@ -4,9 +4,6 @@ This is the documentation page for 'kmac Stage 2 - Deliverable 2 Documentation.'
 
 The Stage 2 build encompasses the entire process of one example of Finite State Machine (FSM), specifically a model for a 'Vending Coffee Machine.'
 
-## Overview:
- For an explanation of the FSM model, please refer to Wikipedia: [Finite-state machine](https://en.wikipedia.org/wiki/Finite-state_machine).
-
 You can also review the details of the first deliverable on the [KMAC Deliverable 1 page](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1).
 
 ### Important note:
@@ -21,11 +18,35 @@ This system is the **'Vending Machine Model,'** which is explained in the follow
 
 
 
-## The complete Vending machine process as POC of the KMAC
+## The complete Vending Machine Process (VMP) as POC of the KMAC
+### Actors and transactions
+ The actors of the Vending Machine Process are:  (a) The administrator (b) the buyer.
+
+### The table of transactions and states
+| Actor| Transaction Name |Action|Initial State| Final State
+| --- | --- |--- |--- |--- |
+| Administrator of the VMP| cldrst | "Cold reset". Set the machine at A state|doesnt matter| A 
+| Administrator of the VMP| rstkadm | "Set key of admin" Set the admin address into the storage. Set the machine a "B" state|A|B|
+| Administrator of the VMP| svb1adr | "Set the buyer address" into the storage. Set the machine a "C" state|B|C|
+| Administrator of the VMP| retact | "Return to activ", Set C state again, after coffee delivery (internal trx*)|F|C|
+| Administrator of the VMP| maint | "Maintenance" Set the machine at D state |F|D|
+| Administrator of the VMP| outofs | "Out of service". Set the machine at A state |doesnt matter|A|
+| Buyer |selcofb |Select coffee blend |C|E|
+| Buyer |buypay |Buyer pays  |E|F|
+
 ### The 'Business' View
 
-(1) There is an administrator (referred to as Kreator in KMAC) responsible for setting up the machine. 
- This involves storing their own address and the address of the buyer. When the administrator sets the buyer's address (using the transaction to set the buyer address, executed with the command svb1adr.sh), the machine becomes ready to accept user input, and its state transitions to "State C" (active machine, ready). The buyer can then input the "select coffee blend," transitioning the machine to state E, "waiting for payment." Subsequently, when the buyer initiates the "buyer payment" transaction (using the command buypay.sh), the machine moves to state "F" (delivering the coffee).
+(1) The administrator (sometimes referred to as Kreator in KMAC) is responsible for setting up the machine. 
+ The administrator can send his "own" transactions: (see table above).
+#### Setup
+ The setup of the Machine involves: 
+ (a) complete cold reset the machine (coldreset)
+ (b) store their own address (of the admin)
+ (c) store the address of the buyer.(note: the kmac only works with "one" buyer).
+#### Normal cycle
+ When the administrator sets the buyer's address (see trx svb1adr.sh at the table above), the machine becomes ready to accept user input, and its state transitions to "State C" (active machine, ready). 
+ (d) The buyer can then input the "select coffee blend," transitioning the machine to state E, "waiting for payment." 
+ (e) When the buyer initiates the "buyer payment" transaction (trx buypay.sh), the machine moves to state "F" (delivering the coffee).
 
 The "normal" next state (in an complete real model, this must be set by an internal actor. This feature is not implemented in KMAC) is to "return to the active state." To accomplish this, the external user (who is sending the transactions) must initiate the "return to active" transaction (using the command retact.sh), causing the machine to transition to state "C."
 
