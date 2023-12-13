@@ -55,7 +55,6 @@ The "normal" next state (in an complete real model, this must be set by an inter
 ### The admin transactions and the FSM Diagram
 ![VMP transactions](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
 
-<img src="[image.png](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)" width="200" height="100">
 
 
 To understand the transactions, refer to the diagram above.
@@ -84,4 +83,8 @@ I have drawn several diagrams throughout the development process. The table belo
 | Deliverable 1 |[kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)|
 | Deliverable 2 |[kmac2 deliverable2 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)|
 | Architecture Diagram |[kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)|
+| Vending machine FSM Diagram |[Vending Machine FSM Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)|
+
+
+
 
