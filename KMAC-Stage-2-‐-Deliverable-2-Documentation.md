@@ -10,9 +10,9 @@ The Stage 3, complete the documentation.
 
 | Approach or View|Description |Where|
 | --- | --- |--- |
-| KMAC template| (the program)|(https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description)|
+| KMAC template| (the program)|[KMAC Tech description](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description)|
 | Vending Machine POC of the KMAC |description of the Vending machine  |(here. this page)|
-| Extensions|How to build another example  |(https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)|
+| Extensions|How to build another example  |[New model how to](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)|
 
 With this in consideration, the rest of this page explain  the "example of the Vending Machine".
  
