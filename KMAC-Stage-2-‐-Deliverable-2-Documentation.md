@@ -60,9 +60,8 @@ This system is the **'Vending Machine Model,'** which is explained in the follow
 
 The "normal" next state (in an complete real model, this must be set by an internal actor. This feature is not implemented in KMAC) is to "return to the active state." To accomplish this, the external user (who is sending the transactions) must initiate the "return to active" transaction (using the command retact.sh), causing the machine to transition to state "C."
 
-### The admin transactions and the FSM Diagram
+### The complete FSM Diagram of the Vending Machine
 ![VMP transactions](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
-
 
 
 To understand the transactions, refer to the diagram above.
