@@ -118,12 +118,13 @@ cat debug*
         ),
     },
 }
-[["A","Fn 1","A","???","???","???","???","kmac v2.0 =stage 2-deliverable2='trial run' December 04-2023-2106","cldrst","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
-
-<\pre>
+[["A","Fn 1","A","???","???","???","???","kmac v2.0 =stage 2-deliverable2='trial run' December 04-2023-2106","cldrst","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]<\pre>
 
 ### Coding: the KMAC Dashboard: utility for inspecting results
-As the log and events are sometimes difficult and hard to use, the **KMAC dashboard** is useful for viewing the results.
+Why is this in the 'Design Pattern' chapter? Because I'm convinced that there should always be a way to monitor the running output.<br>
+ As logs and events are sometimes difficult and cumbersome to use, the KMAC dashboard proves useful for viewing the results.
+
+#### The dashboard output
 <pre>
 $ cldrst*
 [["X","stored B1STAD didnt existed","Fn 1","A","???","???","???","kmac v2.0 =stage 2-deliverable2='trial run' December 07-2023-1904","NoOldMessage0","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
