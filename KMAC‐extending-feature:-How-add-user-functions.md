@@ -54,11 +54,11 @@ The result is, for example:
 |--------|--------|--------|--------|--------|--------|--------|--------|
 |    B   |        |        | 9(3)   |        |        |        |   1    |
 |--------|--------|--------|--------|--------|--------|--------|--------|
-|    C   |        |        | 15     |  16(4) |  17()  |        |   2    |
+|    C   |        |        | 15     |  16(4) |  17(7) |        |   2    |
 |--------|--------|--------|--------|--------|--------|--------|--------|
 |    D   | 19(5)  |        | 21 (6) |        |        |        |   3    |
 |--------|--------|--------|--------|--------|--------|--------|--------|
-|    E   |        |        |        |        |        |  30*   |   4    |
+|    E   |        |        |        |        |        |  30(8) |   4    |
 |--------|--------|--------|--------|--------|--------|--------|--------|
 |    F   |        |        |        |   *    |        |        |   5    |
 |--------|--------|--------|--------|--------|--------|--------|--------|
@@ -81,7 +81,7 @@ Note: the main (core) program (lib.rs) needs "transaction number" (no string typ
  For this, you have to edit the function **msj_t_num_usr** (message to number, user) function msj_t_num_usr. <br>
  Edit this function to add a new user transaction.<br>
 
- NOTE: The number (obtained in the step above), is the *location of the transaction in the matrix* <br>
+ NOTE: The number (obtained in the step above), is the *location of the transaction in the matrix*<br>
  **It is NOT the function number; it is the number of the cell.**<br>
 
 Here, the translation is done from the name that you want give to the trx (string 6 characters) and the corresponding number in the matrix.<br>
@@ -107,9 +107,33 @@ Note: The fact that user functions AND admin functions share the same matrix can
  Note: the function numbers should be consecutive, up to a maximum of 12 .<br>
  Technical note: This is the maximum supported by the core in the matrix of functions.<br>
 
-For the 'err01' transaction, it corresponds to function '10,' as it is the first available number. <br>
+For the 'err01' transaction, it corresponds to function '10,' as it is the first available number.<br>
+
 Edit the function whose number corresponds to the number obtained above. For the 'err01' trx, edit 'function 10.'
- (pub fn function10) <br>
+ (pub fn function10)<br>
 
 In the main 'core,' the functions are ready to be called the functions corresponding to numbers  (up to function 15).<br>
-Note: Before setting the user function in the user module () these functions appears in the user module as “dummy functions”.
+Note: Before setting the user function in the user module () these functions appears in the user module as “dummy functions”. <br>
+
+####Example
+At the above matrix, you can see the following numbers:
+<pre>
+30(8)
+<\pre>
+The '30' denotes the cell number 16 of the matrix (beginning from 1 at (0,0), and following row by row.
+The '(8)'the 'function8'.  Note: the order of numbering of the functions, is related to the order of developing, NOT related to the order of the corresponding cell.<br>
+Their coordinates are (E,F) (4,5).
+
+If you read the kmacusermod.rs, you can see:
+rust
+pub fn function8(env:&Env )-> String {
+    let sf8 = String::from_slice(&env, "BUYER PAYED");
+    //payment done. It suppose the vending machine delivers the coffee right
+    //in an more real simulation, these functions could return an abnormal result,
+    //when for instance, the coffee not fill the cup.
+    return sf8;
+}
+
+The functions must return an String, that is published by the KMAC at the KMAC dashboard.
+In this version of KMAC there is no error handling  at the main module.
+
