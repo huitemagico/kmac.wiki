@@ -115,11 +115,12 @@ Edit the function whose number corresponds to the number obtained above. For the
 In the main 'core,' the functions are ready to be called the functions corresponding to numbers  (up to function 15).<br>
 Note: Before setting the user function in the user module () these functions appears in the user module as “dummy functions”. <br>
 
-####Example
+#### Example
 At the above matrix, you can see the following numbers:
 <pre>
 30(8)
-<\pre>
+</pre>
+
 The '30' denotes the cell number 16 of the matrix (beginning from 1 at (0,0), and following row by row.
 The '(8)'the 'function8'.  Note: the order of numbering of the functions, is related to the order of developing, NOT related to the order of the corresponding cell.<br>
 Their coordinates are (E,F) (4,5).
@@ -134,6 +135,7 @@ pub fn function8(env:&Env )-> String {
     return sf8;
 }
 
-The functions must return an String, that is published by the KMAC at the KMAC dashboard.
+The functions must return an String, that should be published by the KMAC at [the KMAC dashboard](https://github.com/huitemagico/kmac/wiki/Design-Patterns#coding-the-kmac-dashboard-utility-for-inspecting-results).
+
 In this version of KMAC there is no error handling  at the main module.
 
