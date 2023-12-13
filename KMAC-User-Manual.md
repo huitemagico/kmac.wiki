@@ -3,10 +3,10 @@
 
   Note: the former version you could see at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1-%22User-manual%22  is deprecated.
 ## About
- This page contains the documentation for run and test the program "vending machine example".
+ This page describes an overview of "what is" KMAC, and contains the documentation for the shells command for run and test the program "vending machine example".
 
 
-## The three views of KMAC.- 
+## What is KMAC: The three views of KMAC.- 
 
 The three views of KMAC are: The KMAC template, the KMAC Vending Machine model application example, and the extensions.
 
@@ -28,11 +28,12 @@ This is the main objective of KMAC. In this view, it is necessary to understand 
  Please see the details at chapter KMAC-extending user functions.
 To achieve this, KMAC provides functions (from 7 to 15) that can be filled by the user constructor to build a new system. This is how the example of the Vending Machine has been constructed. From an architectural point of view, there are issues to address, such as defining the context passed to each function. This context includes the current state, the proposed state, and the user working on that transaction.
 
-With this in consideration, the rest of the page talks about "The vending machine example".
-Note: Please read the dscription of the flow, transactions at [kmac2 Documentation](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation)
+With this in consideration, the rest of the page talks about "The vending machine example".<br>
+
+Note: Please read the description of the flow and transactions at [kmac2 Documentation](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation)
 
 # The vending machine example
-## The vending machine example: The sequence of transactions takeaways:
+## The vending machine example: The sequence of command shell transactions takeaways:
 
    | Command |Description  |
 | --- | --- |
