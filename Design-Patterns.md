@@ -52,7 +52,7 @@ However, events can be directed to a debug analysis file.
 In the KMAC program, "event publishing" is used when the program is set in open trace mode.
 
 ####Example events publishing
-
+<pre>
 cldrst.sh   2>> debuganalys.txt 1>> debuganalys.txt
 cat debug*
 2023-12-07T17:21:04.996765Z  INFO soroban_cli::log::diagnostic_event: 0: DiagnosticEvent {
@@ -119,6 +119,25 @@ cat debug*
     },
 }
 [["A","Fn 1","A","???","???","???","???","kmac v2.0 =stage 2-deliverable2='trial run' December 04-2023-2106","cldrst","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+
+<\pre>
+
+### Coding: the KMAC Dashboard: utility for inspecting results
+As the log and events are sometimes difficult and hard to use, the **KMAC dashboard** is useful for viewing the results.
+<pre>
+$ cldrst*
+[["X","stored B1STAD didnt existed","Fn 1","A","???","???","???","kmac v2.0 =stage 2-deliverable2='trial run' December 07-2023-1904","NoOldMessage0","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+<\pre>
+"X" : state before transaction<br>
+"stored B1STAD didnt existed": related to stored B1 address, before the transaction<br>
+"Fn 1": function triggered by the transaction<br>
+"A": state after the transaction<br>
+"kmac v2.0 =stage 2-deliverable2='trial run'": version of the program<br>
+"NoOldMessage0": stored message , before the trx<br>
+"cldrst" : the received message  (translated internally to Fn1 in this case)<br>
+Other fields are for developer log.
+
+
 
 
 
