@@ -150,6 +150,68 @@ $ cldrst*
 Other fields are for developer log.
 
 
+### Designing & Coding & Documenting: The eternal pseudo code
+The pseudo code or pseudo language it's trendy. Lets see some articles:
+
+    [Techxplore](https://techxplore.com/news/2023-06-language-scalable-self-learners.html)
+    [Kinsta](https://kinsta.com/knowledgebase/what-is-pseudocode/)
+    [Coding Ninjas](https://www.codingninjas.com/studio/library/pseudocodes-in-software-engineering)
+    [Coding Ninjas](https://www.codingninjas.com/studio/library/pseudocodes-in-software-engineering)
+    [TUDelft](https://pure.tudelft.nl/ws/portalfiles/portal/66539865/pseudocode.pdf)
+
+The tool is not new, indeed. [Donald C. Knuth](https://en.wikipedia.org/wiki/Donald_Knuth) in his ["The Art of Computer Programming"](https://doc.lagout.org/science/0_Computer%20Science/2_Algorithms/The%20Art%20of%20Computer%20Programming%20(vol.%201_%20Fundamental%20Algorithms)%20(3rd%20ed.)%20%5BKnuth%201997-07-17%5D.pdf) decided to use a mythical computer with his also mythical language, the 'MIX'. Anecdotal and historical. :-D
+
+#### KMAC and pseudo language
+The advantages of using pseudocode are:
+
+    Easier to write than drawing flow charts, for instance.
+    Facilitates logical clarity.
+    Simplifies the communication of logic to others.
+
+As [a study](https://pure.tudelft.nl/ws/portalfiles/portal/66539865/pseudocode.pdf) suggests, 'What is the goal of pseudocode? Pseudocode is a clear, compact, unambiguous description of an algorithm or computer program aimed at communicating this to other people.'
+
+I have used pseudocode to explain the approach used by KMAC in the 'Allow List implementation.'
+
+### Allow list logic and implementation
+Note: I must declare that this is not a complete implementation because KMAC uses only one buyer. I hope in future projects I can develop a more comprehensive implementation.<br>
+
+Kmac receive the following parameters related to this: Current_Address_executor, Nominal_Buyer_Address, Transaction_Message
+
+<pre>
+If  Transaction_Message is cold_reset 
+then
+  //trust that this transaction is unique in the cycle life of the contract
+  //trust that the Current_Address_executor IS the administrator
+  //Then, store the Current_Address_executor AS the administrator Key
+  Store_at_Persistent_Storage (Current_Address_executor, KEYOFADMIN)
+end if
+
+If  Transaction_Message is Store_Buyer_Address 
+then
+  //trust that this transaction is unique in the cycle life of the contract
+  //trust that the Current_Address_executor IS the administrator
+  //Then, store the Current_Address_executor AS the administrator Key
+  If Verify_Stored_Key_Admin != Current_Address_executor
+  then
+      Declined_Transaction;
+  else 
+     Store_at_Persistent_Storage (Nominal_Buyer_Address, KEYOFBUYER)
+end if
+
+If Transaction_Message belong_to_buyer_transactions
+then
+  If Not_exist_Stored_Key_buyer
+  then
+     Declined_Transaction;
+  end if;
+  If Verify_stored_key_buyer != Current_Address_executor
+  then 
+     Declined_Transaction;
+  else
+     Process_Buyer_Transaction;
+  end if;
+end If;
+</pre>
 
 
 
