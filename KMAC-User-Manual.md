@@ -29,6 +29,7 @@ This is the main objective of KMAC. In this view, it is necessary to understand 
 To achieve this, KMAC provides functions (from 7 to 15) that can be filled by the user constructor to build a new system. This is how the example of the Vending Machine has been constructed. From an architectural point of view, there are issues to address, such as defining the context passed to each function. This context includes the current state, the proposed state, and the user working on that transaction.
 
 With this in consideration, the rest of the page talks about "The vending machine example".
+Note: Please read the dscription of the flow, transactions at [kmac2 Documentation](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation)
 
 # The vending machine example
 ## The vending machine example: The sequence of transactions takeaways:
@@ -110,7 +111,10 @@ paragraph "Transactions Implemented")
 ### kreator send his own address: explained
 
 **The creator has stored their address (for the first or subsequent times) in the storage.**
-![kmac deliverable1 FSM](https://github.com/huitemagico/kmac/blob/main/pictures/kmacdel1fsm1.png)
+
+### The admin transactions and the FSM Diagram
+![VMP transactions](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
+
 "Diagram of the Finite State Machine of KMAC"
 
 Considering the state A (see above) of the contract, this trx must put the contract in the next state.
