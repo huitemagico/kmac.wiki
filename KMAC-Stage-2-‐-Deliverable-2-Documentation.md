@@ -1,10 +1,18 @@
 ## About this page
 Rev. December 12, 2023
-This is the documentation page for 'kmac Stage 2 - Deliverable 2 Documentation.'
+This is the documentation page for 'kmac Deliverable 2&3 Documentation.'
 
-The Stage 2 build encompasses the entire process of one example of Finite State Machine (FSM), specifically a model for a 'Vending Coffee Machine.'
- The KMAC project has "Three views" (three aproachs). The KMAC Vending Machine model application example, the KMAC template,and the extensions.
- (For explanation about the "Three views of KMAC" see that chapter at [KMAC User Manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual).
+The Stage 2 build encompasses the entire process of one example of Finite State Machine (FSM), specifically a model for a 'Vending Coffee Machine.'<br>
+The Stage 3, complete the documentation.
+## The three views of KMAC and their docs
+ The KMAC project has [Three views](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual).(three aproachs): <br>
+ The KMAC Vending Machine model application example, the KMAC template,and the extensions.
+
+| Approach or View|Description |Where|
+| --- | --- |--- |
+| KMAC template| (the program)|(https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description)|
+| Vending Machine POC of the KMAC |description of the Vending machine  |(here. this page)|
+| Extensions|How to build another example  |(https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)|
 
 With this in consideration, the rest of this page explain  the "example of the Vending Machine".
  
