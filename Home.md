@@ -1,30 +1,21 @@
 # KMAC wiki
 This is the main page of KMAC project wiki.
-## Hurry?
-For the reader in a hurry (or connoisseur), use the followink links
-| Content| Link |
-| --- | --- |
-| Deliverables main chapter| [Deliverables main chapter ](https://github.com/huitemagico/kmac/wiki#deliverables) |
-| Deliverable 1 | [Page1](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1) |
-| Deliverable 2 | [kmac2](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation) |
-
-
 
 ## What is KMAC?
-KMAC is the project for building a contract, with the SOROBAN-SDK tools.
-## For what?
-KMAC implements a Finite State Machine template with the purpose of simplifying new developments using this pattern.
-Please refer to [User Manual of KMAC](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual), that gives a complete explanation of the "The three views of KMAC"
+KMAC is the project for building a contract, with the [SOROBAN-SDK tools](https://soroban.stellar.org/).<br>
+KMAC implements a Finite State Machine template with the purpose of simplifying new developments using this pattern.<br>
+
+The KMAC program has implemented the template and has provided an example of using this template. Please refer to the [User Manual of KMAC](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual), which provides a complete explanation of 'The three views of KMAC.'
 
 ## How do we build KMAC?
-The KMAC project intends to utilize well-known smart contract design patterns. The primary aim is to practice implementing these features. The intention is to provide easily understandable and reusable components through this approach.
+The KMAC project intends to utilize well-known design patterns. The primary aim is to practice implementing these features. The intention is to provide easily understandable and reusable components through this approach.
 
 ## About the architecture of KMAC-
 ### Extensible
-KMAC providing **extensible functions capabilities. **
+KMAC providing [extensible functions capabilities](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions).<br>
+This means that you can implement other examples of systems based on Finite State Machine model,  **without the need to code the logic** of the Finite State Machine flow. You only need to focus on programming the specific 'user' functions for your new model.
 
 See the next image "KMAC architecture diagram"
-
 ![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)
 
 
@@ -78,3 +69,10 @@ The purpose is to maintain easily updatable documentation that explain features,
 
 
 
+## Hurry?
+For the reader in a hurry (or connoisseur), use the followink links
+| Content| Link |
+| --- | --- |
+| Deliverables main chapter| [Deliverables main chapter ](https://github.com/huitemagico/kmac/wiki#deliverables) |
+| Deliverable 1 | [Page1](https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1) |
+| Deliverable 2 | [kmac2](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation) |
