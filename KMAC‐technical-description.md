@@ -8,6 +8,10 @@ About this page: has the description of the main modules of KMAC
 
 This [data flow](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-the-old-data-flow-diagram) shows the main blocks of the lib.rs (main program)
 
+## The KMAC architecture diagram
+
+![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)
+
 ## Modules
 After you have download the kmac from github, you has the lib.rs, test.rs, kmacusermod.rs
 
