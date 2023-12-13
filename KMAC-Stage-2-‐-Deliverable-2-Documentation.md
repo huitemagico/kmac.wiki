@@ -84,7 +84,11 @@ Eventually, internal error conditions sent by sensors trigger the 'maintenance' 
 From 'D', the 'return to delivery' transaction could set the machine to the 'C' state.<br>
 Or, if the abnormal situation is not resolved, the machine should return to the 'A' state or another exception state.
 <br>
-This is the end of flow of transactions and states for the Vending Machine example.
+**This is the end of flow of transactions and states for the Vending Machine example.**
+
+### About the number of the cells, number of functions and coordinates
+In the diagram above, you could see numbers like this : '1-f1' painted in RED. And numbers like this (0,0) painted in BLUE.<br>
+For the meaning of that, please refer to [KMAC how add user functions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)
 
 ## Table of diagrams and urls
 I have drawn several diagrams throughout the development process. The table below could serve as an index for related themes and diagrams.
