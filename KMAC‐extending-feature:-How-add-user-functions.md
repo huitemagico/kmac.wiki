@@ -107,11 +107,9 @@ Note: The fact that user functions AND admin functions share the same matrix can
  Note: the function numbers should be consecutive, up to a maximum of 12 .<br>
  Technical note: This is the maximum supported by the core in the matrix of functions.<br>
 
-For the 'err01' transaction, it corresponds to function '10,' as it is the first available number.
+For the 'err01' transaction, it corresponds to function '10,' as it is the first available number. <br>
+Edit the function whose number corresponds to the number obtained above. For the 'err01' trx, edit 'function 10.'
+ (pub fn function10) <br>
 
-    4. Edit the function whose number corresponds to the number obtained above. For the 'err01' trx, edit 'function 10.'
-rust
-pub fn function10
-
-    5. In the main 'core,' the functions are ready to be called the functions corresponding to numbers  (up to function 15).<br>
-  Note: Before setting the user function in the user module () these functions appears as “dummy functions”
+In the main 'core,' the functions are ready to be called the functions corresponding to numbers  (up to function 15).<br>
+Note: Before setting the user function in the user module () these functions appears in the user module as “dummy functions”.
