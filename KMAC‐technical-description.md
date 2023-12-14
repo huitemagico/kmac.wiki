@@ -61,3 +61,28 @@ fn savemsg (env:&Env ,nummsj: usize, msg1: &mut String,msg2: &mut String,
       _=> {log!(&env, "no se ???");}
     } return 0 }
 
+
+### function msjtonum
+This function is interesting because it establishes the separation between the functions of the 'main' or 'core' and the user functions. KMAC suggests that functions 1, 2, and 3 (cldrst, rstkadm, svb1ad) are exclusive to the main and should not be manipulated in the user module. Of course, the main program cannot be manipulated either. This specific function is translating the message (transaction) 'select coffee blend,' which is a user function. In other words, another system built with KMAC will have another function; it doesn't have to have a 'select coffee blend' function. I've left this 'bug' as it is because the main program later calls the external function that translates messages, overwriting the previous value. Therefore, it's a way to verify that the logic remains correct in the main.
+
+rust
+//fn msjtonum translate the message txt to nummsg
+fn msjtonum(msg:&String, scldrst:&String,srstkadm:&String,svb1adrms:&String, selcofblnd:&String) -> i32  {
+    let mut nummsg: i32 = 9999;
+    //9999 It means that the message could not be translated. It is associated with an internal message equivalent to
+    // "I proceed to be able to transmit the condition without having to skip in a tremendous if :-/
+    //
+    if msg == scldrst      {nummsg=1;} 
+    //comm cold reset segun matrix   ==1==(0,0)==(A->A)(D->A)
+    if msg==srstkadm       {nummsg=2;} 
+    //comm "rstkadm" 1411 aplico reset desde a -->B viene siendo == "set" ==2==(0,2)==a->b
+    if msg==svb1adrms      {nummsg=9;}
+    //comm set by address=>"activation of the machine"==9==(1,2)==(B-C)
+    //comm if clonemsg==savekadmessage {nummsg=99;}
+    //comm "savekad" 1411 off set k address on the storage ==2==(0,2)==a->b
+    //comm la diferencia entre savekad y rstkadm es que savekad verifica el valor de la key anterior
+    if msg==selcofblnd      {nummsg=17;}
+    return nummsg;
+
+}
+
