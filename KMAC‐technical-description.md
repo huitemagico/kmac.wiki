@@ -89,4 +89,53 @@ fn msjtonum(msg:&String, scldrst:&String,srstkadm:&String,svb1adrms:&String, sel
     if msg==selcofblnd      {nummsg=17;}
    return nummsg;}
 </pre>
+### Storage management use cases
+![kmac Storage management use cases](https://github.com/huitemagico/kmac/blob/main/pictures/storage01.png)
+
+The diagram above illustrates the events related to storing an address and checking if it exists.
+#### Step 1: 
+Create the identities 'kreator' (the name of the admin) and 'buyer'. This CLI command returns the addresses of 'kreator' and 'buyer'. These addresses must be placed in the shell commands related to the transactions. <br>
+
+#### Step 2: 
+(Not showed at the image)
+The admin, using the shell cldrst.sh "cleans" the admin (kreator) address at the contract storage.
+
+#### Step 3: 
+(Not showed at the image)
+The admin, using the shell rstkadm.sh stores the admin (kreator) address at the contract storage.
+
+#### Step 4: 
+(Not showed at the image)
+The admin, using the shell svb1adr.sh, store the buyer address at the contract storage.
+
+#### Step 5: 
+(Not showed at the image)
+The user "buyer", using the shell selcofb.sh send the transaction for select de coffee blend.
+
+#### Step 6: 
+The KMAC program receives the 'selcofb' transaction (select coffee blend, transaction number 17, function 7).<br>
+ After verifying that the transaction is correct using the FSM model of KMAC, it checks whether the user's address (presumably the buyer) is indeed the buyer's address.<br> This is done using the 'is_init_b1add' function, first to verify its existence and then by comparing this address with the input address.<br>
+
+#### Security and require_auth
+About [require_auth](https://docs.rs/soroban-sdk/20.0.0-rc2/soroban_sdk/struct.Address.html#method.require_auth) <br>
+I confess that I have a lot to learn, and this instruction did not serve me. <br>
+By entering all transactions through the same entry point, the KMAC program must differentiate what to do in terms of security, depending on the command it receives. <br>
+ And these commands can be Admin or User transactions (buyer in this case). However, in the working component or block, both a buyer's identity and an admin's identity would still be authorized. <br>
+But I might be wrong, and it could be used in some way. 
+
+In any case, I believe that the 'Security' aspect of KMAC is well considered in its basic form. <br>
+For example, if another address tries to send a buyer transaction, upon comparison with the stored address, it will result in an error, and the transaction will end with a 'Declined Transaction.' See examples.
+
+
+### Storage management functions
+#### is_init_b1ad
+rust
+//storage function, query if a key exist
+//Next version, its necessary having only one function(?)
+//See 
+//
+fn is_init_b1ad(env: &Env) -> bool {
+    env.storage().persistent().has(&B1STAD)
+}
+
 
