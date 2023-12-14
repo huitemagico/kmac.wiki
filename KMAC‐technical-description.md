@@ -17,3 +17,13 @@ After you have download the kmac from github, you has the lib.rs, test.rs, kmacu
 
 The kmacusermod.rs is the main part that the user can modify for obtain another system.
 
+## Some Functions Explained
+
+### savemsg
+This 'savemsg' function manages a set of 'receivers' that are filled according to the nummsj.<br>
+In other words, it is a handmade and rustic implementation of something similar to storing in an array,
+which I haven't been able to program. :-/ <br>
+The receivers are placed as is on the dashboard line.
+Objective: a handmade implementation of a log or trace.
+There are 7 receivers, arbitrarily.
+The caller is responsible for incrementing the index.
