@@ -27,3 +27,37 @@ The receivers are placed as is on the dashboard line.
 Objective: a handmade implementation of a log or trace.
 There are 7 receivers, arbitrarily.
 The caller is responsible for incrementing the index.
+rust
+fn savemsg (env:&Env ,nummsj: usize, msg1: &mut String,msg2: &mut String, 
+    msg3: &mut String, 
+    msg4: &mut String, 
+    msg5: &mut String, 
+    msg6: &mut String, 
+    msg7: &mut String, 
+    strfuente: String)->usize {
+
+    match  nummsj {
+      1 => {
+        *msg1=strfuente;
+      }
+      2 => {
+        *msg2=strfuente;
+      }
+      3 => {
+        *msg3=strfuente;
+      }
+      4 => {
+        *msg4=strfuente;
+      }
+      5 => {
+        *msg5=strfuente;
+      }  
+      6 => {
+        *msg6=strfuente;
+      }
+      7 => {
+        *msg7=strfuente;
+      }
+      _=> {log!(&env, "no se ???");}
+    } return 0 }
+
