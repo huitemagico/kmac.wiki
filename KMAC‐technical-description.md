@@ -66,7 +66,8 @@ fn savemsg (env:&Env ,nummsj: usize, msg1: &mut String,msg2: &mut String,
 This function is interesting because it establishes the separation between the functions of the 'main' or 'core' and the user functions. KMAC suggests that functions 1, 2, and 3 (cldrst, rstkadm, svb1ad) are exclusive to the main and should not be manipulated in the user module. Of course, the main program cannot be manipulated either. <br>
 This specific function is translating the message (transaction) 'select coffee blend,' which is a user function. <br>
 In other words, another system built with KMAC will have another function; it doesn't have to have a 'select coffee blend' function.<br>
- I've left this 'bug' as it is because the main program later calls the external function that translates messages, overwriting the previous value. Therefore, it's a way to verify that the logic remains correct in the main.
+But in this function, a user message is being translated, which is 'select coffee blend,' so it needs to be explained why it's like this.<br>
+ I've left this 'bug' as it, because the main program **later** calls the external function that translates messages, overwriting the previous value. Therefore, it's a way to verify that the logic remains correct in the main.
 
 rust
 <pre>
