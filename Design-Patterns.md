@@ -2,7 +2,7 @@
 ## What are design patterns and what is the approach to them from the KMAC program?
 This was an ambitious proposal! I will try to explain the objectives, whether these objectives were achieved, and what problems were encountered.
 
-I must make it clear that these notes are just comments, although based on common practices and my own experience. In no way am I suggesting that 'this is how things should be done.' This observation is especially true from my perspective as a novice in both the Rust language, the SOROBAN library, and the smart contracts business. That being said, I believe that the patterns outlined below are useful and often necessary for the development, production deployment, and successful utilization (or sale) of a system.
+I must make it clear that these notes are just comments, although based on common practices and my own experience. In no way am I suggesting that 'this is how things should be done.' This observation is especially true from my perspective as a novice in both the [Rust language](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#soroban-sdk-rust-instructions), the SOROBAN library, and the smart contracts business. That being said, I believe that the patterns outlined below are useful and often necessary for the development, production deployment, and successful utilization (or sale) of a system.
 
 ### Design: The "template" approach
 I would like to emphasize that the KMAC project is a 'State Machine Template.' 
