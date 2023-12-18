@@ -142,3 +142,45 @@ fn is_init_b1ad(env: &Env) -> bool {
 }
 
 
+### Soroban SDK Rust Instructions
+One of the objectives of the development of KMAC is to be a 'learning element and technical discussion.' And, as I have expressed in the previous paragraph, I still have a lot to learn.<br>
+This paragraph offers a vision of the KMAC program, from the instructions to the functionality. It serves as the basic starting point for a Soroban-SDK 'how-to' document.
+
+#### match instruction
+[rust match](https://doc.rust-lang.org/book/ch06-02-match.html)
+In the KMAC program I have used it about twelve times. <br>
+I could say that the core of an FSM implementation in KMAC is based on the ease provided by the match instruction. When the core has to decide which function to call, it uses a match instruction that includes 'all' the possible functions to call. For ease of reading, debugging, and documentation, I have separated the 'kmac-admin-core' functions (SPV=supervisor functions) from the 'user functions,' but the design of KMAC could have a large match instruction to encompass all possible functions. <br>
+
+rust
+fn user_fn(env:&Env ,endstatefmsg:&i32,fnnumber:&i32, usr_ad_fn:&Address, buyer_ad:&Address)->(String, bool){
+    //1,2,3 function number defined by design are "admin core". Rest of fucntions could be admin flow, or user.  
+    let mut fn_msg:String;
+    let mut fn_err= String::from_slice(&env, "function code but trx_proc Error! (internal)");   
+    let cc:bool;
+    let resbool:bool;
+    match *fnnumber   {
+       4=>{
+        (fn_msg, cc)= kmacusermod::function4(&env);
+       }
+       5=>{
+        (fn_msg, cc)= kmacusermod::function5(&env);
+       }
+       _=> {
+        //internal error impossible here!FALTA MESSAGE
+        return (fn_msg,false);
+        }
+    }//match
+    //
+    if cc==true {
+       let resbool=trx_proc1 (&env, &nextstate)  ;
+       if resbool==true {
+        return (fn_msg,true);
+       }
+       else {
+        return (fn_err,false);
+       }
+    } else {
+        return (fn_msg,false);
+    }
+}
+
