@@ -24,7 +24,7 @@ The entire KMAC program is based on that.
 This model is specially useful for smart contracts.
 
 The way KMAC has been conceived, and one of the objectives outlined in the proposal, is to work intensively with this model to generate smart contracts. I won't elaborate further on this design pattern, as the entire system serves as a Proof of Concept (POC) of its usage.
-Please see the architectural design chapter on the "extension functions", and the "matrix of transactions" to see how the KMAC has been built and how implement one FSM.
+Please see the architectural design chapter on the "extension functions", and the "[matrix of transactions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)" to see how the KMAC has been built and how implement one FSM.
 Furthermore, please see the ["Three views of KMAC"](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-three-views-of-kmac-)
 
 #### The advantages of FSM 
