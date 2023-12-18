@@ -1,5 +1,5 @@
 # KMAC-technical description
-Rev December 13, 2023
+Rev December 18, 2023
 About this page: has the description of the main modules of KMAC
 
 ## The flow diagram of KMAC
@@ -63,7 +63,8 @@ fn savemsg (env:&Env ,nummsj: usize, msg1: &mut String,msg2: &mut String,
 
 
 ### function msjtonum
-This function is interesting because it establishes the separation between the functions of the 'main' or 'core' and the user functions. KMAC suggests that functions 1, 2, and 3 (cldrst, rstkadm, svb1ad) are exclusive to the main and should not be manipulated in the user module. Of course, the main program cannot be manipulated either. <br>
+This function is interesting because it shows the separation between the functions of the 'main' or 'core' and the user functions.<br>
+ KMAC defines that functions 1, 2, and 3 (cldrst, rstkadm, svb1ad) are exclusive to the main and should not be manipulated in the user module. Of course, **the main program cannot be manipulated either**. <br>
 This specific function is translating the message (transaction) 'select coffee blend,' which is a user function. <br>
 In other words, another system built with KMAC will have another function; it doesn't have to have a 'select coffee blend' function.<br>
 But in this function, a user message is being translated, which is 'select coffee blend,' so it needs to be explained why it's like this.<br>
@@ -123,11 +124,13 @@ By entering all transactions through the same entry point, the KMAC program must
  And these commands can be Admin or User transactions (buyer in this case). However, in the working component or block, both a buyer's identity and an admin's identity would still be authorized. <br>
 But I might be wrong, and it could be used in some way. 
 
-In any case, I believe that the 'Security' aspect of KMAC is well considered in its basic form. <br>
-For example, if another address tries to send a buyer transaction, upon comparison with the stored address, it will result in an error, and the transaction will end with a 'Declined Transaction.' See examples.
+In any case, I believe that the 'Security' aspect of KMAC is well considered **in its basic form**. <br>
 
+For example, if another address tries to send a buyer transaction, upon comparison with the stored address, it will result in an error, and the transaction will end with a 'Declined Transaction.' See examples. <br>
+NOTE: Of course, If you, as a more advanced developer in SOROBAN SDK, have a better and more efficient method for doing it, you can let me know. The same goes for other suggestions. Thanks in advance.<br>
 
-### Storage management functions
+### [Storage management functions](https://docs.rs/soroban-sdk/20.0.0-rc2/soroban_sdk/storage/struct.Storage.html)
+
 #### is_init_b1ad
 rust
 //storage function, query if a key exist
