@@ -28,14 +28,15 @@ Please see the architectural design chapter on the "extension functions", and th
 Furthermore, please see the ["Three views of KMAC"](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-three-views-of-kmac-)
 
 #### The advantages of FSM 
- (a) a clear and precise graphical way to design and build systems with multiple inputs and processes. 
- (b) an effective way to facilitate program testing and quality control: When the 'machine' is in a certain state, the valid alternatives of allowed transactions are clear. 
+ (a) a clear and precise graphical way to design and build systems with multiple inputs and processes. <br>
+ (b) an effective way to facilitate program testing and quality control: When the 'machine' is in a certain state, the valid alternatives of allowed transactions are clear. <br>
  (c) An easy progression of program development and testing. As you advance in the states of the model, you add the code that handles it. 
- In this regard, the good news of using the KMAC template would be the ability to focus on specific 'business functions' without worrying about the implementation of the FSM, as the KMAC core takes care of that.
+ In this regard, the good news of using the KMAC template would be the ability to focus on specific 'business functions' without worrying about the implementation of the FSM, as the KMAC core takes care of that.<br>
 
 ### Design: the old Data Flow Diagram.
-The main program (core) of KMAC is divided into several steps or stages. In a future revision, these steps may be structured into various functions. Nonetheless, a graphical way to design and document is through a flowchart. An interesting history of this tool can be found at https://en.wikipedia.org/wiki/Flowchart, and it's also worth checking https://www.lucidchart.com/pages/data-flow-diagram. 
-Regarding the drawing tool, there are several options; I use Visual Paradigm. 
+The main program (core) of KMAC is divided into several steps or stages. <br>
+These steps are structured into various functions. <br> Nonetheless, a very good way to design and document, "graphical", is through a flowchart. (Note: An interesting history of this tool can be found at https://en.wikipedia.org/wiki/Flowchart, and it's also worth checking https://www.lucidchart.com/pages/data-flow-diagram. ) <br>
+Regarding the drawing tool, there are several options; I use Visual Paradigm.  <br>
 See the following diagram.
 
  ![kmac Data Flow Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacflowdiagram01.png)
@@ -123,10 +124,11 @@ cat debug*
 </pre>
 
 ### Coding: the KMAC Dashboard: utility for inspecting results
-Why is this in the 'Design Pattern' chapter? Because I'm convinced that there should always be a way to monitor the running output.<br>
- As logs and events are sometimes difficult and cumbersome to use, the KMAC dashboard proves useful for viewing the results.
+Why is this in the 'Design Pattern' chapter? Because I'm convinced that **there should always be a way** to monitor the running output.<br>
+ As logs and events **are sometimes difficult and cumbersome to use**, the KMAC dashboard proves useful for viewing the results.
 
 #### The dashboard output
+Note: take a look at the run [trial explained dashboard output](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-version-december-19-2023-output-example-and-explanation).
 <pre>
 $ cldrst*
 [["X","stored B1STAD didnt existed","Fn 1","A","???","???","???",
