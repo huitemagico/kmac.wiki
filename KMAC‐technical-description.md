@@ -116,26 +116,22 @@ The diagram above illustrates the events related to storing an address and check
 Create the identities 'kreator' (the name of the admin) and 'buyer'. This CLI command returns the addresses of 'kreator' and 'buyer'. These addresses must be placed in the shell commands related to the transactions. <br>
 
 #### Step 2: 
-(Not showed at the image)
-The admin, using the shell cldrst.sh "cleans" the admin (kreator) address at the contract storage.
+The admin, using the shell script cldrst.sh, reset the state of the contract. With this, the FSM flow allows the following transaction, which will store the (new) admin (kreator) address in the contract storage.
 
 #### Step 3: 
-(Not showed at the image)
 The admin, using the shell rstkadm.sh stores the admin (kreator) address at the contract storage.
 
 #### Step 4: 
-(Not showed at the image)
 The admin, using the shell svb1adr.sh, store the buyer address at the contract storage.
 
 #### Step 5: 
-(Not showed at the image)
-The user "buyer", using the shell selcofb.sh send the transaction for select de coffee blend.
+The user "buyer", using the shell selcofb.sh send the transaction for select the coffee blend.
 
 #### Step 6: 
 The KMAC program receives the 'selcofb' transaction (select coffee blend, transaction number 17, function 7).<br>
  After verifying that the transaction is correct using the FSM model of KMAC, it checks whether the user's address (presumably the buyer) is indeed the buyer's address.<br> This is done using the 'is_init_b1add' function, first to verify its existence and then by comparing this address with the input address.<br>
 
-#### Security and require_auth
+### Notes about Security and require_auth
 About [require_auth](https://docs.rs/soroban-sdk/20.0.0-rc2/soroban_sdk/struct.Address.html#method.require_auth) <br>
 I confess that I have a lot to learn, and this instruction did not serve me. <br>
 By entering all transactions through the same entry point, the KMAC program must differentiate what to do in terms of security, depending on the command it receives. <br>
