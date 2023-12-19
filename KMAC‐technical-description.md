@@ -133,10 +133,10 @@ The KMAC program receives the 'selcofb' transaction (select coffee blend, transa
 
 ### Notes about Security and require_auth
 About [require_auth](https://docs.rs/soroban-sdk/20.0.0-rc2/soroban_sdk/struct.Address.html#method.require_auth) <br>
-I confess that I have a lot to learn, and this instruction did not serve me. <br>
-By entering all transactions through the same entry point, the KMAC program must differentiate what to do in terms of security, depending on the command it receives. <br>
- And these commands can be Admin or User transactions (buyer in this case). However, in the working component or block, both a buyer's identity and an admin's identity would still be authorized. <br>
-But I might be wrong, and it could be used in some way. 
+I confess that I have a lot to learn, and I couldn't use this instruction properly. <br>
+As per my design (which can, of course, be not perfect and that can be (must be !) improved), the KMAC entry point is unique. Because of this, and as all transactions enter through the same entry point, the KMAC program must differentiate what to do in terms of security, depending on the command it receives. <br>
+ And these commands can be Admin or User (buyer) transactions . So, in the corresponding block of code, both a buyer's identity and an admin's identity would still be authorized. <br>
+But I might be wrong, and the require_auth, even with my design, it could be used in some way. 
 
 In any case, I believe that the 'Security' aspect of KMAC is well considered **in its basic form**. <br>
 
