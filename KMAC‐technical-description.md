@@ -13,9 +13,12 @@ This [data flow](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design
 ![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)
 
 ## Modules
-After you have download the kmac from github, you has the lib.rs, test.rs, kmacusermod.rs
+After you have download the kmac from github, you has the follwing modules:<br>
+lib.rs <br>
+test.rs <br>
+kmacusermod.rs
 
-The kmacusermod.rs is the main part that the user can modify for obtain another system.
+The kmacusermod.rs is the **only** part that the user can modify for obtain another system. You dont have to edit lib.rs for programming another application.
 
 ## Some Functions Explained
 
