@@ -19,6 +19,24 @@ The kmacusermod.rs is the main part that the user can modify for obtain another 
 
 ## Some Functions Explained
 
+### The function11, function12,... at kmacusermod.rs
+
+rust
+<pre>
+
+pub fn function11(env:&Env )-> String {
+    let sf8 = String::from_slice(&env, "F11 DUMMY");
+    return sf8;
+}
+
+pub fn function12(env:&Env )-> String {
+    let sf8 = String::from_slice(&env, "F12 DUMMY");
+    return sf8;
+}
+</pre>
+
+These functions are to be filled by the user 'builder' according to the requirements of the user 'business' and to implement another application (different from the vending machine) with the KMAC template. See the complete process of 'how to create another application with KMAC' in a separate paragraph. That's why they appear responding to a generic message. The actual action that these functions will have depends on the new application.
+
 ### savemsg
 This 'savemsg' function manages a set of 'receivers' that are filled according to the nummsj.<br>
 In other words, it is a handmade and rustic implementation of something similar to storing in an array,
