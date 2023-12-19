@@ -1,7 +1,6 @@
 # KMAC User Manual
  Rev December 19, 2023 Deliverable 2&3
 
-  Note: the former version you could see at https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1-%22User-manual%22  is deprecated.
 ## About
  This page describes an overview of "what is" KMAC, and contains the documentation for the shells command for run and test the program "vending machine example".
 
@@ -12,10 +11,10 @@ The three views of KMAC are: The KMAC template, the KMAC Vending Machine model a
 
 For a correct understanding of **'how to use'** KMAC, it is necessary to highlight that there are three views or contexts of the KMAC program.
 
-### (a) The KMAC template. 
+### (a) The KMAC program, that provides **an template**. 
 The context is the contract built with the SOROBAN library, and the intention to approach this context is a technical motivation. 
-The programming of KMAC aims to be programming with design patterns, in such a way as to learn these design patterns with the SOROBAN Rust SDK library. Please see the chapter 'Design Patterns Used in KMAC.' 
-For the overview of KMAC program, please see the chapter KMAC-technical description.
+The programming of KMAC aims to be programming with design patterns, in such a way as to learn these design patterns with the SOROBAN Rust SDK library. Please see the chapter ['Design Patterns Used in KMAC.'](https://github.com/huitemagico/kmac/wiki/Design-Patterns) 
+For the overview of KMAC program, please see the chapter [KMAC-technical description](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description).
 
 ### (b) The example of the Vending Machine. 
 This is the Proof of Concept (POC) of the KMAC template's feature, to be able to build a  system with the model of a Finite State Machine. 
@@ -24,7 +23,8 @@ To understand the 'sequence' of the Vending Machine system, one must first visua
 
 ### (c) How to extend the template.
 The extensions, or how to leverage the template by 'extending' its functionality. 
-This is the main objective of KMAC. In this view, it is necessary to understand **how to create 'new user functions'** in such a way that the 'core' of KMAC remains untouched. This way, we are leveraging the already tested code of the core, focusing on the 'business itself' of a new system. 
+This is the 
+. In this view, it is necessary to understand **how to create 'new user functions'** in such a way that the 'core' of KMAC remains untouched. This way, we are leveraging the already tested code of the core, focusing on the 'business itself' of a new system. 
  Please see the details at chapter KMAC-extending user functions.
 To achieve this, KMAC provides functions (from 7 to 15) that can be filled by the user constructor to build a new system. This is how the example of the Vending Machine has been constructed. From an architectural point of view, there are issues to address, such as defining the context passed to each function. This context includes the current state, the proposed state, and the user working on that transaction.
 
