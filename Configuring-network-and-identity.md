@@ -65,7 +65,7 @@
   NOTE: **address** is an address giving by the deploy for instance GAM65B72NBKUEOTQ7P7IFRXUCKLATBIMQG6T3OIO3T7JYCP523SPMQPO
 
 ### (XII) fund account 
- soroban config identity fund address --network HUITENET
+ soroban config identity fund address --network testnet
 
 ### (XIII) Run deploy again
  soroban contract deploy   --wasm target/wasm32-unknown-unknown/release-with-logs/<progname>.wasm    --source alice  --network testnet
