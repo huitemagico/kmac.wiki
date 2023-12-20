@@ -20,11 +20,12 @@ Software templates often include common functionalities, design patterns, and co
 
 
 ### Design: The finite state machine model.
-The entire KMAC program is based on that.
-This model is specially useful for smart contracts.
+The entire KMAC program is based on the model of the [Finite State Machine](https://en.wikipedia.org/wiki/Finite-state_machine).
 
-The way KMAC has been conceived, and one of the objectives outlined in the proposal, is to work intensively with this model to generate smart contracts. I won't elaborate further on this design pattern, as the entire system serves as a Proof of Concept (POC) of its usage.
-Please see the architectural design chapter on the "extension functions", and the "[matrix of transactions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)" to see how the KMAC has been built and how implement one FSM.
+The way KMAC has been conceived, and one of the objectives outlined in the proposal, is to work intensively with this model to generate smart contracts. **The entire KMAC system serves as a Proof of Concept (POC) of its usage**.<br>
+The Finite State Machine model is useful for define a FLOW of a procedure, and easily add functions and validate the correctness of accepting one transaction depending on the "state" of the Machine. <br>
+The way as KMAC help to "generate" (another) smart contract, could be understand seeing the architectural design chapter on the "extension functions", and the "[matrix of transactions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)" to see how the KMAC has been built and how implement one FSM.<br>
+
 Furthermore, please see the ["Three views of KMAC"](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-three-views-of-kmac-)
 
 #### The advantages of FSM 
