@@ -36,7 +36,8 @@ The convention is that the value 9999 in the cell (i:0..., j:0...) means that th
 
 ### How to code the put_coordinates
 For adding a new function, you must first draw the diagram of the FSM model; this is the easiest way!<br>
-Note: Drawing the FSM model indicates that someone is modeling a new application. This individual is referred to, in the context of KMAC, as the 'builder,' working according to the requirements specified by a 'business user.' See KMAC actors use cases.<br>
+Note: Drawing the FSM model indicates that someone is modeling a new application. <br>
+This individual is referred to, in the context of KMAC, as the 'builder,' working according to the requirements specified by a 'business user.' See [KMAC actors use cases](https://github.com/huitemagico/kmac/wiki/KMAC-actors-use-cases).<br>
 Next, the "builder" 'code' the transactions in the matrix (on paper).<br>
 If there is a transaction between (i and j), then the order (consecutive ordering beginning at (0,0) = 1, (0,1) = 2, and so on) of the cell is placed in mat(i, j).<br>
 
