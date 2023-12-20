@@ -2,14 +2,15 @@
 ## What are design patterns and what is the approach to them from the KMAC program?
 This was an ambitious proposal! I will try to explain the objectives, whether these objectives were achieved, and what problems were encountered.
 
-I must make it clear that these notes are just comments, although based on common practices and my own experience. In no way am I suggesting that 'this is how things should be done.' This observation is especially true from my perspective as a novice in both the [Rust language](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#soroban-sdk-rust-instructions), the SOROBAN library, and the smart contracts business. That being said, I believe that the patterns outlined below are useful and often necessary for the development, production deployment, and successful utilization (or sale) of a system.
+I must make it clear that these notes are just comments, although based on common practices and my own experience. In no way am I suggesting that 'this is how things should be done.' This observation is especially true from my perspective as a novice in both the [Rust language](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#soroban-sdk-rust-instructions), the SOROBAN library, and the smart contracts business. <br>
+That being said, I believe that the patterns outlined below are useful and often necessary for the development, production deployment, and successful utilization (or sale) of a system.
 
 ### Design: The "template" approach
 I would like to emphasize that the KMAC project is a 'State Machine Template.' 
 Now, what does the term 'template' mean?
 
-A software template in programming refers to a pre-designed structure or framework that serves as a starting point for creating software applications. It provides a blueprint or skeleton that developers can use to build upon and customize according to their specific requirements. 
-Software templates often include common functionalities, design patterns, and code snippets that can be reused across multiple projects, saving time and effort. They help streamline the development process by providing a standardized structure and reducing the need to write repetitive code from scratch.
+"A software template in programming refers to a pre-designed structure or framework that serves as a starting point for creating software applications. It provides a blueprint or skeleton that developers can use to build upon and customize according to their specific requirements. <br>
+Software templates often include common functionalities, design patterns, and code snippets that can be reused across multiple projects, saving time and effort.<br> They help streamline the development process by providing a standardized structure and reducing the need to write repetitive code from scratch."
 
  **How has the design varied throughout the stages of development?** The design has not changed in its fundamental aspect, which is to provide the community with an educational discussion element and to leverage reusable elements. 
 
@@ -18,9 +19,12 @@ Software templates often include common functionalities, design patterns, and co
  Please refer to the document 'Original Architecture,' specifically the diagram 'Development in Iterative and Successive Refinements.[KMAC original architecture idea](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)|
 
 ### Design and coding: separating components
-KMAC programming attempts to follow Structured Programming-Procedural style. In this approach, there is a significant and fundamental structure, namely the separation between the 'core' and the 'user module'. This is aimed at enhancing clarity, provability, and follows the design principle of providing a module for 'user programming', while leaving the 'core' as a sort of library. In future versions, KMAC is expected to evolve into providing a library crate.
+KMAC programming attempts to follow Structured Programming-Procedural style.<br>
+Theory on this [techtarget](https://www.techtarget.com/searchsoftwarequality/definition/structured-programming-modular-programming) and [wikipedia](https://en.wikipedia.org/wiki/Structured_programming).<br>
+ In this approach, there is a significant and fundamental structure, namely the separation between the 'core' and the 'user module'. <br>
+This is aimed at enhancing clarity, provability, and follows the design principle of providing a module for 'user programming', while leaving the 'core' as a sort of library. <br>
+Note: In future versions, KMAC is expected to evolve into providing a library crate.
 
-More theory on this [techtarget](https://www.techtarget.com/searchsoftwarequality/definition/structured-programming-modular-programming) and [wikipedia](https://en.wikipedia.org/wiki/Structured_programming).
 
 ### Design: The finite state machine model.
 The entire KMAC program is based on the model of the [Finite State Machine](https://en.wikipedia.org/wiki/Finite-state_machine).
