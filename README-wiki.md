@@ -62,7 +62,7 @@ For easier navigation of the documentation, you can use the table below (alphabe
 |template| [template](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#c-how-to-extend-the-template) |the template KMAC|
 |template| [template design approach](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-the-template-approach) |the template KMAC|
 |user transactions| [user transactions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#the-function11-function12-at-kmacusermodrs) |user functions how to|
-|use cases-actors|[Actor use cases](https://github.com/huitemagico/kmac/blob/main/pictures/actorsusecases.vpd.png)|Who-is-who at KMAC approach|
+|use cases-actors|[Actor use cases](https://github.com/huitemagico/kmac/wiki/KMAC-actors-use-cases)|Who-is-who at KMAC approach|
 |user Manual of KMAC| [KMAC User Manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual) |"user manual"|
 |vending machine| [vending machine](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#b-the-example-of-the-vending-machine) |The Vending Machine example|
 |vending machine output| [vending machine dashboard output](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-version-december-19-2023-output-example-and-explanation) |the vending machine output|
