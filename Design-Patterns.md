@@ -17,10 +17,17 @@ Software templates often include common functionalities, design patterns, and co
 
  Please refer to the document 'Original Architecture,' specifically the diagram 'Development in Iterative and Successive Refinements.[KMAC original architecture idea](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)|
 
+### Design and coding: separating components
+KMAC programming attempts to follow Structured Programming-Procedural style. In this approach, there is a significant and fundamental structure, namely the separation between the 'core' and the 'user module'. This is aimed at enhancing clarity, provability, and follows the design principle of providing a module for 'user programming', while leaving the 'core' as a sort of library. In future versions, KMAC is expected to evolve into providing a library crate.
 
+More theory on this [techtarget](https://www.techtarget.com/searchsoftwarequality/definition/structured-programming-modular-programming) and [wikipedia](https://en.wikipedia.org/wiki/Structured_programming).
 
 ### Design: The finite state machine model.
 The entire KMAC program is based on the model of the [Finite State Machine](https://en.wikipedia.org/wiki/Finite-state_machine).
+![Vending Machine Example](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
+
+The diagram above 'Vending Machine Example' shows the model for the application built with KMAC.
+
 
 The way KMAC has been conceived, and one of the objectives outlined in the proposal, is to work intensively with this model to generate smart contracts. **The entire KMAC system serves as a Proof of Concept (POC) of its usage**.<br>
 The Finite State Machine model is useful for define a FLOW of a procedure, and easily add functions and validate the correctness of accepting one transaction depending on the "state" of the Machine. <br>
