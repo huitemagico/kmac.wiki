@@ -76,11 +76,11 @@ This paragraph shows a run of the program, showing (a) the command (b) the outpu
 <pre>
 
  cld*
-[["X","stored B1STAD didnt existed","stored KSTADR didnt existed","Fn 1","Admin Function OK","A","???","kmac version","NoOldMessage0","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+[["X","stored B1STAD didnt existed","stored KSTADR didnt existed","Fn 1","Admin Function OK","A","???","kmacversion","NoOldMessage0","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 $ rstk*
-[["A","stored B1STAD didnt existed","stored KSTADR didnt existed","Fn 2","Admin Function OK","B","???","kmac version","cldrst","rstkadm","numm msg",".",".",".",".",".","."],[2,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+[["A","stored B1STAD didnt existed","stored KSTADR didnt existed","Fn 2","Admin Function OK","B","???","kmac version","cldrst","rstkadm","nummmsg",".",".",".",".",".","."],[2,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 $ svb1*
-[["B","stored B1STAD didnt existed","input user =stored KSTADR","Fn 3","Admin Function OK","C","???","kmac version","rstkadm","svb1adr","numm msg",".",".",".",".",".","."],[9,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+[["B","stored B1STAD didnt existed","input user =stored KSTADR","Fn 3","Admin Function OK","C","???","kmac version","rstkadm","svb1adr","nummmsg",".",".",".",".",".","."],[9,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 $ selco*
 [["C","input user =stored B1STAD","input user <>stored KSTADR","???","Fn 7","SELECTED COFFEE BLEND!","USER Function Proc OK","kmac version","svb1adr","selcofblnd","numm msg",".",".",".",".",".","."],[17,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 $ buy*
