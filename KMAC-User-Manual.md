@@ -18,7 +18,7 @@ For the overview of KMAC program, please see the chapter [KMAC-technical descrip
 
 ### (b) The example of the Vending Machine. 
 This is the Proof of Concept (POC) of the KMAC template's feature, to be able to build a  system with the model of a Finite State Machine. 
-In this view, the interest lies in **how the Vending Machine works** through the commands given to the contract and how the contract responds to these commands. 
+In this view, the interest lies in **how the Vending Machine model works** through the commands given to the contract and how the contract responds to these commands. 
 To understand the 'sequence' of the Vending Machine system, one must first visualize the model with the diagram, (see diagram) and then input the commands and obtain the expected response.
 
 ### (c) How to extend the template.
