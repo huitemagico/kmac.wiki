@@ -192,4 +192,9 @@ Example of a trx that does not correspond to the flow defined by the FSM
 
 </pre>
 
+## Vending Machine Example Sequence Diagram
+
+![Vending Machine Example Sequence Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacsequencediagram.png)
+
+
 
