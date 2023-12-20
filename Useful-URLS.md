@@ -19,6 +19,30 @@ This page contains links to very useful doc and KMAC pages.
 |Soroban Doc| CLI doc| [Soroban CLI Config Identity](https://github.com/stellar/soroban-tools/blob/v20.0.0-rc2/docs/soroban-cli-full-docs.md#soroban-config-identity)|
 |Soroban Doc| CLI doc| [Soroban CLI Main page](https://soroban.stellar.org/docs/reference/soroban-cli)|
 |FSM Doc| FSM Model| [Finite-state machine](https://en.wikipedia.org/wiki/Finite-state_machine)|
+|Stellar Doc| stellar.stackexchange| [Stellar Doc](https://stellar.stackexchange.com/)|
+|stellar.org/blog/| stellar| [stellar.org/blog/](https://stellar.org/blog/developers/protocol-20-upgrade-guide)|
+|stellar.org/blog/| stellar| [protocol-20-upgrade-guide](https://stellar.org/blog/developers/protocol-20-upgrade-guide)|
+|stellar| testnet | [testnet](https://github.com/stellar/packages/blob/master/docs/testnet-reset.md)|
+|stellar| docs main | [docs](https://developers.stellar.org/docs/)|
+|jet brains|rust | [doc](https://www.jetbrains.com/help/rust/installation-guide.html#3f0669e2)|
+|Soroban|events | [events](https://soroban.stellar.org/api/methods/getEvents)|
+|Soroban|setup| [setup](https://soroban.stellar.org/docs/getting-started/setup)|
+|EXAMPLES| Soroban examples| [examples](https://github.com/stellar/soroban-examples)|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
