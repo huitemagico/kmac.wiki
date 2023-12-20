@@ -33,6 +33,8 @@ With this in consideration, the rest of the page talks about "The vending machin
 Note: Please read the description of the flow and transactions at [kmac2 Documentation](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation)
 
 # The vending machine example
+
+![Vending Machine Example](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
 ## The vending machine example: The sequence of command shell transactions takeaways:
 
    | Command |Description  |
