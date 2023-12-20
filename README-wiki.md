@@ -34,11 +34,10 @@ See the next image "KMAC architecture diagram"
 Please refer to [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)
 
 ## Table of contents 
-For facilitate the brwosing of the documentation, you could use next table, or, going directly to [main page of documentation](https://github.com/huitemagico/kmac/wiki).
+For easier navigation of the documentation, you can use the table below or go directly to the [main doc page](https://github.com/huitemagico/kmac/wiki).
 
 | Content| Link |
 | --- | --- |
-
 | architecture| [KMAC architecture](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#the-kmac-architecture-diagram) |
 |dashboard| [dashboard](https://github.com/huitemagico/kmac/wiki/Design-Patterns#coding-the-kmac-dashboard-utility-for-inspecting-results) |
 |dashboard| [dashboard](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-version-december-19-2023-output-example-and-explanation) |
