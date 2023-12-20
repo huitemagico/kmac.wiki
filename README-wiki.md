@@ -34,7 +34,7 @@ See the next image "KMAC architecture diagram"
 Please refer to [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)
 
 ## Table of contents 
-For easier navigation of the documentation, you can use the table below or go directly to the [main doc page](https://github.com/huitemagico/kmac/wiki).
+For easier navigation of the documentation, you can use the table below (alphabetically ordered) or go directly to the [main doc page](https://github.com/huitemagico/kmac/wiki).
 
 | Content| Link |Purpose|
 | --- | --- |---|
