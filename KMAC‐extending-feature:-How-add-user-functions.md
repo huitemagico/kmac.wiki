@@ -2,7 +2,7 @@
 ![VMP transactions](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
 
 # HOW TO ADD A USER TRX 
-KMAC is an "template" that you can use for modelling and developing another FSM bases system.
+KMAC is an "template" that you can use for modelling and developing another FSM based system.
 That means that KMAC has an "Extending features".
 Details on that at [KMAC template](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#what-is-kmac-the-three-views-of-kmac-)
 
@@ -17,10 +17,12 @@ Note: There are TWO matrices: matrixnum (trx) and corefunc (functions)
 ### The matrixnum is defined in lib.rs
 The matrixnum is defined and initialized in the main program block
 
-'MATRIXNUM (step1) fill matrix with consecutive numbers' <br>
+(step1) 'MATRIXNUM fill the matrix with consecutive numbers' <br>
 
-Note: You can search for this text to find the related code block.
-<br> Important: Users do not need to and MUST NOT edit the main program lib.rs. Editing is done in the 'user module'."matrixnum (step 2) put 99999 WHERE NO EXISTS trx BEGIN"
+<br> Important: **Users do not need to and MUST NOT edit the main program lib.rs**. <br>
+"Editing" (really not directly!) the matrix is done in the 'user module'."matrixnum <br>
+
+(step 2) put 99999 WHERE NO EXISTS trx
 
 ### How it works: 
 In the main module, transactions are _**interpreted**_ as follows, using matrixnum:
@@ -28,13 +30,14 @@ Note: The configuration of matrixnum is done in the kmacusermod user module, fun
 rust
 pub fn put_coordinates() -> [(usize, usize); 36] 
 
-After the preceding step (step1), where the main program initialized matrixnum with consecutive numbers, it calls the external user function 'put_coordinates.' <br>
+After the preceding step (step1), **where the main program**(lib.rs) initialized matrixnum with consecutive numbers, it calls the external user function 'put_coordinates.' <br>
 This function initializes (the 'coordinates' of) the corresponding cell (i, j) where there is NO transaction. <br>
 The convention is that the value 9999 in the cell (i:0..., j:0...) means that the transaction (i, j) does not exist.
 
 ### How to code the put_coordinates
 For adding a new function, you must first draw the diagram of the FSM model; this is the easiest way!<br>
-Next, you 'code' the transactions in the matrix (on paper).<br>
+Note: Drawing the FSM model indicates that someone is modeling a new application. This individual is referred to, in the context of KMAC, as the 'builder,' working according to the requirements specified by a 'business user.' See KMAC actors use cases.<br>
+Next, the "builder" 'code' the transactions in the matrix (on paper).<br>
 If there is a transaction between (i and j), then the order (consecutive ordering beginning at (0,0) = 1, (0,1) = 2, and so on) of the cell is placed in mat(i, j).<br>
 
 If 9999 is placed (blank in the matrix in the following figure), it means that there is NO transaction.<br>
