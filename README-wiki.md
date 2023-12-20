@@ -1,18 +1,25 @@
 # kmac
 # About this doc 
-README.md Version December 20 2023 <br />
+README.md 'wikiVersion' December 20 2023 <br />
 
 # KMAC wiki
-This is the main page of KMAC project wiki.
+This is the README page of KMAC.<br>
+ _Note for developer:For update purposes, this page resides in local environment and is uploaded to github. wiki._
 
 ## What is KMAC?
 KMAC is the project for building a contract, with the [SOROBAN-SDK tools](https://soroban.stellar.org/).<br>
-KMAC implements a Finite State Machine template with the purpose of simplifying new developments using this pattern.<br>
+KMAC implements a Finite State Machine [template](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-the-template-approach) with the purpose of simplifying new developments using this pattern.<br>
 
-The KMAC program has implemented the template and has provided an example of using this template. Please refer to the [User Manual of KMAC](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual), which provides a complete explanation of 'The three views of KMAC.'
+![Vending Machine Example](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10sm.vpd.png)
 
-## How do we build KMAC?
-The KMAC project intends to utilize well-known design patterns. The primary aim is to practice implementing these features. The intention is to provide easily understandable and reusable components through this approach.
+The KMAC program has implemented the template and has provided an example of using this template. 
+
+Really, we could see KMAC as [three different points of view](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#what-is-kmac-the-three-views-of-kmac-), depending of your interest:<br>
+(1) The KMAC template program, (2) the KMAC Vending Machine model application example, and (3) the KMAC user extensions feature.
+
+## How do I build KMAC?
+The KMAC project intends to utilize [well-known design patterns](https://github.com/huitemagico/kmac/wiki/Design-Patterns).<br>
+The primary goal is to practice implementing these features. The intention is to provide easily understandable and reusable components through this approach. This aligns with the final goal of KMAC, which is to be an Educational Project.
 
 ## About the architecture of KMAC-
 ### Extensible
@@ -21,17 +28,6 @@ This means that you can implement other examples of systems based on Finite Stat
 
 See the next image "KMAC architecture diagram"
 ![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)
-
-
-You can find the initial idea :-) and explanations in the following document:
-[kmac Architecture Document](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)
-But the updated versions are in this wiki.
-
-### Extensibility how to
-More about the design and how the extensibility feature is designed and coded, please see the 
-[User manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual), specifically the paragraph "The three views".
-
-Also please refer to chapter [Design Patterns](https://github.com/huitemagico/kmac/wiki/Design-Patterns)
 
 
 ## For installing the environment 
@@ -62,6 +58,8 @@ This is README.md file of the kmac project, at the main branch at [GitHub url](h
 |soroban rust sdk| [soroban rust sdk instructions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#soroban-sdk-rust-instructions) |
 
 |template| [template](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#c-how-to-extend-the-template) |
+|template| [template design approach](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-the-template-approach) |
+
 |user transactions| [user transactions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#the-function11-function12-at-kmacusermodrs) |
 
 |vending machine| [vending machine](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#b-the-example-of-the-vending-machine) |
