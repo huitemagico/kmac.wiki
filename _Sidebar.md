@@ -1,0 +1,21 @@
+#Main Index
+
+[Wiki Home](https://github.com/huitemagico/kmac/wiki)
+[Setup the program](https://github.com/huitemagico/kmac/wiki/KMAC-Setup) <br>
+[KMAC actors](https://github.com/huitemagico/kmac/wiki/KMAC-actors-use-cases)
+[What is KMAC-3 views](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#what-is-kmac-the-three-views-of-kmac-)<br>
+[KMAC Design patterns](https://github.com/huitemagico/kmac/wiki/Design-Patterns) 
+[Stage 2&3 Doc](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation)
+[Configuring Network and identities](https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity)<br>
+[Technical description of KMAC](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description)<br>
+[User Manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual)<br>
+[How to add user functions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)<br>
+
+#Historical
+https://github.com/huitemagico/kmac/wiki/Deliverables-proposal
+
+#Deprecated
+https://github.com/huitemagico/kmac/wiki/Deploy-error
+https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
+https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
+
