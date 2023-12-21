@@ -4,8 +4,8 @@ Home page of wiki December 20 2023 <br />
 
 # KMAC wiki
 ## Guided tour
-Guided tour of the KMAC documentation. This page assumes that the reader should follow a sequence from a broad view of the program, such as testing the example execution and reviewing some implementation details.
-## Briad view
+Guided tour of the KMAC documentation. This page assumes that the reader should follow a sequence from a broad view of the program, then try  to run and test the example execution, and reviewing some implementation details.
+## Broad view
 ### What is KMAC?
 KMAC is the project for building a contract, with the [SOROBAN-SDK tools](https://soroban.stellar.org/).<br>
 KMAC implements a Finite State Machine [template](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-the-template-approach) with the purpose of simplifying new developments using this pattern.<br>
