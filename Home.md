@@ -40,7 +40,7 @@ Please refer to [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup
 
 ## For knowing more about the program
 
-The steps for deepen in KMAC are:
+The steps for deepen in KMAC are:<br>
 (1) [Setup the program](https://github.com/huitemagico/kmac/wiki/KMAC-Setup) <br>
 (2) [What is KMAC-3 views](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#what-is-kmac-the-three-views-of-kmac-)<br>
 (3) [KMAC Design patterns](https://github.com/huitemagico/kmac/wiki/Design-Patterns) <br>
