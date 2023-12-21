@@ -1,4 +1,4 @@
-#Main Index
+# Main Index
 
 [Wiki Home](https://github.com/huitemagico/kmac/wiki)
 [Setup the program](https://github.com/huitemagico/kmac/wiki/KMAC-Setup) <br>
