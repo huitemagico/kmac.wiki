@@ -2,7 +2,7 @@
 Rev. Dec 11-2023
 ## About
 This page contains the steps for installing, run and test the program.
-At December 11, this page is in "updating process".
+
 
 ## IMPORTANT
  Please refer to official soroban setup instructions: https://soroban.stellar.org/docs/getting-started/setup
