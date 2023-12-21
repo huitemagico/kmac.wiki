@@ -193,6 +193,8 @@ Example of a trx that does not correspond to the flow defined by the FSM
 </pre>
 
 ## Vending Machine Example Sequence Diagram
+This is another view of the transactions involved in the Vending Machine example.<br>
+The diagram shows how the KMAC core ensures that the transactions of the buyer and admin are authorized only for these addresses.
 
 ![Vending Machine Example Sequence Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacsequencediagram.png)
 
