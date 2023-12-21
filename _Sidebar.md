@@ -12,10 +12,10 @@
 [How to add user functions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)<br>
 
 # Historical
-https://github.com/huitemagico/kmac/wiki/Deliverables-proposal
+https://github.com/huitemagico/kmac/wiki/Deliverables-proposal<br>
 
 # Deprecated
-https://github.com/huitemagico/kmac/wiki/Deploy-error
-https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
-https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1
+https://github.com/huitemagico/kmac/wiki/Deploy-error <br>
+https://github.com/huitemagico/kmac/wiki/KMAC-Deliverable-1 <br>
+
 
