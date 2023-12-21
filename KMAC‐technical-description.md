@@ -150,14 +150,18 @@ NOTE: Of course, If you, as a more advanced developer in SOROBAN SDK, have a bet
 
 #### is_init_b1ad
 rust
+<pre>
 //storage function, query if a key exist
-//Next version, its necessary having only one function(?)
-//See 
-//
 fn is_init_b1ad(env: &Env) -> bool {
     env.storage().persistent().has(&B1STAD)
 }
+</pre>
 
+Notes: 
+Some useful links:<br>
+[Storing Data example](https://soroban.stellar.org/docs/getting-started/storing-data) <br>
+[storage struct](https://docs.rs/soroban-sdk/20.0.0-rc2.2/soroban_sdk/storage/struct.Storage.html) <br>
+[soroban-sdk main page]https://docs.rs/soroban-sdk/20.0.0-rc2.2/soroban_sdk/index.html
 
 ### Soroban SDK Rust Instructions
 One of the objectives of the development of KMAC is to be a 'learning element and technical discussion.' And, as I have expressed in the previous paragraph, I still have a lot to learn.<br>
