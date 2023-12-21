@@ -52,8 +52,7 @@ The steps for deepen in KMAC are:
 
 ## Table of contents 
 At the "table of contents" below you could use it for thematical browsing of the documentation.
-For easier navigation of the documentation, you can use the table below (alphabetically ordered) or go directly to the [main doc page](https://github.com/huitemagico/kmac/wiki).
-
+For easier navigation of the documentation, you can use the table below (alphabetically ordered).
 | Content| Link |Purpose|
 | --- | --- |---|
 | architecture| [KMAC architecture](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#the-kmac-architecture-diagram) |Review of KMAC architecture|
