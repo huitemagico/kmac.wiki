@@ -52,7 +52,9 @@ For example, the text command [svb1adr.sh](https://github.com/huitemagico/kmac/w
 
 ### The transaction number vs the function number 
 The 'transaction number' could be any integer from 1 to (number of rows) multiply by (number of columns) (matrixnum). This is not practical to core program, so I decided that the core works with an 'function number'. Therefore, the maximum number of functions the user could define is limited by the complexity of the FSM model, but in no way could be so big than (number of rows) multiply by (number of columns).<br>
-That is the reason because is used the 'function number'. THIS is the number that the core answer at the dashboard and that is tested by the test (at December 24 2023 version) program.<br>
+That is the reason because is used the 'function number'. <br>
+The number (first element of numbers array at the dashboard)  that the core answers, that is tested by the test (at December 24 2023 version) program is the TRANSACTION NUMBER (cell coordinates). For instance, the selcofblnd transaction has 17 as transaction number (cell coordinates, from (0,0) following by the rows, etc) and by 'user definition' correspond to 'function 7'.<br>
+At the dashboard there is no (at December 24) fixed place of 'Fn 7' (or other function) because of dynamic use of the dashboard. <br>
 
 Note2: please refer to the [FSM diagram](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example)<br>
 From A to A: Function 1 By definition, [ADMIN-SPV](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#admin-spv-function) function<br>
