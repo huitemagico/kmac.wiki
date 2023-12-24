@@ -41,12 +41,21 @@ Note: Please read the description of the flow and transactions at [kmac2 Documen
 | --- | --- |
 | kmac setup | [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
 | cldrst.sh | Cold reset the machine|
-| rstkadm.sh | Set the kreator address. Equivalent to "set" the machine. Not state change in this version.|
-| svb1adr.sh| Set the buyer address. Equivalent to "activation" the machine. Not state change in this version.|
+| rstkadm.sh | Set the kreator address. Equivalent to "set" the machine.|
+| svb1adr.sh| Set the buyer address. Equivalent to "activation" the machine. |
 | selcofb.sh| Select coffee blend.|
 | buypay.sh| Buyer payment.|
 | retact.sh| Return to activation state. The vending machine is prepared for another buyer.|
-| readcont.sh | See the values stored|
+| readcont.sh | See the values stored| <br>
+
+## Transactions explained
+#### cldrst.sh | Cold reset the machine. Go to state A|
+#### rstkadm.sh | Set the kreator address. Equivalent to "set" the machine. Go to state B|
+#### svb1adr.sh| Set the buyer address. Equivalent to "activation" the machine. Change the state of the machine to C|
+#### selcofb.sh| Select coffee blend. Go to state E|
+#### buypay.sh| Buyer payment. Go to state F|
+#### retact.sh| Return to activation state. The vending machine is prepared for another buyer.go to state C|
+#### readcont.sh | See the values stored| <br>
 
 ## The vending machine example: Details of transactions 
 ### Step 1: preparing the environment
