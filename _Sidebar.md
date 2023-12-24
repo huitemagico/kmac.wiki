@@ -8,6 +8,7 @@
 [Stage 2&3 Doc](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation)<br>
 [Configuring Network and identities](https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity)<br>
 [Technical description of KMAC](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description)<br>
+[Transactions-numbers-vs-Function-numbers](https://github.com/huitemagico/kmac/wiki/Transactions-numbers-vs-Function-numbers)
 [User Manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual)<br>
 [How to add user functions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)<br>
 
