@@ -48,7 +48,11 @@ The result is, for example:
 
 ### The matrix for Vending Machine
 Note1: please refer to [command shell transactions](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-the-sequence-of-command-shell-transactions-takeaways) <br>
-For example, the text command [svb1adr.sh](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#svb1adrsh-) correspond to function that set the machine from state 'B' to 'C', is an [Admin Flow](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature%3A-How-add-user-functions/_edit#admin-flow-function) transaction, and by means of translating the text command to functions number, correspond to function 3, being the cell coordinates number 9.
+For example, the text command [svb1adr.sh](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#svb1adrsh-) correspond to function that set the machine from state 'B' to 'C', is an [Admin Flow](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature%3A-How-add-user-functions/_edit#admin-flow-function) transaction, and by means of translating the text command to functions number, correspond to function 3, being the [cell coordinates](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#2-conversion-from-transaction-name-to-transaction-number) number 9.<br>
+
+### The transaction number vs the function number 
+The 'transaction number' could be any integer from 1 to (number of rows) multiply by (number of columns) (matrixnum). This is not practical to core program, so I decided that the core works with an 'function number'. Therefore, the maximum number of functions the user could define is limited by the complexity of the FSM model, but in no way could be so big than (number of rows) multiply by (number of columns).<br>
+That is the reason because is used the 'function number'. THIS is the number that the core answer at the dashboard and that is tested by the test (at December 24 2023 version) program.<br>
 
 Note2: please refer to the [FSM diagram](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example)<br>
 From A to A: Function 1 By definition, [ADMIN-SPV](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#admin-spv-function) function<br>
