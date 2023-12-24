@@ -1,0 +1,1 @@
+Please refer to [transaction number and the function number](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#the-transaction-number-vs-the-function-number)
