@@ -84,7 +84,7 @@ run the rstkadm.sh
 run the svb1adr.sh
 
 ## The vending machine example: Version December 19, 2023 output example and explanation
-This paragraph shows a run of the program, showing (a) the command (b) the output of the dashboard.
+This paragraph shows a run of the program, showing (a) the command (b) the output of the[dashboard](https://github.com/huitemagico/kmac/wiki/Design-Patterns#coding-the-kmac-dashboard-utility-for-inspecting-results).
 <pre>
 
  cld*
