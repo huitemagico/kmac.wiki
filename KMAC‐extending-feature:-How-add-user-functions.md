@@ -161,5 +161,9 @@ In this version of KMAC there is no error handling  at the main module.
 Supervisor function. Skip the FSM Flow. Doesnt matter in what state the machine is, the program obey this command.
 
 ### ADMIN-FLOW Function
-Admin Flow function. Must follow the FSM Flow.
+Admin Flow function. Must follow the FSM Flow.The KMAC core guarantees this.
+
+### User Function
+Must follow the FSM Flow.The KMAC core guarantees this.
+
 
