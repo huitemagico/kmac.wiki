@@ -47,7 +47,10 @@ If the cell (i, j) has a <number value>, that means it is 'transaction <number v
 The result is, for example:
 
 ### The matrix for Vending Machine
-Note: please refer to the [FSM diagram](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example)<br>
+Note1: please refer to [command shell transactions](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-the-sequence-of-command-shell-transactions-takeaways) <br>
+For example, the text command [svb1adr.sh](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#svb1adrsh-) correspond to function that set the machine from state 'B' to 'C', is an [Admin Flow](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature%3A-How-add-user-functions/_edit#admin-flow-function) transaction, and by means of translating the text command to functions number, correspond to function 3, being the cell coordinates number 9.
+
+Note2: please refer to the [FSM diagram](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example)<br>
 From A to A: Function 1 By definition, [ADMIN-SPV](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#admin-spv-function) function<br>
 From A to B: Function 2 By definition, [ADMIN-SPV](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#admin-spv-function) function<br>
 From B to C: Function 3 By definition, [ADMIN-SPV](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#admin-spv-function) function<br>
@@ -92,7 +95,8 @@ Suppose the trx goes from E to F. <br>
 ####   2. Conversion from transaction "name" to transaction "number"
 
 Note: the main (core) program (lib.rs) needs "transaction number" (no string type)
- For this, you have to edit the function **msj_t_num_usr** (message to number, user) function msj_t_num_usr. <br>
+Note 2: This is only neccesary to user functions 
+ For this, you have to edit the function **msj_t_num_usr** (message to number, user) function msj_t_num_usr, at kmackusermod.rs. <br>
  Edit this function to add a new user transaction.<br>
 
  NOTE: The number (obtained in the step above), is the *location of the transaction in the matrix*<br>
