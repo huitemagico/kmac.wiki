@@ -45,6 +45,16 @@ If 9999 is placed (blank in the matrix in the following figure), it means that t
 If the cell (i, j) has a <number value>, that means it is 'transaction <number value>.<br>
 
 The result is, for example:
+
+### The matrix for Vending Machine
+Note: please refer to the [FSM diagram](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example)<br>
+From A to A: Function 1 By definition, ADMIN-SPV function<br>
+From A to B: Function 2 By definition, ADMIN-SPV function<br>
+From B to C: Function 3 By definition, ADMIN-SPV function<br>
+From C to E: Function 7 User function<br>
+From E to F: Function 8  User function<br>
+From F to C: Function 9 Admin FLOW function<br>
+
 <pre>
 
 |--------|--------|--------|--------|--------|--------|--------|
@@ -64,7 +74,7 @@ The result is, for example:
 |--------|--------|--------|--------|--------|--------|--------|--------|
 |    E   |        |        |        |        |        |  30(8) |   4    |
 |--------|--------|--------|--------|--------|--------|--------|--------|
-|    F   |        |        |        |   *    |        |        |   5    |
+|    F   |        |        |  33(9) |   *    |        |        |   5    |
 |--------|--------|--------|--------|--------|--------|--------|--------|
 |        |        |        |        |        |        |        |        |
 |--------|--------|--------|--------|--------|--------|--------|--------|
@@ -142,4 +152,10 @@ pub fn function8(env:&Env )-> String {
 The functions must return an String, that should be published by the KMAC at [the KMAC dashboard](https://github.com/huitemagico/kmac/wiki/Design-Patterns#coding-the-kmac-dashboard-utility-for-inspecting-results).
 
 In this version of KMAC there is no error handling  at the main module.
+
+### ADMIN-SPV Function
+Supervisor function. Skip the FSM Flow. Doesnt matter in what state the machine is, the program obey this command.
+
+### ADMIN-FLOW Function
+Admin Flow function. Must follow the FSM Flow.
 
