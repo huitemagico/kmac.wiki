@@ -49,13 +49,16 @@ Note: Please read the description of the flow and transactions at [kmac2 Documen
 | readcont.sh | See the values stored| <br>
 
 ## Transactions explained
-#### cldrst.sh | Cold reset the machine. Go to state A|
-#### rstkadm.sh | Set the kreator address. Equivalent to "set" the machine. Go to state B|
-#### svb1adr.sh| Set the buyer address. Equivalent to "activation" the machine. Change the state of the machine to C|
-#### selcofb.sh| Select coffee blend. Go to state E|
-#### buypay.sh| Buyer payment. Go to state F|
-#### retact.sh| Return to activation state. The vending machine is prepared for another buyer.go to state C|
-#### readcont.sh | See the values stored| <br>
+#### cldrst.sh <br>
+ Cold reset the machine. Go to state A <br>
+#### rstkadm.sh <br>
+ Set the kreator address. Equivalent to "set" the machine. Go to state B<br>
+#### svb1adr.sh <br> 
+ Set the buyer address. Equivalent to "activation" the machine. Change the state of the machine to C<br>
+#### selcofb.sh <br> Select coffee blend. Go to state E<br>
+#### buypay.sh <br> Buyer payment. Go to state F <br>
+#### retact.sh<br> Return to activation state. The vending machine is prepared for another buyer.go to state C<br>
+#### readcont.sh <br> See the values stored. (Shell command)  <br>
 
 ## The vending machine example: Details of transactions 
 ### Step 1: preparing the environment
