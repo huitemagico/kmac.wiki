@@ -53,7 +53,7 @@ From A to B: Function 2 By definition, [ADMIN-SPV](https://github.com/huitemagic
 From B to C: Function 3 By definition, [ADMIN-SPV](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#admin-spv-function) function<br>
 From C to E: Function 7 User function<br>
 From E to F: Function 8  User function<br>
-From F to C: Function 9 Admin FLOW function<br>
+From F to C: Function 9 [Admin FLOW](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature%3A-How-add-user-functions/_edit#admin-flow-function) function<br>
 
 <pre>
 
