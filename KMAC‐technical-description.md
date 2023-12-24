@@ -3,11 +3,13 @@ Rev December 18, 2023
 About this page: has the description of the main modules of KMAC
 
 ## The flow diagram of KMAC
+Note: this is how the program is built. Dont confuse this "flow diagram" (or more specific [Control Flow Diagram](https://en.wikipedia.org/wiki/Control_flow_diagram) with the [Finite State Machine](https://en.wikipedia.org/wiki/Finite-state_machine) Diagram, that **is implemented **by the program.
                                            
 ![kmac Data Flow Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacflowdiagram01.png)
 
 This [data flow](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-the-old-data-flow-diagram) shows the main blocks of the lib.rs (main program)
-
+## How the KMAC logic implement an Finite State Machine
+The KMAC core use the matrix num as State-Event table input. How the builder user can extend the State-event table matrixnum is expplained at the [how add user functions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)chapter. <br>
 ## The KMAC architecture diagram
 
 ![kmac Architecture Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmac03.vpd.png)
