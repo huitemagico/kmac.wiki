@@ -142,7 +142,7 @@ But I might be wrong, and the require_auth, even with my design, it could be use
 In any case, I believe that the 'Security' aspect of KMAC is well considered **in its basic form**. <br>
 
 For example, if another address tries to send a buyer transaction, upon comparison with the stored address, it will result in an error, and the transaction will end with a 'Declined Transaction.' See examples. <br>
-NOTE: Of course, If you, as a more advanced developer in SOROBAN SDK, have a better and more efficient method for doing it, you can let me know. The same goes for other suggestions. Thanks in advance.<br>
+**NOTE: Of course, If you, as a more advanced developer in SOROBAN SDK, have a better and more efficient method for doing it, you can let me know.** The same goes for other suggestions. Thanks in advance.<br>
 
 ### [Storage management functions](https://docs.rs/soroban-sdk/20.0.0-rc2/soroban_sdk/storage/struct.Storage.html)
 
