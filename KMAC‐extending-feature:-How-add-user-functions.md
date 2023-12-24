@@ -48,9 +48,9 @@ The result is, for example:
 
 ### The matrix for Vending Machine
 Note: please refer to the [FSM diagram](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example)<br>
-From A to A: Function 1 By definition, ADMIN-SPV function<br>
-From A to B: Function 2 By definition, ADMIN-SPV function<br>
-From B to C: Function 3 By definition, ADMIN-SPV function<br>
+From A to A: Function 1 By definition, [ADMIN-SPV](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#admin-spv-function) function<br>
+From A to B: Function 2 By definition, [ADMIN-SPV](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#admin-spv-function) function<br>
+From B to C: Function 3 By definition, [ADMIN-SPV](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#admin-spv-function) function<br>
 From C to E: Function 7 User function<br>
 From E to F: Function 8  User function<br>
 From F to C: Function 9 Admin FLOW function<br>
