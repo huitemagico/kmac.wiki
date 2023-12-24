@@ -38,7 +38,8 @@ pub fn function12(env:&Env )-> String {
 }
 </pre>
 
-These functions are to be filled by the user 'builder' according to the requirements of the user 'business' and to implement another application (different from the vending machine) with the KMAC template. See the complete process of 'how to create another application with KMAC' in a separate paragraph. That's why they appear responding to a generic message. The actual action that these functions will have depends on the new application.
+These functions are to be filled by the user 'builder' according to the requirements of the user 'business' and to implement another application (different from the vending machine) with the KMAC template. See the complete process of 'how to create another application with KMAC' in a [How add user function](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#how-to-add-a-user-trx)chapter.<br>
+ That's why they appear responding to a generic message. The actual action that these functions will have depends on the new application.
 
 ### savemsg
 This 'savemsg' function manages a set of 'receivers' that are filled according to the nummsj.<br>
@@ -86,10 +87,7 @@ fn savemsg (env:&Env ,nummsj: usize, msg1: &mut String,msg2: &mut String,
 ### function msjtonum
 This function is interesting because it shows the separation between the functions of the 'main' or 'core' and the user functions.<br>
  KMAC defines that functions 1, 2, and 3 (cldrst, rstkadm, svb1ad) are exclusive to the main and should not be manipulated in the user module. Of course, **the main program cannot be manipulated either**. <br>
-This specific function is translating the message (transaction) 'select coffee blend,' which is a user function. <br>
-In other words, another system built with KMAC will have another function; it doesn't have to have a 'select coffee blend' function.<br>
-But in this function, a user message is being translated, which is 'select coffee blend,' so it needs to be explained why it's like this.<br>
- I've left this 'bug' as it, because the main program **later** calls the external function that translates messages, overwriting the previous value. Therefore, it's a way to verify that the logic remains correct in the main.
+
 
 rust
 <pre>
