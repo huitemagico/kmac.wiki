@@ -55,7 +55,7 @@ Note: Please read the description of the flow and transactions at [kmac2 Documen
  Set the kreator address. Equivalent to "set" the machine. Go to state B<br>
 #### svb1adr.sh <br> 
  Set the buyer address. Equivalent to "activation" the machine. Change the state of the machine to C<br>
-#### selcofb.sh <br> Select coffee blend. The machine must be in state 'C'. The transaction is an 'user function'- Therefore, the KMAC core guarantees the flow defined of the FSM (in this case, going to state E, from State C). Go to state E<br>
+#### selcofb.sh <br> Select coffee blend. The machine must be in state 'C'. The transaction is an [user function](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#user-function)- Therefore, the KMAC core [guarantees the flow defined of the FSM](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#how-the-kmac-logic-implement-an-finite-state-machine) (in this case, going to state E, from State C). Go to state E<br>
 #### buypay.sh <br> Buyer payment. Go to state F <br>
 #### retact.sh<br> Return to activation state. The vending machine is prepared for another buyer.go to state C<br>
 #### readcont.sh <br> See the values stored. (Shell command)  <br>
