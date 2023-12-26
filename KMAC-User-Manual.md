@@ -55,16 +55,31 @@ For the meaning of that, please refer to [KMAC how add user functions](https://g
 ## The vending machine example: The sequence of command shell transactions takeaways:
 ## Transactions explained
 
-   | Command |Description  |
-| --- | --- |
-| kmac setup | [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
-| cldrst.sh | Cold reset the machine. Go to state A |
-| rstkadm.sh |Set the kreator address. Equivalent to "set" the machine. Go to state B
-| svb1adr.sh|  Set the buyer address. Equivalent to "activation" the machine. Change the state of the machine to C|
+
+| Actor|stage| Transaction Name |Action|Initial State| Final State|
+| --- | --- |--- |--- |--- |--- |
+| Admin|kmac setup  |kmac setup| [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|na| na |
+| Admin|setup |cldrst | "Cold reset". Set the machine at A state|doesnt matter| A |
+| Admin|setup |rstkadm | "Set key of admin" Set the admin address into the storage. Set the machine a "B" state|A|B|
+| Admin|setup| svb1adr | "Set the buyer address" into the storage. Equivalent to "activation" the machine. Set the "C" state|B|C|
+| Admin|int| retact | "Return to activ", Set C state again, after coffee delivery (internal trx*)|F|C|
+| Admin|int| maint | "Maintenance" Set the machine at D state |F|D|
+| Admin|int| outofs | "Out of service". Set the machine at A state |doesnt matter|A|
+| Buyer|normal cycle |selcofb |Select coffee blend. The machine must be in state 'C'. The transaction is an [user function](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#user-function)- Therefore, the KMAC core [guarantees the flow defined of the FSM](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#how-the-kmac-logic-implement-an-finite-state-machine) (in this case, going to state E, from State C). Go to state E| |C|E|
+| Buyer|normal cycle |buypay |Buyer pays  |E|F|
+
 | selcofb.sh| Select coffee blend. The machine must be in state 'C'. The transaction is an [user function](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#user-function)- Therefore, the KMAC core [guarantees the flow defined of the FSM](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#how-the-kmac-logic-implement-an-finite-state-machine) (in this case, going to state E, from State C). Go to state E|
-| buypay.sh| Buyer payment. Go to state F |
-| retact.sh| Return to activation state. The vending machine is prepared for another buyer.go to state C|
-| readcont.sh | See the values stored.Shell command.[See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#read-the-values-stored-at-storage--explanation)| <br>
+| Admin|normal cycle |See the values stored.Shell command.[See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#read-the-values-stored-at-storage--explanation)|.  |na|na|
+
+
+
+### The table of transactions and states
+
+
+
+
+
+
 
 
 
@@ -231,21 +246,6 @@ So, it is useful to present KMAC with a system.
 This system is the **'Vending Machine Model,'** which is explained in the following paragraphs.
 
 ## The complete Vending Machine Process (VMP) as POC of the KMAC
-
-
-### The table of transactions and states
-
-
-| Actor|stage| Transaction Name |Action|Initial State| Final State|
-| --- | --- |--- |--- |--- |--- |
-| Admin|setup |cldrst | "Cold reset". Set the machine at A state|doesnt matter| A |
-| Admin|setup |rstkadm | "Set key of admin" Set the admin address into the storage. Set the machine a "B" state|A|B|
-| Admin|setup| svb1adr | "Set the buyer address" into the storage. Set the "C" state|B|C|
-| Admin|int| retact | "Return to activ", Set C state again, after coffee delivery (internal trx*)|F|C|
-| Admin|int| maint | "Maintenance" Set the machine at D state |F|D|
-| Admin|int| outofs | "Out of service". Set the machine at A state |doesnt matter|A|
-| Buyer|normal cycle |selcofb |Select coffee blend |C|E|
-| Buyer|normal cycle |buypay |Buyer pays  |E|F|
 
 ### The 'Business' View
 #### Actors and transactions
