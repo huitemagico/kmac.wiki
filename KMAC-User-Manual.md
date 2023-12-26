@@ -1,5 +1,5 @@
 # KMAC User Manual
- Rev December 19, 2023 Deliverable 2&3
+ Rev December 26, 2023 Deliverable 2&3
 
 ## About
  This page describes an overview of "what is" KMAC, and contains the documentation for the shells command for run and test the program "vending machine example".
@@ -28,7 +28,7 @@ This is the
  Please see the details at chapter [KMAC-extending user functions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions).
 To achieve this, KMAC provides [functions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#some-functions-explained) (from 7 to 15) that can be filled by the user constructor to build a new system. This is how the example of the Vending Machine has been constructed. From an architectural point of view, there are issues to address, such as defining the context passed to each function. This context includes the current state, the proposed state, and the user working on that transaction.
 
-With this in consideration, the rest of the page talks about "The vending machine example".<br>
+**With this in consideration, the rest of the page talks about "The vending machine example"**.<br>
 
 Note: Please read the description of the flow and transactions at [kmac2 Documentation](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation)
 
@@ -36,52 +36,21 @@ Note: Please read the description of the flow and transactions at [kmac2 Documen
 
 ![Vending Machine Example](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
 ## The vending machine example: The sequence of command shell transactions takeaways:
+## Transactions explained
 
    | Command |Description  |
 | --- | --- |
 | kmac setup | [kmac setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
-| cldrst.sh | Cold reset the machine|
-| rstkadm.sh | Set the kreator address. Equivalent to "set" the machine.|
-| svb1adr.sh| Set the buyer address. Equivalent to "activation" the machine. |
-| selcofb.sh| Select coffee blend.|
-| buypay.sh| Buyer payment.|
-| retact.sh| Return to activation state. The vending machine is prepared for another buyer.|
-| readcont.sh | See the values stored| <br>
-
-## Transactions explained
-#### cldrst.sh <br>
- Cold reset the machine. Go to state A <br>
-#### rstkadm.sh <br>
- Set the kreator address. Equivalent to "set" the machine. Go to state B<br>
-#### svb1adr.sh <br> 
- Set the buyer address. Equivalent to "activation" the machine. Change the state of the machine to C<br>
-#### selcofb.sh <br> Select coffee blend. The machine must be in state 'C'. The transaction is an [user function](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#user-function)- Therefore, the KMAC core [guarantees the flow defined of the FSM](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#how-the-kmac-logic-implement-an-finite-state-machine) (in this case, going to state E, from State C). Go to state E<br>
-#### buypay.sh <br> Buyer payment. Go to state F <br>
-#### retact.sh<br> Return to activation state. The vending machine is prepared for another buyer.go to state C<br>
-#### readcont.sh <br> See the values stored. (Shell command)  <br>
-
-## The vending machine example: Details of transactions 
-### Step 1: preparing the environment
-For this, please see https://github.com/huitemagico/kmac/wiki/KMAC-Setup
-
-### Step 2: Cold reset the contract
-run cldrst.sh
-
-[See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#runk31sh-output-explained)
-
-### Step 3: see the initial values stores
-readcont.sh
-
-[See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#read-the-values-stored-at-storage--explanation)
-
-### Step 4: Init the contract, send rstkadm.sh transaction
-run the rstkadm.sh 
-
-[See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#kreator-send-his-own-address-explained)
+| cldrst.sh | Cold reset the machine. Go to state A |
+| rstkadm.sh |Set the kreator address. Equivalent to "set" the machine. Go to state B
+| svb1adr.sh|  Set the buyer address. Equivalent to "activation" the machine. Change the state of the machine to C|
+| selcofb.sh| Select coffee blend. The machine must be in state 'C'. The transaction is an [user function](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#user-function)- Therefore, the KMAC core [guarantees the flow defined of the FSM](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#how-the-kmac-logic-implement-an-finite-state-machine) (in this case, going to state E, from State C). Go to state E|
+| buypay.sh| Buyer payment. Go to state F |
+| retact.sh| Return to activation state. The vending machine is prepared for another buyer.go to state C|
+| readcont.sh | See the values stored.Shell command.[See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#read-the-values-stored-at-storage--explanation)| <br>
 
 
-## Step 5: Init the buyer address
-run the svb1adr.sh
+
 
 ## The vending machine example: Version December 19, 2023 output example and explanation
 This paragraph shows a run of the program, showing (a) the command (b) the output of the[dashboard](https://github.com/huitemagico/kmac/wiki/Design-Patterns#coding-the-kmac-dashboard-utility-for-inspecting-results).
