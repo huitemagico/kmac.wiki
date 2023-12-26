@@ -51,11 +51,12 @@ The steps for deepen in KMAC are:<br>
 
 
 ## Table of contents 
-At the "table of contents" below you could use it for thematical browsing of the documentation.
+At the "table of contents" (at right side of the page) you could use it for thematical browsing of the documentation.
 For easier navigation of the documentation, you can use the table below (alphabetically ordered).
 | Content| Link |Purpose|
 | --- | --- |---|
 | architecture| [KMAC architecture](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#the-kmac-architecture-diagram) |Review of KMAC architecture|
+|buyer process| [Vending Machine example](https://github.com/huitemagico/kmac/blob/main/pictures/kmacbuyerfsm01.png)|Buyer process|
 |dashboard| [dashboard](https://github.com/huitemagico/kmac/wiki/Design-Patterns#coding-the-kmac-dashboard-utility-for-inspecting-results) |How understand the output of the vending machine program|
 |dashboard| [dashboard](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-version-december-19-2023-output-example-and-explanation) |How understand the output of the vending machine program|
 |deliverables (history of)| [deliverables (history)](https://github.com/huitemagico/kmac/wiki/Deliverables-proposal) |Deliverables description|
@@ -80,5 +81,5 @@ For easier navigation of the documentation, you can use the table below (alphabe
 |use cases-actors|[Actor use cases](https://github.com/huitemagico/kmac/wiki/KMAC-actors-use-cases)|Who-is-who at KMAC approach|
 |user Manual of KMAC| [KMAC User Manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual) |"user manual"|
 |vending machine| [vending machine](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#b-the-example-of-the-vending-machine) |The Vending Machine example|
+|Vending machine FSM Diagram |[Vending Machine FSM Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)|
 |vending machine output| [vending machine dashboard output](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-version-december-19-2023-output-example-and-explanation) |the vending machine output|
-
