@@ -201,31 +201,6 @@ The diagram shows how the KMAC core ensures that the transactions of the buyer a
 ![Vending Machine Example Sequence Diagram](https://github.com/huitemagico/kmac/blob/main/pictures/kmacsequencediagram.png)
 
 
-
-
-### The complete FSM Diagram of the Vending Machine
-![VMP transactions](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
-
-### The flow of transactions
-To understand the transactions, refer to the diagram above.<br>
- "no state" : the contract has been built and deployed recently.<br>
- Administrator send cldrst trx. Machine go to A state.<br>
- "A state": accepts cldrst again or rstkadm trx. <br>
-Admin send rstkadm trx set the "B state". <br>
- Admin send svb1ad trx, set the "C state". <br>
- Buyer send selcofb trx. <br>
-The buyer sends the 'Blend selection,' instructing the machine to transition to state 'E,' 'Waiting Payment.' <br>
-From the 'Waiting Payment' state, the machine can transition to two main states. <br>
- Buyer send buypay trx.<br>
- If the buyer pays, the machine moves to state 'F,' 'giving the coffee.' <br>
-The normal transition from state 'F' is to return to state 'C.' <br>
-The transaction for this involves a 'Supervisor Operation, Internal,' a transaction sent by the Creator (or Admin Supervisor) after the machine's sensor signals that the coffee has been served. <br> Note: KMAC doesn't support internal transactions, which is why we simulate it with the retactiv transactions sent by the shell.<br> 
-Admin send retactiv, set the "E state".<br> 
-
-Eventually, internal error conditions sent by sensors trigger the 'maintenance' transaction, which could transition the machine to state 'D' (not shown in the picture). <br>
-'D' is a 'maintenance' or error state.<br>
-From 'D', the 'return to delivery' transaction could set the machine to the 'C' state.<br>
-Or, if the abnormal situation is not resolved, the machine should return to the 'A' state or another exception state.
 <br>
 **This is the end of flow of transactions and states for the Vending Machine example.**
 
