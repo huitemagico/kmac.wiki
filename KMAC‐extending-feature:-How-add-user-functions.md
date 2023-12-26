@@ -163,6 +163,10 @@ The functions must return an String, that should be published by the KMAC at [th
 
 In this version of KMAC there is no error handling  at the main module.
 
+### How the KMAC program ensures the correct flow of transactions.
+ This means, in a broader context, that when there is a front-end program handling,(eventually, in the future :-D) for example, a keypad to input commands for the Vending Machine, these commands trigger the explained transactions.<br> The KMAC program internally checks the matrix of functions and transactions, ensuring that the "current" state of the FSM matches the one proposed by the incoming transaction.<br>
+ In other words, the front end doesn't have to worry about validating the sequence of transactions; that is handled by the KMAC core.
+
 ### ADMIN-SPV Function
 Supervisor function. Skip the FSM Flow. Doesnt matter in what state the machine is, the program obey this command.
 
