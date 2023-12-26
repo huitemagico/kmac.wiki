@@ -39,20 +39,6 @@ To achieve this, KMAC provides [functions](https://github.com/huitemagico/kmac/w
 
  The administrator (sometimes referred to as Kreator in KMAC) is responsible for setting up the machine. 
  The administrator can send his "own" transactions: (see table above).
-
-### Setup
- The setup of the Machine involves: 
- (a) complete cold reset the machine (coldreset)
- (b) store their own address (of the admin)
- (c) store the address of the buyer.(note: the kmac only works with "one" buyer).
-
-#### Normal cycle
- When the administrator sets the buyer's address (see trx svb1adr.sh at the table above), the machine becomes ready to accept user input, and its state transitions to "State C" (active machine, ready). 
- (d) The buyer can then input the "select coffee blend," transitioning the machine to state E, "waiting for payment." 
- (e) When the buyer initiates the "buyer payment" transaction (trx buypay.sh), the machine moves to state "F" (delivering the coffee).
-
-The "normal" next state (in an complete real model, this must be set by an internal actor. This feature is not implemented in KMAC) is to "return to the active state." To accomplish this, the external user (who is sending the transactions) must initiate the "return to active" transaction (using the command retact.sh), causing the machine to transition to state "C."
-
 # The "vending machine" as an KMAC model application example.
 ##  Description of (1) what the diagram is, (2) what the application or example is, and (3) what the states and transitions are.
 (1) What the diagram is : The diagram below is an [finite state machine diagram](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-the-finite-state-machine-model)<br>
@@ -63,14 +49,13 @@ The "normal" next state (in an complete real model, this must be set by an inter
 In the diagram below, you could see numbers like this : '1-f1' painted in RED (cell coordinate sequence-function number). And numbers like this (0,0) painted in BLUE (cell coordinate) .<br>
 For the meaning of that, please refer to [KMAC how add user functions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions)
 
-
-
-
-
-
-
-
 ![Vending Machine Example](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
+
+## About the Setup
+ The setup of the Machine involves: 
+ (a) complete cold reset the machine (coldreset)
+ (b) store their own address (of the admin)
+ (c) store the address of the buyer.(note: the kmac only works with "one" buyer).
 
 ## The vending machine example: The sequence of command shell transactions takeaways:
 ### Transactions explained
