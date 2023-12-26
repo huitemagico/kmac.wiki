@@ -34,8 +34,13 @@ To achieve this, KMAC provides [functions](https://github.com/huitemagico/kmac/w
 Note: Please read the description of the flow and transactions at [kmac2 Documentation](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation)
 
 # The "vending machine" as an KMAC model application example.
+##  Description of (1) what the diagram is, (2) what the application or example is, and (3) what the states and transitions are.
+(1) What the diagram is : The diagram below is an [finite state machine diagram](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-the-finite-state-machine-model)<br>
+(2) What application example: with the intention of modeling a [vending machine example]<a href="http://www.freepik.com">Designed by macrovector / Freepik</a> <br>
+(3) What the states and transitions are: Referring to the diagram below, the "states" are the steps through which the system (in this case, the vending machine) flows. The "transitions" are external (e.g., pressing a button) or internal (activation of a sensor) events that trigger the transition to a state. The correct system flow is modeled by the FSM, and the KMAC program ensures that this flow is correct, meaning that no transaction is processed unless permitted according to the current state of the system.<br>
 
 ![Vending Machine Example](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
+
 ## The vending machine example: The sequence of command shell transactions takeaways:
 ## Transactions explained
 
