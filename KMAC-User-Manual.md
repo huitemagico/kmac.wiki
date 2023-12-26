@@ -9,7 +9,6 @@ Additionally, it describes the context of KMAC, outlining where the "Vending Mac
 [Context](#context)  
 [Template](#template)
 [Business view](#business view)
-<a name="business view"/>
 
 
 ## Headers
