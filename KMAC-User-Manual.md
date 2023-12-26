@@ -2,16 +2,25 @@
  Rev December 26, 2023 Deliverable 2&3
 
 ## About
- This page contains the documentation for the shells command for run and test the program "vending machine example".
+ This page contains the documentation for the shells command to execute (process) and test (validate)the program "vending machine example".<br>
 Additionally, it describes the context of KMAC, outlining where the "Vending Machine" example fits in.
+## Table of Contents  
+[Headers](#headers)  
+[Context](#context)  
+[Template](#template)
 
+<a name="headers"/>
+## Headers
+bla bla <br>
 
+<a name="context"/>
 ## Context: What is KMAC: The three views of KMAC.- 
 
 The three views of KMAC are: The KMAC template, the KMAC Vending Machine model application example, and the extensions.
 
 For a correct understanding of **'how to use'** KMAC, it is necessary to highlight that there are three views or contexts of the KMAC program.
 
+<a name="template"/>
 ### (a) The KMAC program, that provides **an template**. 
 The context is the contract built with the SOROBAN library, and the intention to approach this context is a technical motivation. 
 The programming of KMAC aims to be programming with design patterns, in such a way as to learn these design patterns with the SOROBAN Rust SDK library. Please see the chapter ['Design Patterns Used in KMAC.'](https://github.com/huitemagico/kmac/wiki/Design-Patterns) 
@@ -20,7 +29,7 @@ For the overview of KMAC program, please see the chapter [KMAC-technical descrip
 ### (b) The example of the Vending Machine. 
 This is the Proof of Concept (POC) of the KMAC template's feature, to be able to build a  system with the model of a Finite State Machine. 
 In this view, the interest lies in **how the Vending Machine model works** through the commands given to the contract and how the contract responds to these commands. 
-To understand the 'sequence' of the Vending Machine system, one must first visualize the model with the diagram, (see diagram) and then input the commands and obtain the expected response.
+To understand the 'sequence' of the [Vending Machine](https://github.com/huitemagico/kmac/wiki/Vending-Machine-Hardware) system, one must first **visualize the model with the FSM diagram**, (see diagram) and then input the commands and obtain the expected response.
 
 ### (c) How to extend the template.
 The extensions, or how to leverage the template by 'extending' its functionality. 
