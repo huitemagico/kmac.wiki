@@ -2,10 +2,11 @@
  Rev December 26, 2023 Deliverable 2&3
 
 ## About
- This page describes an overview of "what is" KMAC, and contains the documentation for the shells command for run and test the program "vending machine example".
+ This page contains the documentation for the shells command for run and test the program "vending machine example".
+Additionally, it describes the context of KMAC, outlining where the "Vending Machine" example fits in.
 
 
-## What is KMAC: The three views of KMAC.- 
+## Context: What is KMAC: The three views of KMAC.- 
 
 The three views of KMAC are: The KMAC template, the KMAC Vending Machine model application example, and the extensions.
 
@@ -32,7 +33,7 @@ To achieve this, KMAC provides [functions](https://github.com/huitemagico/kmac/w
 
 Note: Please read the description of the flow and transactions at [kmac2 Documentation](https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation)
 
-# The vending machine example
+# The "vending machine" as an KMAC model application example.
 
 ![Vending Machine Example](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
 ## The vending machine example: The sequence of command shell transactions takeaways:
