@@ -1,7 +1,7 @@
 KMAC Deliverable 1 "User manual"
  
 NOTE: At December 03, this chapter become obsolete.
-Please refer to User Manual at Stage 2 (Deliverable 2)
+Please refer to User Manual at [Run Trial (Final delivery version)](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual))
 
 # KMAC User Manual
  Rev 11-12-2023 Deliverable 1
