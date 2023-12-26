@@ -2,8 +2,10 @@
  Rev December 26, 2023 Deliverable 2&3
 
 ## About
- This page contains the documentation for the shells command to execute (process) and test (validate)the program "vending machine example".<br>
-Additionally, it describes the context of KMAC, outlining where the "Vending Machine" example fits in.
+ This page contains : 
+(1) the documentation for the shells command to execute (process) and test (validate)the program "vending machine example".<br>
+(2) Additionally, it describes the context of KMAC, outlining where the "Vending Machine" example fits in.
+(3) The documentation of "cargo test" the program.
 
 ## Context: What is KMAC: The three views of KMAC.- 
 
@@ -206,6 +208,7 @@ The diagram shows how the KMAC core ensures that the transactions of the buyer a
 <br>
 **This is the end of flow of transactions and states for the Vending Machine example.**
 
+## Cargo test the program: how to
 
 
 
