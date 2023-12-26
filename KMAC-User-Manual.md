@@ -4,27 +4,16 @@
 ## About
  This page contains the documentation for the shells command to execute (process) and test (validate)the program "vending machine example".<br>
 Additionally, it describes the context of KMAC, outlining where the "Vending Machine" example fits in.
-## Table of Contents  
-[Headers](#headers)  
-[Context](#context)  
-[Template](#template)
-[Business view](#business view)
-
-
-## Headers
-<a name="headers"/>
-bla bla <br>
-
 
 ## Context: What is KMAC: The three views of KMAC.- 
-<a name="context"/>
+
 The three views of KMAC are: The KMAC template, the KMAC Vending Machine model application example, and the extensions.
 
 For a correct understanding of **'how to use'** KMAC, it is necessary to highlight that there are three views or contexts of the KMAC program.
 
 
 ### (a) The KMAC program, that provides **an template**. 
-<a name="template"/>
+
 
 The context is the contract built with the SOROBAN library, and the intention to approach this context is a technical motivation. 
 The programming of KMAC aims to be programming with design patterns, in such a way as to learn these design patterns with the SOROBAN Rust SDK library. Please see the chapter ['Design Patterns Used in KMAC.'](https://github.com/huitemagico/kmac/wiki/Design-Patterns) 
@@ -45,7 +34,7 @@ To achieve this, KMAC provides [functions](https://github.com/huitemagico/kmac/w
 **With this in consideration, the rest of the page talks about "The vending machine example"**.<br>
 
 
-<a name="business view"/>
+
 ## The 'Business' View
 ### Actors and transactions
  The actors of the Vending Machine Process are:  (a) The administrator (b) the buyer.
