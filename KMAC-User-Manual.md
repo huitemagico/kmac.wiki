@@ -209,6 +209,66 @@ The diagram shows how the KMAC core ensures that the transactions of the buyer a
 **This is the end of flow of transactions and states for the Vending Machine example.**
 
 ## Cargo test the program: how to
+This chapter talk about how run the [test module](https://github.com/huitemagico/kmac/wiki/test-module). <br>
+Once the components of KMAC have been downloaded, and the setup procedures have been completed, you should run the test program test.rs. To do this, execute the command 'cargo test'. The sequence of messages that should appear is as follows:
+NOTE: the urls pages printed have useful documentation for understand the test output, besides THIS page.
+<pre>
+ (1) Test transaction in correct flow: 
+</pre>
+Explanation: there are two main procedures: (1) "Test transaction in correct flow":It means that the provided sequence of transactions corresponds to the flow defined by the Finite State Machine (FSM) of the Vending Machine example.<br>
+(2) Test transaction in BAD sequence flow: The sequence is not correct according to the flow defined by the FSM. Therefore, it is expected that the program will output the message 'Trx NOT in FLOW!', and consequently, the state of the machine does not change.
+NOte: refer to [Vending Machine example](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-as-an-kmac-model-application-example)
+<br>
+<pre>
+running 1 test
+KMAC testing:
+https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-the-sequence-of-command-shell-transactions-takeaways
+https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#the-transaction-number-vs-the-function-number
+See the https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#the-transaction-number-vs-the-function-number
+ (1) Test transaction in correct flow: 
+--------------------------------------------------- 
+user_1 from let user_1 = Address::random(&test.env);Contract(CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFCT4)
+---->Testing transaction number with trx cldrst (1) 
+---->Answer transaction number (1) OK.
+---->Testing Final state after trx cldrst:
+...after Message cldrst==1 ...final state=A: OK
+Testing Message cldrst==1 successfully.
+
+---->Testing transaction number with trx rstkadm (2) 
+---->Answer transaction number (2) OK.
+---->Testing Final state after trx rstkadm:
+...after Message rstkadm...final state=B: OK
+
+---->Testing transaction number with trx svb1adr (9)  
+---->Answer transaction number (9) OK.
+---->Testing transaction number with trx selcofblnd (17)   
+---->Answer transaction number (17) OK.
+---->Testing transaction number with trx buyerpay (fn8-transaction 30)
+---->Answer transaction number (30) OK.
+---->Testing transaction number with trx retactiv (fn9-transaction 33)
+---->Answer transaction number (33) OK.
+function7out (String(), true)
+function15out (String(), true)
+Writing test snapshot file for test "test::test_main" to "test_snapshots/test/test_main.1.json".
+ (1) Test transaction in correct flow: END
+------------------------------------------------------- 
+ (2) Test transaction in BAD sequence flow:
+------------------------------------------------------- 
+---->Testing transaction number with trx cldrst (1) 
+---->Answer transaction number (1) OK.
+---->Testing Final state after trx cldrst:
+...after Message cldrst==1 ...final state=A: OK
+...after Message buyerpay...not change the state...A...cldrst==1 ...final state=A: OK
+---->Testing transaction NOT IN FLOW (buyerpay)
+---->Testing transaction NOT IN FLOW (buyerpay) OK) 
+Writing test snapshot file for test "test::test_main" to "test_snapshots/test/test_main.2.json".
+ (2) Test transaction in BAD sequence flow: END
+------------------------------------------------------- 
+test test::test_main ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+</pre>
 
 
 
