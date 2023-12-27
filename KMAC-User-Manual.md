@@ -216,7 +216,10 @@ NOTE: the urls pages printed have useful documentation for understand the test o
  (1) Test transaction in correct flow: 
 </pre>
 Explanation: there are two main procedures: (1) "Test transaction in correct flow":It means that the provided sequence of transactions corresponds to the flow defined by the Finite State Machine (FSM) of the Vending Machine example.<br>
-(2) Test transaction in BAD sequence flow: The sequence is not correct according to the flow defined by the FSM. Therefore, it is expected that the program will output the message 'Trx NOT in FLOW!', and consequently, the state of the machine does not change.
+<pre>
+(2) Test transaction in BAD sequence flow:
+</pre>
+ The sequence is not correct according to the flow defined by the FSM. Therefore, it is expected that the program will output the message 'Trx NOT in FLOW!', and consequently, the state of the machine does not change.
 NOte: refer to [Vending Machine example](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-as-an-kmac-model-application-example)
 <br>
 <pre>
