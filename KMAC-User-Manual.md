@@ -79,125 +79,182 @@ For the meaning of that, please refer to [KMAC how add user functions](https://g
 
 ## The vending machine example: Version December 19, 2023 output example and explanation
 This paragraph shows a run of the program, showing (a) the command (b) the output of the[dashboard](https://github.com/huitemagico/kmac/wiki/Design-Patterns#coding-the-kmac-dashboard-utility-for-inspecting-results).
-<pre>
+<    pre>
 
  cld*
 [["X","stored B1STAD didnt existed","stored KSTADR didnt existed","Fn 1","Admin Function OK","A","???",
 "kmacversion","NoOldMessage0","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+<br>
 $ rstkadm.sh
 [["A","stored B1STAD didnt existed","stored KSTADR didnt existed","Fn 2","Admin Function OK","B","???",
 "kmac version","cldrst","rstkadm","nummmsg",".",".",".",".",".","."],[2,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+<br>
 $ svb1adr.sh
 [["B","stored B1STAD didnt existed","input user =stored KSTADR","Fn 3","Admin Function OK","C","???",
 "kmac version","rstkadm","svb1adr","nummmsg",".",".",".",".",".","."],[9,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+<br>
 $ selcofb.sh
 [["C","input user =stored B1STAD","input user <>stored KSTADR","???","Fn 7","SELECTED COFFEE BLEND!",
 "USER Function Proc OK","kmac version","svb1adr","selcofblnd","numm msg",".",".",".",".",".","."],[17,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+<br>
 $ buypay.sh
 [["E","input user =stored B1STAD","input user <>stored KSTADR","???","Fn 8","BUYER PAYED","USER Function Proc OK",
 "kmac version","selcofblnd","buyerpay","numm msg",".",".",".",".",".","."],[30,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
+<br>
 $ retact.sh
 [["F","input user <>stored B1STAD","???","input user =stored KSTADR","Fn 9","RETURN TO ACTIVE STATE",
 "ADMIN FLOW Function Proc OK","kmac version","buyerpay","retactiv","numm msg",".",".",".",".",".","."],[33,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 
-
+<br>
 $ cldrst.sh <---------COMMAND
 [["X","stored B1STAD didnt existed","stored KSTADR didnt existed","Fn 1","Admin Function OK","A","???",
 "kmac version","NoOldMessage0","cldrst","numm msg",".",".",".",".",".","."],[1,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 
-
+<br>
 Breaking down:
 "X" => state at the time of receiving the transaction
+<br>
 "stored B1STAD didnt exist" => at the time of executing the command, the buyer's key was not stored
+<br>
 "stored KSTADR didnt exist" => at the time of executing the command, the kreator's (admin) key was not stored
+<br>
 "Fn 1" => the function number (see functions and transactions)
+<br>
 "Admin Function OK" => it is recognized as an "admin" function and is correct in its KEY and FSM flow
+<br>
 "A" => state in which the contract remained after applying the transaction
+<br>
 "kmac version" => the program version
+<br>
 "NoOldMessage0" => there was no previous message (transaction) in the storage
+<br>
 "cldrst" => the name of the transaction, which was provided in the shell command
 (the rest of the values are for developer analysis)
 
-
+<br>
 $ rstk*
 [["A","stored B1STAD didnt existed","stored KSTADR didnt existed","Fn 2","Admin Function OK","B","???","kmac version","cldrst","rstkadm","numm msg",".",".",".",".",".","."],[2,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 
-
+<br>
 "A" => state at the time of receiving the transaction
+<br>
 "stored B1STAD didn't exist" => at the time of executing the command, the buyer's key was not stored
+<br>
 "stored KSTADR didn't exist" => at the time of executing the command, the kreator's (admin) key was not stored
+<br>
 "Fn 2" => the function number (see functions and transactions)
+<br>
 "Admin Function OK" => it is recognized as an "admin" function and is correct in its KEY and FSM flow
+<br>
 "B" => state in which the contract remained after applying the transaction
+<br>
 "kmac version" => the program version
+<br>
 "cldrst" => previous message (transaction) in the storage
+<br>
 "rstkadm" => the name of the transaction, which was provided in the shell command
 
+<br>
 $ svb1*
 [["B","stored B1STAD didnt existed","input user =stored KSTADR","Fn 3","Admin Function OK","C","???","kmac version","rstkadm","svb1adr","numm msg",".",".",".",".",".","."],[9,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
-
+<br>
 "B" => state at the time of receiving the transaction
+<br>
 "stored B1STAD didn't exist" => at the time of executing the command, the buyer's key was not stored
+<br>
 "input user = stored KSTADR" => at the time of executing the command, it is verified that the "user" is the same data as the kreator's (admin) key stored in the storage
+<br>
 "Fn 3" => the function number (see functions and transactions)
+<br>
 "Admin Function OK" => it is recognized as an "admin" function and is correct in its KEY and FSM flow
+<br>
 "C" => state in which the contract remained after applying the transaction
+<br>
 "kmac version" => the program version
+<br>
 "rstkadm" => previous message (transaction) in the storage
+<br>
 "svb1adr" => the name of the transaction, which was provided in the shell command
 
 
-
+<br>
 $ selco*
+<br>
 [["C","input user =stored B1STAD","input user <>stored KSTADR","???","Fn 7","SELECTED COFFEE BLEND!","USER Function Proc OK","kmac version","svb1adr","selcofblnd","numm msg",".",".",".",".",".","."],[17,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 
-
-
-
+<br>
 "C" => state at the time of receiving the transaction
+<br>
 "input user = stored B1STAD" => before executing the transaction, the "user" is always compared with the stored buyer's key
+<br>
 "input user <> stored KSTADR" => before executing the transaction, the "user" is always compared with the stored KREATOR key
+<br>
 "Fn 7" => the function number (see functions and transactions)
+<br>
 "SELECTED COFFEE BLEND!" => message returned by the "user" function.
+<br>
 "USER Function Proc OK" => condition returned by the "user" function.
+<br>
 "kmac version" => the program version
+<br>
 "svb1adr" => previous message (transaction) in the storage
+<br>
 "selcofblnd" => the name of the transaction, which was provided in the shell command
 
-
+<br>
 $ buy*
+<br>
 [["E","input user =stored B1STAD","input user <>stored KSTADR","???","Fn 8","BUYER PAYED","USER Function Proc OK","kmac version","selcofblnd","buyerpay","numm msg",".",".",".",".",".","."],[30,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
-
+<br>
 "E" => state at the time of receiving the transaction
+<br>
 "input user = stored B1STAD" => before executing the transaction, the "user" is always compared with the stored buyer's key
+<br>
 "input user <> stored KSTADR" => before executing the transaction, the "user" is always compared with the stored KREATOR key
+<br>
 "Fn 8" => the function number (see functions and transactions)
+<br>
 "BUYER PAYED" => message returned by the "user" function.
+<br>
 "USER Function Proc OK" => condition returned by the "user" function.
+<br>
 "kmac version" => the program version
+<br>
 "selcofblnd" => previous message (transaction) in the storage
+<br>
 "buyerpay" => the name of the transaction, which was provided in the shell command
 
-
+<br>
 $ buy*
+<br>
 [["F","input user =stored B1STAD","input user <>stored KSTADR","Trx NOT in FLOW!","Fn 8","USER Function Error","F","kmac version","buyerpay","buyerpay","numm msg",".",".",".",".",".","."],[30,0,0,1,0,1,2,1,2,3,2,3,4,2,4,7,3,0,5,0]]
 
-
+<br>
 Example of a trx that does not correspond to the flow defined by the FSM
-
+<br>
 "F" => state at the time of receiving the transaction
+<br>
 "input user = stored B1STAD" => before executing the trx, the "user" is always compared with the key of the buyer stored
+<br>
 "input user <> stored KSTADR" => before executing the trx, the "user" is always compared with the key of the KREATOR stored
+<br>
 "Trx NOT in FLOW!" => the core (lib.rs) internally, based on the defined function matrix, finds that the transaction does not correspond to the flow defined by the FSM
+<br>
 "Fn 8" => the function number (see functions and transactions)
+<br>
 "USER Function Error" => message delivered by the core
+<br>
 "F" => state at the end of the transaction process
+<br>
 "kmac version"
+<br>
 "buyerpay" => previous message (transaction) in storage
+<br>
 "buyerpay" => the name of the transaction, which was provided in the shell command
 
-</pre>
+<    /pre>
 
+<br>
 ## Vending Machine Example Sequence Diagram
 This is another view of the transactions involved in the Vending Machine example.<br>
 The diagram shows how the KMAC core ensures that the transactions of the buyer and admin are authorized only for these addresses.
