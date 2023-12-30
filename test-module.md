@@ -1,6 +1,8 @@
 # About 
-This page is an documentation of the test.rs module of KMAC.
-
+This page is an documentation of the test.rs module of KMAC. Technical description.
+<br>
+For the "HOW TO TEST", please see [cargo-test-the-program-how-to](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#cargo-test-the-program-how-to)
+<br>
 rust
 <pre>
 #![cfg(test)]
