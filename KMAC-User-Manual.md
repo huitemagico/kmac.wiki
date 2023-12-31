@@ -330,6 +330,20 @@ test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 
 </pre>
 
+## about transaction number,transaction name,final state, auth_flag
+This chapter is an takeaways or summary about these "parameters" specially concerned to test program.
+<br>
+std::println!("---->Testing the (transaction number)=F(transaction name) AND the (final state)=F(transaction, user)");
+<br>
+(a) the transaction number is the result of the transaction name "function".
+<br>
+(b) Final state
+Final state= Function (transaction, user, correct sequence)
+<br>
+(c) the "auth_flag"
+I have used the [require_auth](https://soroban.stellar.org/docs/basic-tutorials/auth) method and I have decided to skip off or not this method. This is the work of "auth_flag" (third parameter). 
+<br>Why? The reason is checking the custom way of evaluate if the calling user has the authorization for call the contract.
+If the number ==5 then the program use 
 
 
 
