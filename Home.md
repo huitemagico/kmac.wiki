@@ -7,10 +7,10 @@ Home page of wiki December 31 2023 <br />
 Guided tour of the KMAC documentation. This page assumes that the reader should follow a sequence from a broad view of the program, then try  to run and test the example execution, and reviewing some implementation details.
 <br> <br>
 Note: In addition to the 'Main Index' on the right side, **it can be useful to open the 'Pages' option** on the same Index.
-<br>
+<br><br>
 Note2: **Important! December 31!** [Final Version Deliverables](https://github.com/huitemagico/kmac/wiki/Deliverables-%E2%80%90-Final--Version).
 <br>
-The link above is useful also as another review order.
+The link above is useful also as another review order and **includes the description of the** [proposed deliverables](https://github.com/huitemagico/kmac/wiki/Deliverables-proposal) **and a comparison of the final achievements**.
 <br>
 ## Broad view
 ### What is KMAC?
