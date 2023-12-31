@@ -268,7 +268,7 @@ The diagram shows how the KMAC core ensures that the transactions of the buyer a
 ## Cargo test the program: how to
 This chapter talk about how run the [test module](https://github.com/huitemagico/kmac/wiki/test-module). <br>
 Once the components of KMAC have been downloaded, and the setup procedures have been completed, you should run the test program test.rs. To do this, execute the command 'cargo test'. The sequence of messages that should appear is as follows:
-NOTE: the urls pages printed have useful documentation for understand the test output, besides THIS page.
+NOTE: the output messages could be a bit different, that shows this page.
 <pre>
  (1) Test transaction in correct flow: 
 </pre>
