@@ -2,7 +2,7 @@
 This page includes the description of the [proposed deliverables](https://github.com/huitemagico/kmac/wiki/Deliverables-proposal) and a comparison of the final achievements.
  | Description of proposal |Final Version Deliverable  |
 | --- | --- |
-| "Proof of Concept (POC) for Design Pattern Implementation"| The main page that describes this is [design patterns used at KMAC](https://github.com/huitemagico/kmac/wiki/Design-Patterns). The details of this are explained at the following paragraphs.  |
+| "Proof of Concept (POC) for Design Pattern Implementation"| The main page that describes this is [design patterns used at KMAC](https://github.com/huitemagico/kmac/wiki/Design-Patterns). The details of this are explained at several pages of this wiki.  |
 | "Design, coding, and documentation of functional code components using soroban-sdk" | Design:  [Design Patterns](https://github.com/huitemagico/kmac/wiki/Design-Patterns) ; [Technical Description](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description)|
 | "Design, coding, and documentation of functional code components using soroban-sdk" | Coding:  [Programs at github](https://github.com/huitemagico/kmac) |
 | "Design, coding, and documentation of functional code components using soroban-sdk" | Documentation:  [All this wiki](https://github.com/huitemagico/kmac/wiki) |
