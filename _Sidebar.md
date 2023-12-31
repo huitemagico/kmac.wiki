@@ -1,6 +1,7 @@
 # Main Index
 
 [Wiki Home](https://github.com/huitemagico/kmac/wiki)<br>
+[Deliverables Final Version](https://github.com/huitemagico/kmac/wiki/Deliverables-%E2%80%90-Final--Version)<br>
 [Setup the program](https://github.com/huitemagico/kmac/wiki/KMAC-Setup) <br>
 [KMAC actors](https://github.com/huitemagico/kmac/wiki/KMAC-actors-use-cases)<br>
 [What is KMAC-3 views](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#what-is-kmac-the-three-views-of-kmac-)<br>
