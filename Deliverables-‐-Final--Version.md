@@ -4,8 +4,8 @@ This page includes the description of the [proposed deliverables](https://github
 | --- | --- |
 | "Proof of Concept (POC) for Design Pattern Implementation"| The main page that describes this is [design patterns used at KMAC](https://github.com/huitemagico/kmac/wiki/Design-Patterns). The details of this are explained at several pages of this wiki.  |
 | "Design, coding, and documentation of functional code components using soroban-sdk" | Design:  [Design Patterns](https://github.com/huitemagico/kmac/wiki/Design-Patterns) ; [Technical Description](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description)|
-| "Design, coding, and documentation of functional code components using soroban-sdk" | Coding:  [Programs at github](https://github.com/huitemagico/kmac) |
-| "Design, coding, and documentation of functional code components using soroban-sdk" | Documentation:  [All this wiki](https://github.com/huitemagico/kmac/wiki) |
+| "..." | Coding:  [Programs at github](https://github.com/huitemagico/kmac) |
+| "..." | Documentation:  [All this wiki](https://github.com/huitemagico/kmac/wiki) |
 | "Security – Allow List Implementation & Role-Based Access Control" | [Allow list implementation](https://github.com/huitemagico/kmac/wiki/Design-Patterns#allow-list-logic-and-implementation) |
 | "Modularity – Implementation of internal and external functions (basic structure)" | [Flow Diagram showing core and external modules](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#the-flow-diagram-of-kmac) |
 |... | [KMACarchitecture diagram](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#the-kmac-architecture-diagram) |
