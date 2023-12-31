@@ -350,3 +350,7 @@ If the number ==5 then the program use
 "The cycle":  what it means. It refers to the ['Vending Machine cycle'](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-the-sequence-of-command-shell-transactions-takeaways) which has two parts: the [admin-spv](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#types-of-functions) cycle and the 'user' cycle, which in turn has 'user' transactions and 'admin-flow' transactions.
 <br>
 Note: The KMAC core manage the Admin-Cycle, that, in the case of vending machine example, ends in "B" state. Then there is the svb1addr trx that is of "Admin-Flow". In this case, the svb1addr belong to "user cycle".
+<br>
+Now, with this, when the contract is initialized (for a 'unique time' in the life of the contract), this differs from the 'Vending Machine cycle,' which, eventually, includes a 'cold reset.'.
+<br>
+The dashboard output is different in one or another case. This is the reason because the final state appears in (6th) or (5th) place at the dashboard. See Issues and improvements.
