@@ -5,6 +5,8 @@ Home page of wiki December 31 2023 <br />
 # KMAC wiki
 ## Guided tour
 Guided tour of the KMAC documentation. This page assumes that the reader should follow a sequence from a broad view of the program, then try  to run and test the example execution, and reviewing some implementation details.
+<br>
+Note: In addition to the 'Main Index' on the right side, it can be useful to open the 'Pages' option on the same Index.
 ## Broad view
 ### What is KMAC?
 KMAC is the project for building a contract, with the [SOROBAN-SDK tools](https://soroban.stellar.org/).<br>
