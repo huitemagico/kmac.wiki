@@ -346,4 +346,5 @@ I have used the [require_auth](https://soroban.stellar.org/docs/basic-tutorials/
 If the number ==5 then the program use 
 
 
-
+## About Initialize the cycle, but with the contract already initialized.
+"The cycle":  what it means. It refers to the 'Vending Machine cycle,' which has two parts: the [admin-spv](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#types-of-functions) cycle and the 'user' cycle, which in turn has 'user' transactions and 'admin-flow' transactions.
