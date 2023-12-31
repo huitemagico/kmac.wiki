@@ -61,7 +61,9 @@ The steps for deepen in KMAC are:<br>
 
 
 ## Table of contents 
-At the "Main Index" (at the 'side bar' of the page) you could use it for thematical browsing of the documentation.
+At the "Main Index" (at the 'side bar' of the page) you could use it for thematical browsing of the documentation.<br>
+Also, take a look at the 'Pages' link, placed over the 'Main Index'.
+<br>
 For easier navigation of the documentation, you can use the table below (alphabetically ordered).
 | Content| Link |Purpose|
 | --- | --- |---|
