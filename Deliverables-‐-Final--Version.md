@@ -26,26 +26,15 @@ Design, coding, and documentation of functional code components using soroban-sd
 | "Design, coding, and documentation of functional code components using soroban-sdk" | Coding:  [Programs at github](https://github.com/huitemagico/kmac) |
 | "Design, coding, and documentation of functional code components using soroban-sdk" | Documentation:  [All this wiki](https://github.com/huitemagico/kmac/wiki) |
 | "Security – Allow List Implementation & Role-Based Access Control" | [Allow list implementation](https://github.com/huitemagico/kmac/wiki/Design-Patterns#allow-list-logic-and-implementation) |
-
-
-
-
-
-
-Brief Description: Design, coding, and documentation of functional code components using soroban-sdk.
-This includes the following features:
-
-Security – Allow List Implementation & Role-Based Access Control
-Modularity – Implementation of internal and external functions (basic structure)
-Incorporating parametric components with declarative functionality to enable the use of extensible functions with component reuse.
-Testing of the previous modules
-How to measure completion:
-Code and tests available in https://github.com/huitemagico/kmac
-Announcement in Stellar Development Discord
-Documentation published in dev.to and on KMAC github repository
-Estimated date of completion: November 10 2023 (2 weeks from october 27, 2023) 
-
-| Main page of kmac wiki documentation | [main kmac wiki ](https://github.com/huitemagico/kmac/wiki)|
-| How setup the stage-1 KMAC contract|[setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup)|
-| User manual: How play the running program | [user manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual)|
+| "Modularity – Implementation of internal and external functions (basic structure)" | [Flow Diagram showing core and external modules](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#the-flow-diagram-of-kmac) |
+|... | [KMACarchitecture diagram](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#the-kmac-architecture-diagram) |
+|... | [KMAC Modules](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#modules) |
+|Incorporating parametric components with declarative functionality to enable the use of extensible functions with component reuse.| [How add user functions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#m-a-t-r-i-x-n-u-m) |
+|...| [Declarative coding](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-and-coding-declarative-coding) |
+|Code and tests available| [kmac github ](https://github.com/huitemagico/kmac) |
+|...| [Test documentation](https://github.com/huitemagico/kmac/wiki/test-module) |
+|...| [Test documentation](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#cargo-test-the-program-how-to) |
+|Announcement in Stellar Development Discord| [Discord](https://discord.com/channels/897514728459468821/1173721606728724581/1191109793411240076) |
+|Documentation published in dev.to| [KMAC on dev.to](https://dev.to/huitemagico/kmac-template-for-finite-state-machine-in-soroban-2kg4) |
+|Documentation published on KMAC github repo| [THIS WIKI](https://github.com/huitemagico/kmac/wiki) |
 
