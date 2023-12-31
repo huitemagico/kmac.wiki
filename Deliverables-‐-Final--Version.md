@@ -1,24 +1,5 @@
 # About 
-This page includes the description of the proposed deliverables and a comparison of the final achievements.
-
-
-## Deliverable 1: Proof of Concept (POC) for Design Pattern Implementation
-
-Brief Description: Design, coding, and documentation of functional code components using soroban-sdk.   <br />
-This includes the following features:<br />
-
-Security – Allow List Implementation & Role-Based Access Control <br />
-Modularity – Implementation of internal and external functions (basic structure) <br />
-Incorporating parametric components with declarative functionality to enable the use of extensible functions with component reuse. <br />
-Testing of the previous modules <br />
-How to measure completion: <br />
-Code and tests available in https://github.com/huitemagico/kmac <br />
-Announcement in Stellar Development Discord <br />
-Documentation published in dev.to and on KMAC github repository <br />
-Estimated date of completion: November 10 2023 (2 weeks from october 27, 2023) <br />
-
-Design, coding, and documentation of functional code components using soroban-sdk
-
+This page includes the description of the [proposed deliverables](https://github.com/huitemagico/kmac/wiki/Deliverables-proposal) and a comparison of the final achievements.
  | Description of proposal |Final Version Deliverable  |
 | --- | --- |
 | "Proof of Concept (POC) for Design Pattern Implementation"| The main page that describes this is [design patterns used at KMAC](https://github.com/huitemagico/kmac/wiki/Design-Patterns). The details of this are explained at the following paragraphs.  |
@@ -37,4 +18,5 @@ Design, coding, and documentation of functional code components using soroban-sd
 |Announcement in Stellar Development Discord| [Discord](https://discord.com/channels/897514728459468821/1173721606728724581/1191109793411240076) |
 |Documentation published in dev.to| [KMAC on dev.to](https://dev.to/huitemagico/kmac-template-for-finite-state-machine-in-soroban-2kg4) |
 |Documentation published on KMAC github repo| [THIS WIKI](https://github.com/huitemagico/kmac/wiki) |
-
+|Functional KMAC Program for Vending Machine Example (Sandbox)| [See User Manual](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual) |
+|Documentation Manual for KMAC Usage| [THIS WIKI](https://github.com/huitemagico/kmac/wiki) |
