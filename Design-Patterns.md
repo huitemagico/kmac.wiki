@@ -18,6 +18,11 @@ Software templates often include common functionalities, design patterns, and co
 
  Please refer to the document 'Original Architecture,' specifically the diagram 'Development in Iterative and Successive Refinements.[KMAC original architecture idea](https://github.com/huitemagico/kmac/blob/main/kmac_techArchDoc.pdf)|
 
+### Design and coding: Declarative coding
+Declarative coding involves adding new flows for a new model and functions to the matrix. It's a 'kind of' [declarative coding](https://en.wikipedia.org/wiki/Declarative_programming). This is because the 'builder-user' doesn't have to worry about the flow of the cycle; he/she only needs to fill in numbers and names in the matrix.
+
+Obviously, the builder-user has to program specific business actions, such as filling a database, for instance.
+
 ### Design and coding: separating components
 KMAC programming attempts to follow Structured Programming-Procedural style.<br>
 Theory on this [techtarget](https://www.techtarget.com/searchsoftwarequality/definition/structured-programming-modular-programming) and [wikipedia](https://en.wikipedia.org/wiki/Structured_programming).<br>
