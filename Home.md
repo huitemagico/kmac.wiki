@@ -1,6 +1,6 @@
 # kmac
 # About this doc 
-Home page of wiki December 20 2023 <br />
+Home page of wiki December 31 2023 <br />
 
 # KMAC wiki
 ## Guided tour
@@ -17,6 +17,9 @@ The KMAC program has implemented the template and has provided an example of usi
 Really, we could see KMAC as [three different points of view](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#what-is-kmac-the-three-views-of-kmac-), depending of your interest:<br>
 (1) The KMAC template program, (2) the KMAC Vending Machine model application example, and (3) the KMAC user extensions feature.
 
+### KMAC program VERSION
+The "production version" is 1.0.0 December 31, 2023
+<br>
 ### Developer platform 
 KMAC is built using [Soroban](https://soroban.stellar.org/),Rust-based smart contracts platform.
 
