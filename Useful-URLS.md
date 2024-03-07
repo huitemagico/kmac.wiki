@@ -28,6 +28,8 @@ This page contains links to very useful doc and KMAC pages.
 |Soroban|events | [events](https://soroban.stellar.org/api/methods/getEvents)|
 |Soroban|setup| [setup](https://soroban.stellar.org/docs/getting-started/setup)|
 |EXAMPLES| Soroban examples| [examples](https://github.com/stellar/soroban-examples)|
+|Discord KMAC ending announce| Discord-KMAC| [discordkmac](https://discord.com/channels/897514728459468821/1173721606728724581/1191109793411240076)|
+
 
 
 
