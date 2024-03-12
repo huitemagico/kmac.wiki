@@ -18,10 +18,12 @@
   --network-passphrase "Test SDF Network ; September 2015"
 
  
- (IV)  Listing the networks:
-   soroban config network ls
+ (IV)  Listing the networks: <br>
+   soroban config network ls <br>
+
    Important Note: here I dont know HOW specify listing only "project-specific" or "global" networks.
-   I see that with this command are listing  "project-specific" AND global networks. 
+   I see that with this command are listing  "project-specific" AND global networks.
+   Having said that, the result of the command ("soroban config network ls"), must be "testnet". 
 
    The global networks are stored at main user folder.
  
