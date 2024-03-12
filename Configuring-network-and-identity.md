@@ -47,7 +47,12 @@
   Important note: I see that with this command are listing "project-specific" AND global identity. 
    The global identity are stored at main user folder.
   Having said that, the result is "alice
-test" (Note: it seems that "test" identity is automatically generated)
+test" (Note 2024/03/12: it seems that "test" identity is automatically generated?)
+  To see the public key of alice: <br>
+  soroban keys address alice<br>
+  This command result in something like the following: <br>
+  GDRFKWNAM5LKP7IVDWEMDDUKPOKQJIK624KXYX4UL7OSDVXVRBKEOEWF
+
 
 
  (VII) Cargo test
