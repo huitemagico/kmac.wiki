@@ -48,10 +48,14 @@
    The global identity are stored at main user folder.
   Having said that, the result is "alice
 test" (Note 2024/03/12: it seems that "test" identity is automatically generated?)
+<br>
   To see the public key of alice: <br>
-  soroban keys address alice<br>
+
+soroban config identity address alice
+
+  soroban keys address alice<br> ??? obsolete???
   This command result in something like the following: <br>
-  GDRFKWNAM5LKP7IVDWEMDDUKPOKQJIK624KXYX4UL7OSDVXVRBKEOEWF
+GDRFKWNAM5LKP7IVDWEMDDUKPOKQJIK624KXYX4UL7OSDVXVRBKEOEWF
 
 
 
