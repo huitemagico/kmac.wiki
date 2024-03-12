@@ -41,11 +41,14 @@
 
   
  (VI) Listing the identity
- soroban config identity ls
-  Important note: 
-  
-   I see that with this command are listing "project-specific" AND global identity. 
+
+  soroban config identity ls <br>
+
+  Important note: I see that with this command are listing "project-specific" AND global identity. 
    The global identity are stored at main user folder.
+  Having said that, the result is "alice
+test" (Note: it seems that "test" identity is automatically generated)
+
 
  (VII) Cargo test
 
