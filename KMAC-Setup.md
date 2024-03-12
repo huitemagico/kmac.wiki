@@ -1,12 +1,14 @@
 # KMAC Setup
-Rev. Dec 11-2023
+Rev. March 12, 2024
 ## About
-This page contains the steps for installing, run and test the program.
-
+ This wiki page contains the steps for installing, run and test the program.
+ This wiki page contains updated at march 12, 2024.
 
 ## IMPORTANT
  Please refer to official soroban setup instructions: https://soroban.stellar.org/docs/getting-started/setup
- If you experience and frustrating issue in the step of "DEPLOYMENT", you can see  [this workaround](https://github.com/huitemagico/kmac/wiki/Deploy-error)
+ That page contains UPDATED instructions.
+
+ 
 
 ## git clone from github 
 Last version of program at
@@ -23,14 +25,22 @@ The following steps have been tested in a Mac OS Monterey 12.5.1, and Ubuntu 22.
 2.1. configure the identities of the KMAC2 contract:
 For this, run the following shell commands:
 ```bash
-soroban config identity generate kreator && \
-
-soroban config identity generate buyer && \
-
+###updated 2024 03 12
+### see https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity
+### 
+soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443 --network-passphrase "Test SDF Network ; September 2015" --network testnet kreator && \
+#
+soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443 --network-passphrase "Test SDF Network ; September 2015" --network testnet buyer && \
+#
 soroban config identity address kreator && \
-
 soroban config identity address buyer
-``
+
+`` 
+The command above must give result as follows: <br>
+GBCJZXY5LNOXUUQI7W3VGJRWTAFFLOMFLBCGUPHU32Q6NMKJRPMURV67 <br>
+GBCAEWTGRB22BOVRBRSSYLWTFSDGCIXBXI7MWY572Q6YNAEGQ77XOWM7 <br>
+
+
 2.2. send cold reset message
 soroban contract invoke   --id $(cat .soroban/kmac2-id) \
       	--source  alice   \
