@@ -33,7 +33,11 @@
    
    Refer to https://soroban.stellar.org/docs/getting-started/setup#configure-an-identity
 
-   soroban config identity generate --global alice
+   NOTE: updated 2024/03/12 the following: <br>
+
+   soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443 --network-passphrase "Test SDF Network ; September 2015" --network  testnet alice
+
+   (obsolete this:)   soroban config identity generate --global alice
 
   
  (VI) Listing the identity
