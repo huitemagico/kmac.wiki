@@ -13,12 +13,13 @@ Last version of program at
 https://github.com/huitemagico/kmac
 See the doc at https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation
 
-## Step 1.
- Please follow the instructions [for configure network and identity](https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity)
 
-## Step 2.
-##------------------------------------------------------------------------------------
+obsolete [for configure network and identity](https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity)
+
+## Step 2.0
+
 2.1. configure the identities of the KMAC2 contract:
+##------------------------------------------------------------------------------------
 For this, run the following shell commands:
 ```bash
 ###updated 2024 03 12
@@ -37,36 +38,82 @@ GBCJZXY5LNOXUUQI7W3VGJRWTAFFLOMFLBCGUPHU32Q6NMKJRPMURV67 <br>
 GBCAEWTGRB22BOVRBRSSYLWTFSDGCIXBXI7MWY572Q6YNAEGQ77XOWM7 <br>
 
 ## Step 2.1 Create the project
- Result: the directories as above image.
+ In our case, download the project from github
+
+ Result: the directories 
+  (main project) 
+      +------------------(src directory)
+  
 ## Step 2.2. run test
  cargo test
 
 ## Step 2.3 build the contract
- Generate WASM
+ ---> Generate WASM
+ Build the contract
+
+To build a Soroban contract to deploy or run, use the soroban contract build command.
+
+soroban contract build
+
+
+A .wasm file will be outputted in the target directory. The .wasm file is the built contract.
+
+target/wasm32-unknown-unknown/release/<name_of_the_contract>.wasm
+ Note: the <name_of_the_contract> is the name that appears in Cargo.toml
+ [package]
+ name = "<name_of_the_contract>"
+
+ In our case: kmac2.wasm
+$ ls -al target/wasm32-unknown-unknown/release
+total 48
+drwxrwxr-x  7 alejandro alejandro  4096 Mar 13 20:15 .
+drwxrwxr-x  3 alejandro alejandro  4096 Mar 13 20:14 ..
+drwxrwxr-x  5 alejandro alejandro  4096 Mar 13 20:14 build
+-rw-rw-r--  1 alejandro alejandro     0 Mar 13 20:14 .cargo-lock
+drwxrwxr-x  2 alejandro alejandro  4096 Mar 13 20:15 deps
+drwxrwxr-x  2 alejandro alejandro  4096 Mar 13 20:14 examples
+drwxrwxr-x 14 alejandro alejandro  4096 Mar 13 20:14 .fingerprint
+drwxrwxr-x  2 alejandro alejandro  4096 Mar 13 20:14 incremental
+-rw-rw-r--  1 alejandro alejandro   212 Mar 13 20:15 kmac2.d
+-rwxrwxr-x  2 alejandro alejandro 15077 Mar 13 20:15 kmac2.wasm
+
+
+The .wasm file contains the logic of the contract, as well as the contract's [specification / interface types](https://soroban.stellar.org/docs/soroban-internals/types/fully-typed-contracts), which can be imported into other contracts who wish to call it. This is the only artifact needed to deploy the contract, share the interface with others, or integration test against the contract.
 
 ## Step 2.4 opt. build
+ Not now.
 
-## Step 2.5. deploy to testnet
+## Step 2.5. DEPLOY THE CONTRACT  to testnet
  I have local env, soroban CLI, configure CLI for testnet, Config identities
  deploy. Genera Id of the contract. The ID is copied to .soroban folder of the project root
 
-## Step 2.6 
-Step 3 DEPLOY THE CONTRACT
-Deploy
 
-To deploy your HelloWorld contract, run the following command:
+To deploy our contract, run the following command:
 
 soroban contract deploy \
-  --wasm target/wasm32-unknown-unknown/release/soroban_hello_world_contract.wasm \
+  --wasm target/wasm32-unknown-unknown/release/kmac2.wasm \
   --source alice \
   --network testnet
 
-This returns the ID of the contract, starting with a C. Let's put it somewhere semi-permanent so we can use it later. Copy that value and put it into a file in the .soroban/contract-ids directory called soroban_hello_world_contract.txt.
+This returns the ID of the contract, starting with a C. 
+ In kmac2 project, returns CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA
 
-echo "C...[your contract id here]" > .soroban/contract-ids/soroban_hello_world_contract.txt
+ Its necessary to copy that value to a file "kmac2.txt"
+in the .soroban/contract-ids directory under the project root:
+
+echo "CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA" > .soroban/contract-ids/kmac2.txt
 
 
 Step 4: 
+ INVOKE THE CONTRACT
+
+soroban contract invoke \
+  --id $(cat .soroban/contract-ids/soroban_hello_world_contract.txt) \
+  --source alice \
+  --network testnet \
+  -- \
+  hello \
+  --to RPC
 
 2.2. send cold reset message
 soroban contract invoke   --id $(cat .soroban/kmac2-id) \
