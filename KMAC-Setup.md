@@ -29,8 +29,8 @@ soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443
 #
 soroban config identity address kreator && \
 soroban config identity address buyer
+```
 
-``
 ## RESULT 
 The command above must give result similar as follows: <br>
 GBCJZXY5LNOXUUQI7W3VGJRWTAFFLOMFLBCGUPHU32Q6NMKJRPMURV67 <br>
@@ -38,17 +38,19 @@ GBCAEWTGRB22BOVRBRSSYLWTFSDGCIXBXI7MWY572Q6YNAEGQ77XOWM7 <br>
  (kreator id and buyer id)
 
 ## Step 2.1 Create the project
- In our case, download the project from github
+
+In our case, download the project from github
 
  Result: the directories 
   (main project) 
       +------------------(src directory)
   
 ## Step 2.2. run test
- cargo test
+
+cargo test
 
 ## Step 2.3 build the contract
- ---> Generate WASM
+This step generate WASM
  Build the contract
 
 To build a Soroban contract to deploy or run, use the soroban contract build command.
