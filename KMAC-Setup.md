@@ -72,12 +72,14 @@ $ ls -al target/wasm32-unknown-unknown/release/*.wasm
 
 
 
-The .wasm file contains the logic of the contract, as well as the contract's [specification / interface types](https://soroban.stellar.org/docs/soroban-internals/types/fully-typed-contracts), which can be imported into other contracts who wish to call it. This is the only artifact needed to deploy the contract, share the interface with others, or integration test against the contract.
+The .wasm file contains the logic of the contract, as well as the contract [specification / interface types](https://soroban.stellar.org/docs/soroban-internals/types/fully-typed-contracts), which can be imported into other contracts who wish to call it. This is the only artifact needed to deploy the contract, share the interface with others, or integration test against the contract.
 
 ## Step 2.4 opt. build
+
  Not now.
 
 ## Step 2.5. DEPLOY THE CONTRACT  to testnet
+
  I have local env, soroban CLI, configure CLI for testnet, Config identities
  deploy. Genera Id of the contract. The ID is copied to .soroban folder of the project root
 
@@ -98,8 +100,8 @@ in the .soroban/contract-ids directory under the project root:
 echo "CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA" > .soroban/contract-ids/kmac2.txt
 
 
-Step 4: 
- INVOKE THE CONTRACT
+## Step 2.6  INVOKE THE CONTRACT, cold reset
+
  The first command of the sequence, has to be the "cold reset" message. 
  Note:for understand the sequence,  please see the [explanations here](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-the-sequence-of-command-shell-transactions-takeaways)
  
@@ -118,9 +120,11 @@ soroban contract invoke  --id $(cat .soroban/contract-ids/kmac2.txt) \
  As shown above, "user" is the kreator key , buyer is the "buyer key". Note: the parameter sender appears to be not necessary.
 
 
+## Step 2.7 INVOKE THE CONTRACT, send reset kreator adm
 
-2.3. send reset kreator adm
 set the "message" ="rstkadm", same sintax as above.
 
-2.4. set buyer address
+
+## Step 2.8 INVOKE THE CONTRACT, set buyer address
+
 set the "message" ="svb1adr", same sintax as above.
