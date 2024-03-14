@@ -1,5 +1,5 @@
 # KMAC Setup
-Rev. March 13, 2024 <--in review
+Rev. March 14, 2024 <--in review
 ## About
  This wiki page contains the steps for installing, run and test the program.
  This wiki page contains updated at >>>> march 13, 2024.
@@ -16,10 +16,8 @@ See the doc at https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-D
 
 obsolete [for configure network and identity](https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity)
 
-## Step 2.0
-
-2.1. configure the identities of the KMAC2 contract:
-##------------------------------------------------------------------------------------
+## Step 2.0 configure the identities of the KMAC2 contract:
+## ------------------------------------------------------------------------------------
 For this, run the following shell commands:
 ```bash
 ###updated 2024 03 12
@@ -32,10 +30,12 @@ soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443
 soroban config identity address kreator && \
 soroban config identity address buyer
 
-`` 
+``
+## RESULT 
 The command above must give result similar as follows: <br>
 GBCJZXY5LNOXUUQI7W3VGJRWTAFFLOMFLBCGUPHU32Q6NMKJRPMURV67 <br>
 GBCAEWTGRB22BOVRBRSSYLWTFSDGCIXBXI7MWY572Q6YNAEGQ77XOWM7 <br>
+ (kreator id and buyer id)
 
 ## Step 2.1 Create the project
  In our case, download the project from github
@@ -63,19 +63,13 @@ target/wasm32-unknown-unknown/release/<name_of_the_contract>.wasm
  [package]
  name = "<name_of_the_contract>"
 
- In our case: kmac2.wasm
-$ ls -al target/wasm32-unknown-unknown/release
-total 48
-drwxrwxr-x  7 alejandro alejandro  4096 Mar 13 20:15 .
-drwxrwxr-x  3 alejandro alejandro  4096 Mar 13 20:14 ..
-drwxrwxr-x  5 alejandro alejandro  4096 Mar 13 20:14 build
--rw-rw-r--  1 alejandro alejandro     0 Mar 13 20:14 .cargo-lock
-drwxrwxr-x  2 alejandro alejandro  4096 Mar 13 20:15 deps
-drwxrwxr-x  2 alejandro alejandro  4096 Mar 13 20:14 examples
-drwxrwxr-x 14 alejandro alejandro  4096 Mar 13 20:14 .fingerprint
-drwxrwxr-x  2 alejandro alejandro  4096 Mar 13 20:14 incremental
--rw-rw-r--  1 alejandro alejandro   212 Mar 13 20:15 kmac2.d
--rwxrwxr-x  2 alejandro alejandro 15077 Mar 13 20:15 kmac2.wasm
+ In our case: root directory: /home/alejandro/aivwork/kmac2
+
+kmac2.wasm
+
+$ ls -al target/wasm32-unknown-unknown/release/*.wasm
+-rwxrwxr-x 2 alejandro alejandro 15077 Mar 13 20:15 target/wasm32-unknown-unknown/release/kmac2.wasm
+
 
 
 The .wasm file contains the logic of the contract, as well as the contract's [specification / interface types](https://soroban.stellar.org/docs/soroban-internals/types/fully-typed-contracts), which can be imported into other contracts who wish to call it. This is the only artifact needed to deploy the contract, share the interface with others, or integration test against the contract.
@@ -96,7 +90,7 @@ soroban contract deploy \
   --network testnet
 
 This returns the ID of the contract, starting with a C. 
- In kmac2 project, returns CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA
+ In kmac2 project, returns (something like ) CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA
 
  Its necessary to copy that value to a file "kmac2.txt"
 in the .soroban/contract-ids directory under the project root:
@@ -106,49 +100,27 @@ echo "CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA" > .soroban/contr
 
 Step 4: 
  INVOKE THE CONTRACT
+ The first command of the sequence, has to be the "cold reset" message. 
+ Note:for understand the sequence,  please see the [explanations here](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-the-sequence-of-command-shell-transactions-takeaways)
+ 
+Note: command review march 14, 2024
 
-soroban contract invoke \
-  --id $(cat .soroban/contract-ids/soroban_hello_world_contract.txt) \
-  --source alice \
-  --network testnet \
-  -- \
-  hello \
-  --to RPC
-
-2.2. send cold reset message
-soroban contract invoke   --id $(cat .soroban/kmac2-id) \
+soroban contract invoke  --id $(cat .soroban/contract-ids/kmac2.txt) \
       	--source  alice   \
-	--network AIVNET  \
-       	-- \
-        kmac    \
-	--user  "GC7Z767SQ3YKCF5R4BUEQ5WGQEA76R36XXCH6STEI3Y6BBDW33NSF6WC" \
+	--network testnet  \
+       	--   kmac    \
+	--user GBCJZXY5LNOXUUQI7W3VGJRWTAFFLOMFLBCGUPHU32Q6NMKJRPMURV67  \
 	--value 2    \
        	--message "cldrst"    \
-       	--buyer "GBPNR4J7F2SFCPKQANTTSYJOT43ZVHI6DSHVKHZFEOUJXVIDWUMHWZUE" \
+       	--buyer "GBCAEWTGRB22BOVRBRSSYLWTFSDGCIXBXI7MWY572Q6YNAEGQ77XOWM7"    \
        	--sender  "kreator"
+#
+ As shown above, "user" is the kreator key , buyer is the "buyer key". Note: the parameter sender appears to be not necessary.
+
+
 
 2.3. send reset kreator adm
-
-soroban contract invoke   --id $(cat .soroban/kmac2-id) \
-      	--source  alice   \
-	--network AIVNET  \
-       	--   kmac    \
-	--user "GC7Z767SQ3YKCF5R4BUEQ5WGQEA76R36XXCH6STEI3Y6BBDW33NSF6WC"         \
-	--value 2    \
-       	--message "rstkadm"    \
-       	--buyer "GBPNR4J7F2SFCPKQANTTSYJOT43ZVHI6DSHVKHZFEOUJXVIDWUMHWZUE"    \
-       	--sender  "kreator"
+set the "message" ="rstkadm", same sintax as above.
 
 2.4. set buyer address
-soroban contract invoke   --id $(cat .soroban/kmac2-id) \
-      	--source  alice   \
-	--network AIVNET  \
-       	-- \
-        kmac    \
-	--user  "GC7Z767SQ3YKCF5R4BUEQ5WGQEA76R36XXCH6STEI3Y6BBDW33NSF6WC" \
-	--value 2    \
-       	--message "svb1adr"    \
-       	--buyer "GBPNR4J7F2SFCPKQANTTSYJOT43ZVHI6DSHVKHZFEOUJXVIDWUMHWZUE" \
-       	--sender  "kreator"
-
-
+set the "message" ="svb1adr", same sintax as above.
