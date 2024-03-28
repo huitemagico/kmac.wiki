@@ -1,13 +1,13 @@
 # KMAC Setup
-Rev. March 14, 2024 <--in review
+Rev. March 28, 2024 <--in review
 ## About
  This wiki page contains the steps for installing, run and test the program.
- This wiki page contains updated at >>>> march 13, 2024.
+ This wiki page contains updated at >>>> march 28, 2024.
 
 ## IMPORTANT
  The official soroban setup instructions are at: https://soroban.stellar.org/docs/getting-started/setup
- 
-The following steps have been tested in a Mac OS Monterey 12.5.1, and Ubuntu 22.4 
+## Steps: 
+The following steps have been tested in a Ubuntu 23.10
 ## Step No.0: download src : git clone from github 
 Last version of program at
 https://github.com/huitemagico/kmac
@@ -17,12 +17,9 @@ See the doc at https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-D
 obsolete [for configure network and identity](https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity)
 
 
-## Step 2.0 configure the identities of the KMAC2 contract:
+## Step 1.0 configure the identities of the KMAC2 contract:
 ## ------------------------------------------------------------------------------------
-For this, run the following shell commands:
-
-###updated 2024 03 12
-### see https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity
+For this, run the following shell commands:(updated 2024 03 12)
 ### 
 soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443 --network-passphrase "Test SDF Network ; September 2015" --network testnet kreator && \
 #
@@ -38,26 +35,30 @@ GBCJZXY5LNOXUUQI7W3VGJRWTAFFLOMFLBCGUPHU32Q6NMKJRPMURV67 <br>
 GBCAEWTGRB22BOVRBRSSYLWTFSDGCIXBXI7MWY572Q6YNAEGQ77XOWM7 <br>
  (kreator id and buyer id)
 
-## Step 2.1 Create the project
+## Step 2.0 Create the project
 
-In our case, download the project from github
+In general, we have to "create" the project. In our case, download the project from github
 
  Result: the directories 
-  (main project) 
-      +------------------(src directory)
+  (main root directory) 
+      +------------------+
+                         |
+                         +-----(src directory)
+                                   |
+                                   +------------lib.rs
+                                   +------------test.rs
   
-## Step 2.2. run test
+## Step 3.0 run test
 
 cargo test
 
-## Step 2.3 build the contract
+## Step 4.0 build the contract
 This step generate WASM
  Build the contract
 
 To build a Soroban contract to deploy or run, use the soroban contract build command.
 
 soroban contract build
-
 
 A .wasm file will be outputted in the target directory. The .wasm file is the built contract.
 
@@ -68,26 +69,19 @@ target/wasm32-unknown-unknown/release/<name_of_the_contract>.wasm
 
  In our case: root directory: /home/alejandro/aivwork/kmac2
 
-kmac2.wasm
-
 $ ls -al target/wasm32-unknown-unknown/release/*.wasm
+#here is the wasm
 -rwxrwxr-x 2 alejandro alejandro 15077 Mar 13 20:15 target/wasm32-unknown-unknown/release/kmac2.wasm
 
+Note from Soroban page: The .wasm file contains the logic of the contract, as well as the contract [specification / interface types](https://soroban.stellar.org/docs/soroban-internals/types/fully-typed-contracts), which can be imported into other contracts who wish to call it. This is the only artifact needed to deploy the contract, share the interface with others, or integration test against the contract.
 
-
-The .wasm file contains the logic of the contract, as well as the contract [specification / interface types](https://soroban.stellar.org/docs/soroban-internals/types/fully-typed-contracts), which can be imported into other contracts who wish to call it. This is the only artifact needed to deploy the contract, share the interface with others, or integration test against the contract.
-
-## Step 2.4 opt. build
-
+## Step 5.0 optimize build
  Not now.
 
-## Step 2.5. DEPLOY THE CONTRACT  to testnet
-
- I have local env, soroban CLI, configure CLI for testnet, Config identities
- deploy. Genera Id of the contract. The ID is copied to .soroban folder of the project root
-
-
-To deploy our contract, run the following command:
+## Step 6.0 DEPLOY THE CONTRACT  to testnet
+ Summary at this moment: I already have local env, soroban CLI, CLI configured for testnet, Configured identities.
+ The deploy step generate the "Id of the contract". This ID must be copied (manually) to .soroban folder of the project root.
+ To deploy our contract, run the following command:
 
 soroban contract deploy \
   --wasm target/wasm32-unknown-unknown/release/kmac2.wasm \
