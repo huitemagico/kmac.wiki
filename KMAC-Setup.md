@@ -8,13 +8,65 @@ Rev. March 28, 2024 <--in review
  The official soroban setup instructions are at: https://soroban.stellar.org/docs/getting-started/setup
 ## Steps: 
 The following steps have been tested in a Ubuntu 23.10
-## Step No.0: download src : git clone from github 
-Last version of program at
-https://github.com/huitemagico/kmac
-See the doc at https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation
+
+###  (I) Configuring the CLI for Testnet
+ please refer to official page at
+ https://soroban.stellar.org/docs/getting-started/setup
+
+ (II) mkdir .soroban folder where will be stored project-specific data
+ mkdir .soroban
+ (must be that name)
 
 
-obsolete [for configure network and identity](https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity)
+ (III) Configuring the network configuration 
+ Here I use the global option.
+ (Refer to doc at https://soroban.stellar.org/docs/getting-started/setup#configuring-the-cli-for-testnet)
+
+  soroban config network add --global testnet \
+  --rpc-url https://soroban-testnet.stellar.org:443 \
+  --network-passphrase "Test SDF Network ; September 2015"
+
+ 
+ (IV)  Listing the networks: <br>
+   soroban config network ls <br>
+
+   Important Note: here I dont know HOW specify listing only "project-specific" or "global" networks.
+   I see that with this command are listing  "project-specific" AND global networks.
+   Having said that, the result of the command ("soroban config network ls"), must be "testnet". 
+
+   The global networks are stored at main user folder.
+ 
+
+ (V) Configuring the identity that will be used to sign the transactions.
+   This identity will be "global" identity: will be stored at folder 
+   
+   Refer to https://soroban.stellar.org/docs/getting-started/setup#configure-an-identity
+
+   NOTE: updated 2024/03/12 the following: <br>
+
+   soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443 --network-passphrase "Test SDF Network ; September 2015" --network  testnet alice
+
+   (obsolete this:)   soroban config identity generate --global alice
+
+  
+ (VI) Listing the identity
+
+  soroban config identity ls <br>
+
+  Important note: I see that with this command are listing "project-specific" AND global identity. 
+   The global identity are stored at main user folder.
+  Having said that, the result is "alice
+test" (Note 2024/03/12: it seems that "test" identity is automatically generated?)
+<br>
+  To see the public key of alice: <br>
+
+soroban config identity address alice
+
+  soroban keys address alice<br> ??? obsolete???
+  This command result in something like the following: <br>
+GDRFKWNAM5LKP7IVDWEMDDUKPOKQJIK624KXYX4UL7OSDVXVRBKEOEWF
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 
 ## Step 1.0 configure the identities of the KMAC2 contract:
@@ -38,6 +90,14 @@ GBCAEWTGRB22BOVRBRSSYLWTFSDGCIXBXI7MWY572Q6YNAEGQ77XOWM7 <br>
 ## Step 2.0 Create the project
 
 In general, we have to "create" the project. In our case, download the project from github
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+## Step No.0: download src : git clone from github 
+Last version of program at
+https://github.com/huitemagico/kmac
+See the doc at https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-Deliverable-2-Documentation
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
 
  Result: the directories 
   (main root directory) 
