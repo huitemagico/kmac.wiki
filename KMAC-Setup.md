@@ -16,10 +16,11 @@ See the doc at https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-D
 
 obsolete [for configure network and identity](https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity)
 
+
 ## Step 2.0 configure the identities of the KMAC2 contract:
 ## ------------------------------------------------------------------------------------
 For this, run the following shell commands:
-```bash
+
 ###updated 2024 03 12
 ### see https://github.com/huitemagico/kmac/wiki/Configuring-network-and-identity
 ### 
@@ -29,7 +30,7 @@ soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443
 #
 soroban config identity address kreator && \
 soroban config identity address buyer
-```
+
 
 ## RESULT 
 The command above must give result similar as follows: <br>
