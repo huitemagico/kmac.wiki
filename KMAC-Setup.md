@@ -1,19 +1,20 @@
 # KMAC Setup
-Rev. March 28, 2024 <--in review
+Rev. March 28, 2024 , Jun 18,2024 <--in review
 ## About
  This wiki page contains the steps for installing, run and test the program.
- This wiki page contains updated at >>>> march 28, 2024.
+ This wiki page contains updated at >>>>jun 18 2024.
 
 ## IMPORTANT
- The official soroban setup instructions are at: https://soroban.stellar.org/docs/getting-started/setup
+ The official soroban setup instructions are at: https://developers.stellar.org/docs/smart-contracts/getting-started/setup
 ## Steps: 
 The following steps have been tested in a Ubuntu 23.10
 
 ###  (I) Configuring the CLI for Testnet
  please refer to official page at
  https://soroban.stellar.org/docs/getting-started/setup
-
- (II) mkdir .soroban folder where will be stored project-specific data
+ cargo install --locked stellar-cli
+ 
+(II) mkdir .soroban folder where will be stored project-specific data
  mkdir .soroban
  (must be that name)
 
@@ -22,7 +23,14 @@ The following steps have been tested in a Ubuntu 23.10
  Here I use the global option.
  (Refer to doc at https://soroban.stellar.org/docs/getting-started/setup#configuring-the-cli-for-testnet)
 
-  soroban config network add --global testnet \
+  stellar network add \
+  --global testnet \
+  --rpc-url https://soroban-testnet.stellar.org:443 \
+  --network-passphrase "Test SDF Network ; September 2015"
+ 
+ 
+  stellar network add \
+  --global testnet \
   --rpc-url https://soroban-testnet.stellar.org:443 \
   --network-passphrase "Test SDF Network ; September 2015"
 
@@ -38,47 +46,36 @@ The following steps have been tested in a Ubuntu 23.10
  
 
  (V) Configuring the identity that will be used to sign the transactions.
-   This identity will be "global" identity: will be stored at folder 
-   
-   Refer to https://soroban.stellar.org/docs/getting-started/setup#configure-an-identity
-
-   NOTE: updated 2024/03/12 the following: <br>
-
-   soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443 --network-passphrase "Test SDF Network ; September 2015" --network  testnet alice
-
-   (obsolete this:)   soroban config identity generate --global alice
-
+stellar keys generate --global alice --network testnet
   
  (VI) Listing the identity
 
   soroban config identity ls <br>
 
-  Important note: I see that with this command are listing "project-specific" AND global identity. 
-   The global identity are stored at main user folder.
-  Having said that, the result is "alice
-test" (Note 2024/03/12: it seems that "test" identity is automatically generated?)
-<br>
-  To see the public key of alice: <br>
+  
+You can see the public key of alice with:
 
-soroban config identity address alice
+stellar keys address alice
 
-  soroban keys address alice<br> ??? obsolete???
+ 
   This command result in something like the following: <br>
-GDRFKWNAM5LKP7IVDWEMDDUKPOKQJIK624KXYX4UL7OSDVXVRBKEOEWF
-
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+....
+GCQATL6USYMGPC4JKDHKBU644UOEHDEWZO7EH7HXPIWPDYOPCH3PGWFK
 
 
 ## Step 1.0 configure the identities of the KMAC2 contract:
 ## ------------------------------------------------------------------------------------
 For this, run the following shell commands:(updated 2024 03 12)
 ### 
-soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443 --network-passphrase "Test SDF Network ; September 2015" --network testnet kreator && \
+
+stellar keys generate --global --rpc-url https://soroban-testnet.stellar.org:443 --network-passphrase "Test SDF Network ; September 2015" --network testnet kreator 
+\
 #
 soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443 --network-passphrase "Test SDF Network ; September 2015" --network testnet buyer && \
 #
-soroban config identity address kreator && \
-soroban config identity address buyer
+stellar keys address kreator
+stellar keys address buyer
+
 
 
 ## RESULT 
