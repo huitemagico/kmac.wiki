@@ -2,7 +2,7 @@
 Rev. March 28, 2024 , Jun 18,2024 <--in review
 ## About
  This wiki page contains the steps for installing, run and test the program.
- This wiki page contains updated at >>>>jun 18 2024.
+ <br>updated at >>>>jun 18 2024.
 
 ## IMPORTANT
  The official soroban setup instructions are at: https://developers.stellar.org/docs/smart-contracts/getting-started/setup
@@ -10,8 +10,7 @@ Rev. March 28, 2024 , Jun 18,2024 <--in review
 The following steps have been tested in a Ubuntu 23.10
 
 ###  (I) Configuring the CLI for Testnet
- please refer to official page at
- https://soroban.stellar.org/docs/getting-started/setup
+ please refer to official page at https://soroban.stellar.org/docs/getting-started/setup
  cargo install --locked stellar-cli
  
 (II) mkdir .soroban folder where will be stored project-specific data
@@ -23,28 +22,16 @@ The following steps have been tested in a Ubuntu 23.10
  Here I use the global option.
  (Refer to doc at https://soroban.stellar.org/docs/getting-started/setup#configuring-the-cli-for-testnet)
 
-  stellar network add \
-  --global testnet \
-  --rpc-url https://soroban-testnet.stellar.org:443 \
-  --network-passphrase "Test SDF Network ; September 2015"
- 
- 
-  stellar network add \
+    stellar network add \
   --global testnet \
   --rpc-url https://soroban-testnet.stellar.org:443 \
   --network-passphrase "Test SDF Network ; September 2015"
 
  
  (IV)  Listing the networks: <br>
-   soroban config network ls <br>
+  stellar network ls <br>
 
-   Important Note: here I dont know HOW specify listing only "project-specific" or "global" networks.
-   I see that with this command are listing  "project-specific" AND global networks.
-   Having said that, the result of the command ("soroban config network ls"), must be "testnet". 
-
-   The global networks are stored at main user folder.
  
-
  (V) Configuring the identity that will be used to sign the transactions.
 stellar keys generate --global alice --network testnet
   
@@ -73,7 +60,7 @@ stellar keys generate --global --rpc-url https://soroban-testnet.stellar.org:443
 #
 soroban keys generate --global --rpc-url https://soroban-testnet.stellar.org:443 --network-passphrase "Test SDF Network ; September 2015" --network testnet buyer && \
 #
-stellar keys address kreator
+stellar keys address kreator <br>
 stellar keys address buyer
 
 
