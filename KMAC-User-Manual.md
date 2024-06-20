@@ -1,5 +1,5 @@
 # KMAC User Manual
- Rev December 26, 2023 Deliverable 2&3
+ Rev December 26, 2023 Deliverable 2&3, Jun 20 2024
 
 ## About
  This page contains : 
@@ -74,7 +74,7 @@ For the meaning of that, please refer to [KMAC how add user functions](https://g
 | Admin|int| retact | "Return to activ", Set C state again, after coffee delivery (internal trx*)|F|C|
 | Admin|int| maint | "Maintenance" Set the machine at D state |F|D|
 | Admin|int| outofs | "Out of service". Set the machine at A state |doesnt matter|A|
-| Buyer|normal cycle |selcofb |Select coffee blend. The machine must be in state 'C'. The transaction is an [user function](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#user-function)- Therefore, the KMAC core [guarantees the flow defined of the FSM](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#how-the-kmac-logic-implement-an-finite-state-machine) (in this case, going to state E, from State C). Go to state E| |C|E|
+| Buyer|normal cycle |selcofb |Select coffee blend. The machine must be in state 'C'. The transaction is an [user function](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90extending-feature:-How-add-user-functions#user-function)- Therefore, the KMAC core [guarantees the flow defined of the FSM](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#how-the-kmac-logic-implement-an-finite-state-machine) (in this case, going to state E, from State C). Go to state E| C|E|
 | Admin|normal cycle |See the values stored.Shell command.[See the explanation at chapter below](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#read-the-values-stored-at-storage--explanation)|.  |na|na|
 
 ## The vending machine example: Version December 19, 2023 output example and explanation
