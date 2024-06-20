@@ -36,11 +36,12 @@ The following steps have been tested in a Ubuntu 23.10
 stellar keys generate --global alice --network testnet
   
  (VI) Listing the identity
-
-  soroban config identity ls <br>
+  stellar keys ls <br>
+  stellar keys -h  <br>
+  Create and manage identities including keys and addresses<br>
 
   
-You can see the public key of alice with:
+You can see the public key of alice with:<br>
 
 stellar keys address alice
 
@@ -83,14 +84,14 @@ See the doc at https://github.com/huitemagico/kmac/wiki/KMAC-Stage-2-%E2%80%90-D
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 
- Result: the directories 
-  (main root directory) 
-      +------------------+
-                         |
-                         +-----(src directory)
-                                   |
-                                   +------------lib.rs
-                                   +------------test.rs
+ Result: the directories <br>
+  (main root directory) <br>
+      +------------------+<br>
+                         |<br>
+                         +-----(src directory)<br>
+                                   |<br>
+                                   +------------lib.rs<br>
+                                   +------------test.rs<br>
   
 ## Step 3.0 run test
 
