@@ -87,8 +87,8 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
  Result: the directories <br>
   (main root directory) <br>
       +------------------+<br>
-                         |<br>
-                         +-----(src directory)<br>
+      |<br>
+      +-----(src directory)<br>
                                    |<br>
                                    +------------lib.rs<br>
                                    +------------test.rs<br>
@@ -103,11 +103,13 @@ This step generate WASM
 
 To build a Soroban contract to deploy or run, use the soroban contract build command.
 
-soroban contract build
+stellar contract build
 
-A .wasm file will be outputted in the target directory. The .wasm file is the built contract.
-
+A .wasm file will be outputted in the target directory. 
 target/wasm32-unknown-unknown/release/<name_of_the_contract>.wasm
+(see the structure of the directories).<br>
+The .wasm file is the built contract.
+
  Note: the <name_of_the_contract> is the name that appears in Cargo.toml
  [package]
  name = "<name_of_the_contract>"
@@ -124,7 +126,7 @@ Note from Soroban page: The .wasm file contains the logic of the contract, as we
  Not now.
 
 ## Step 6.0 DEPLOY THE CONTRACT  to testnet
- Summary at this moment: I already have local env, soroban CLI, CLI configured for testnet, Configured identities.
+ Summary at this moment: I already have local env, stellar CLI, CLI configured for testnet, Configured identities.
  The deploy step generate the "Id of the contract". This ID must be copied (manually) to .soroban folder of the project root.
  To deploy our contract, run the following command:
 
@@ -137,7 +139,7 @@ This returns the ID of the contract, starting with a C.
  In kmac2 project, returns (something like ) CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA
 
  Its necessary to copy that value to a file "kmac2.txt"
-in the .soroban/contract-ids directory under the project root:
+in the .soroban/contract-ids directory (that is necessary build by hand) under the project root:
 
 echo "CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA" > .soroban/contract-ids/kmac2.txt
 
@@ -159,14 +161,16 @@ soroban contract invoke  --id $(cat .soroban/contract-ids/kmac2.txt) \
        	--buyer "GBCAEWTGRB22BOVRBRSSYLWTFSDGCIXBXI7MWY572Q6YNAEGQ77XOWM7"    \
        	--sender  "kreator"
 #
- As shown above, "user" is the kreator key , buyer is the "buyer key". Note: the parameter sender appears to be not necessary.
+ As shown above, "user" is the kreator key , buyer is the "buyer key".<br>
+ The addresses of user buyer are explained above how has been obtained.<br>
+ Note: the parameter sender appears to be not necessary.
 
 
 ## Step 2.7 INVOKE THE CONTRACT, send reset kreator adm
 
-set the "message" ="rstkadm", same sintax as above.
+set the "message" ="rstkadm", same syntax as above.
 
 
 ## Step 2.8 INVOKE THE CONTRACT, set buyer address
 
-set the "message" ="svb1adr", same sintax as above.
+set the "message" ="svb1adr", same syntax as above.
