@@ -154,6 +154,7 @@ echo "CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA" > .soroban/contr
  
 Note: command review march 14, 2024
 
+<pre>
 soroban contract invoke  --id $(cat .soroban/contract-ids/kmac2.txt) \
       	--source  alice   \
 	--network testnet  \
@@ -164,6 +165,8 @@ soroban contract invoke  --id $(cat .soroban/contract-ids/kmac2.txt) \
        	--buyer "GBCAEWTGRB22BOVRBRSSYLWTFSDGCIXBXI7MWY572Q6YNAEGQ77XOWM7"    \
        	--sender  "kreator"
 #
+</pre>
+
  As shown above, "user" is the kreator key , buyer is the "buyer key".<br>
  The addresses of user buyer are explained above how has been obtained.<br>
  Note: the parameter sender appears to be not necessary.
