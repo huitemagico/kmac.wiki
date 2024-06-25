@@ -85,13 +85,15 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 
  Result: the directories <br>
-  (main root directory) <br>
-      +------------------+<br>
-      |<br>
-      +-----(src directory)<br>
-                                   |<br>
-                                   +------------lib.rs<br>
-                                   +------------test.rs<br>
+<pre>
+  (main root directory) 
+      +
+      |
+      +-----(src directory)
+                    |
+                    +------------lib.rs
+                    +------------test.rs
+</pre>
   
 ## Step 3.0 run test
 
@@ -129,11 +131,12 @@ Note from Soroban page: The .wasm file contains the logic of the contract, as we
  Summary at this moment: I already have local env, stellar CLI, CLI configured for testnet, Configured identities.
  The deploy step generate the "Id of the contract". This ID must be copied (manually) to .soroban folder of the project root.
  To deploy our contract, run the following command:
-
+<pre>
 soroban contract deploy \
   --wasm target/wasm32-unknown-unknown/release/kmac2.wasm \
   --source alice \
   --network testnet
+</pre>
 
 This returns the ID of the contract, starting with a C. 
  In kmac2 project, returns (something like ) CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA
