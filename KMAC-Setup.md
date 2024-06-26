@@ -1,8 +1,15 @@
 # KMAC Setup
-Rev. March 28, 2024 , Jun 18,2024 <--in review
+Rev. March 28, 2024 , Jun 26,2024 
 ## About
  This wiki page contains the steps for installing, run and test the program.
  <br>updated at >>>>jun 18 2024.
+## Summary after completed steps (I) to (VI)
+<pre>
+cargo test
+stellar contract build
+deploy.sh(*)
+invoke.sh(*)
+</pre>
 
 ## IMPORTANT
  The official soroban setup instructions are at: https://developers.stellar.org/docs/smart-contracts/getting-started/setup
@@ -72,7 +79,7 @@ GBCJZXY5LNOXUUQI7W3VGJRWTAFFLOMFLBCGUPHU32Q6NMKJRPMURV67 <br>
 GBCAEWTGRB22BOVRBRSSYLWTFSDGCIXBXI7MWY572Q6YNAEGQ77XOWM7 <br>
  (kreator id and buyer id)
 
-## Step 2.0 Create the project
+## (VI) Create the project
 
 In general, we have to "create" the project. In our case, download the project from github
 
@@ -95,11 +102,11 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
                     +------------test.rs
 </pre>
   
-## Step 3.0 run test
+## (VII) Step 3.0 run test
 
 cargo test
 
-## Step 4.0 build the contract
+## (VIII) Step 4.0 build the contract
 This step generate WASM
  Build the contract
 
@@ -124,13 +131,13 @@ $ ls -al target/wasm32-unknown-unknown/release/*.wasm
 
 Note from Soroban page: The .wasm file contains the logic of the contract, as well as the contract [specification / interface types](https://soroban.stellar.org/docs/soroban-internals/types/fully-typed-contracts), which can be imported into other contracts who wish to call it. This is the only artifact needed to deploy the contract, share the interface with others, or integration test against the contract.
 
-## Step 5.0 optimize build
+## (IX) Step 5.0 optimize build
  Not now.
 
-## Step 6.0 DEPLOY THE CONTRACT  to testnet
+## (X) Step 6.0 DEPLOY THE CONTRACT  to testnet
  Summary at this moment: I already have local env, stellar CLI, CLI configured for testnet, Configured identities.
  The deploy step generate the "Id of the contract". This ID must be copied (manually) to .soroban folder of the project root.
- To deploy our contract, run the following command:
+ To deploy our contract, run the following command:(Note: I refer this command as "deploy.sh" (Shell not provided))
 <pre>
 soroban contract deploy \
   --wasm target/wasm32-unknown-unknown/release/kmac2.wasm \
@@ -147,7 +154,7 @@ in the .soroban/contract-ids directory (that is necessary build by hand) under t
 echo "CAFHPPK4DEFMDBMO4RVFVFMTGE65IZ7UIERATEG7TOG4BFHYZ5LD3WWA" > .soroban/contract-ids/kmac2.txt
 
 
-## Step 2.6  INVOKE THE CONTRACT, cold reset
+## (XI) Step 2.6  INVOKE THE CONTRACT, cold reset. (Note I refer this command as "invoke.sh" (not provided) )
 
  The first command of the sequence, has to be the "cold reset" message. 
  Note:for understand the sequence,  please see the [explanations here](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#the-vending-machine-example-the-sequence-of-command-shell-transactions-takeaways)
