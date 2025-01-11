@@ -1,4 +1,5 @@
 # kmac
+![Visitas](https://komarev.com/ghpvc/?username=huitemagico&repo=kmac&color=blue)
 # About this doc 
 Home page of wiki December 31 2023 ; Updated January 11, 2025 (see KMAC System Context paragraph) <br />
 
