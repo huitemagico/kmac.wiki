@@ -1,5 +1,4 @@
-![Visitas Página 1](https://countapi.xyz/hit/kmac/wiki/page1/badge)
-![Visitas Página 2](https://countapi.xyz/hit/kmac/wiki/page2/badge)
+![Visitas Página 1](https://countapi.xyz/hit/kmac/wiki/Deliverables-proposal/badge)
 
 ## About
 This page content the **proposal of deliverables done at submission.**
