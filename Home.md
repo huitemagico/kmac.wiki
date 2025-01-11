@@ -14,6 +14,8 @@ The link above is useful also as another review order and **includes the descrip
 <br>
 ## Broad view
 ### System Context
+Please see the explanation of the following diagram at
+[System Context Page](https://github.com/huitemagico/kmac/wiki/System-Context)
 ![System Context](https://github.com/huitemagico/kmac/blob/main/pictures/block_context.jpg)
 
 ### What is KMAC?
