@@ -1,5 +1,3 @@
-# Página 1
-
 ![Visitas Página](https://hits.sh/github.com/huitemagico/kmac/wiki/Deliverables-proposal/)
 [![Hits](https://hits.sh/github.com/huitemagico/kmac/wiki/Deliverables-proposal.svg)](https://hits.sh/github.com/huitemagico/kmac/wiki/Deliverables-proposal/)
 
