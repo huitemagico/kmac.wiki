@@ -3,7 +3,10 @@
 ![Visitas Página](https://hits.sh/github.com/huitemagico/kmac/wiki/Home/)
 [![Hits](https://hits.sh/github.com/huitemagico/kmac/wiki/Deliverables-proposal.svg)](https://hits.sh/github.com/huitemagico/kmac/wiki/Home/)
 # About this doc 
-Home page of wiki December 31 2023 ; Updated January 11, 2025 (see KMAC System Context paragraph) <br />
+Home page of wiki December 31 2023 ;
+ Updated January 11, 2025 
+ See KMAC System Context paragraph
+ See Summary <br />
 
 # KMAC wiki
 ## Guided tour
@@ -96,6 +99,7 @@ For easier navigation of the documentation, you can use the table below (alphabe
 |sequence of transactions| [valid sequence trx](https://github.com/huitemagico/kmac/wiki/Valid-Transaction-sequences  |valid sequence of transactions|
 |sequence diagram | [sequence diagram for Vending Machine example](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#vending-machine-example-sequence-diagram) |the sequence of transactions|
 | setup KMAC | [KMAC Setup](https://github.com/huitemagico/kmac/wiki/KMAC-Setup) |how setup run and test the KMAC|
+| summary (internal use) | [Summary](https://github.com/huitemagico/kmac/blob/main/pictures/stepby_a_01_summary.pdf) |Summary|
 |template| [template](https://github.com/huitemagico/kmac/wiki/KMAC-User-Manual#c-how-to-extend-the-template) |the template KMAC|
 |template| [template design approach](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-the-template-approach) |the template KMAC|
 |user transactions| [user transactions](https://github.com/huitemagico/kmac/wiki/KMAC%E2%80%90technical-description#the-function11-function12-at-kmacusermodrs) |user functions how to|
