@@ -1,5 +1,6 @@
-![Visitas Página 1](https://countapi.xyz/hit/kmac/wiki/Deliverables-proposal/badge)
-![Visitas Página 1](https://hits.sh/github.com/huitemagico/kmac/wiki/Deliverables-proposal/)
+# Página 1
+
+![Visitas Página](https://hits.sh/github.com/huitemagico/kmac/wiki/Deliverables-proposal/)
 
 
 ## About
