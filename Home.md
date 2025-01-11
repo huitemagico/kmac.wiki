@@ -1,6 +1,6 @@
 # kmac
 # About this doc 
-Home page of wiki December 31 2023 <br />
+Home page of wiki December 31 2023 ; Updated January 11, 2025 (see KMAC Systems Context) <br />
 
 # KMAC wiki
 ## Guided tour
@@ -13,6 +13,8 @@ Note2: **Important! December 31!** [Final Version Deliverables](https://github.c
 The link above is useful also as another review order and **includes the description of the** [proposed deliverables](https://github.com/huitemagico/kmac/wiki/Deliverables-proposal) **and a comparison of the final achievements**.
 <br>
 ## Broad view
+### System Context
+![System Context](https://github.com/huitemagico/kmac/blob/main/pictures/kmcorefsmdiagram10.vpd.png)
 ### What is KMAC?
 KMAC is the project for building a contract, with the [SOROBAN-SDK tools](https://soroban.stellar.org/).<br>
 KMAC implements a Finite State Machine [template](https://github.com/huitemagico/kmac/wiki/Design-Patterns#design-the-template-approach) with the purpose of simplifying new developments using this pattern.<br>
