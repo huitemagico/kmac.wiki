@@ -1,3 +1,4 @@
+![Visitas](https://komarev.com/ghpvc/?username=huitemagico&repo=kmac&color=blue)
 # About 
 This page includes the description of the [proposed deliverables](https://github.com/huitemagico/kmac/wiki/Deliverables-proposal) and a comparison of the final achievements.
  | Description of proposal |Final Version Deliverable  |
