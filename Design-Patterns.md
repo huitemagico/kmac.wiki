@@ -1,3 +1,7 @@
+# KMAC Project
+
+![Visitas](https://komarev.com/ghpvc/?username=huitemagico&repo=kmac&color=blue)
+
 # Design Patterns
 ## What are design patterns and what is the approach to them from the KMAC program?
 This was an ambitious proposal! I will try to explain the objectives, whether these objectives were achieved, and what problems were encountered.
