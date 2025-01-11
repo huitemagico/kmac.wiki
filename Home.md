@@ -1,5 +1,7 @@
 # kmac
 ![Visitas](https://komarev.com/ghpvc/?username=huitemagico&repo=kmac&color=blue)
+![Visitas Página](https://hits.sh/github.com/huitemagico/kmac/wiki/Home/)
+[![Hits](https://hits.sh/github.com/huitemagico/kmac/wiki/Deliverables-proposal.svg)](https://hits.sh/github.com/huitemagico/kmac/wiki/Home/)
 # About this doc 
 Home page of wiki December 31 2023 ; Updated January 11, 2025 (see KMAC System Context paragraph) <br />
 
