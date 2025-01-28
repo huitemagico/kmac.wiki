@@ -3,10 +3,13 @@
 ![Visitas Página](https://hits.sh/github.com/huitemagico/kmac/wiki/Home/)
 [![Hits](https://hits.sh/github.com/huitemagico/kmac/wiki/Deliverables-proposal.svg)](https://hits.sh/github.com/huitemagico/kmac/wiki/Home/)
 # About this doc 
-Home page of wiki December 31 2023 ;
+Home page of wiki December 31 2023 ;<br>
  Updated January 11, 2025 
  See KMAC System Context paragraph
  See Summary <br />
+ Updated January 28, 2025 . Adding the "idea" project for #BetterOnStellar.<br> 
+For this, see [Home of podaidvac wiki](https://github.com/huitemagico/podaidvac/wiki)
+<br>
 
 # KMAC wiki
 ## Guided tour
